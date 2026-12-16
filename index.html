@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CEBIL UAE — Green Infrastructure & Waste-to-Value Investments</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>CEBIL UAE — Green Infrastructure & Waste-to-Value</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,46 +24,44 @@
 </nav>
 
 <div class="container">
-  <h2>Investment Portfolio</h2>
-  <p>CEBIL is an international investment and engineering company focused on environmentally sustainable infrastructure in Central Asia. We structure bankable projects in waste recycling, renewable energy and industrial modernisation.</p>
 
+  <h2>By Sector</h2>
   <div class="card-grid">
-    <div class="card">
-      <h2>♻️ Eco One Group — Waste Oil</h2>
-      <p>39 modular units converting used technical and food oils into diesel and biodiesel.</p>
-      <p class="price">$19.5 million</p>
-      <a href="oil.html" class="btn">Details</a>
-    </div>
-    <div class="card">
-      <h2>🔥 UzBio-CNG Metan</h2>
-      <p>12 biogas complexes producing biomethane (Bio-CNG) and organic fertilisers.</p>
-      <p class="price">$12 million</p>
-      <a href="biogas.html" class="btn">Details</a>
-    </div>
-    <div class="card">
-      <h2>🔧 Composite Pipes</h2>
-      <p>12 plants producing GRP pipes DN1000 for water supply and sewerage.</p>
-      <p class="price">$24 million</p>
-      <a href="pipes.html" class="btn">Details</a>
-    </div>
-    <div class="card">
-      <h2>🌾 Grain Processing</h2>
-      <p>Mini agro-complexes (100 t/day): flour, cereals, pasta, bakery, feed.</p>
-      <p class="price">from $1.4 million</p>
-      <a href="grain.html" class="btn">Details</a>
-    </div>
-    <div class="card">
-      <h2>🧵 Textile Recycling</h2>
-      <p>Network of collection points and a plant producing regenerated fibre.</p>
-      <p class="price">$2 million</p>
-      <a href="textile.html" class="btn">Details</a>
-    </div>
-    <div class="card">
-      <h2>🏗️ Construction Waste</h2>
-      <p>12 plants producing paving tiles, blocks and kerbs from demolition waste.</p>
-      <p class="price">$38 million</p>
-      <a href="construction.html" class="btn">Details</a>
-    </div>
+    <div class="card"><h2>♻️ Waste Oil</h2><p>Used technical and food oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
+    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and organic fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
+    <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN1000 for water supply and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
+    <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
+    <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
+    <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
+  </div>
+
+  <h2>By Country / Reference</h2>
+  <p>CEBIL structures projects in Uzbekistan and references proven technologies from other countries. Below are examples of operating analogues (not exhaustive):</p>
+  <div class="ref-grid">
+    <div class="ref"><h4>China</h4><p>Pyrolysis and biogas equipment manufacturers (Shangqiu Sihai, Anyang), GRP pipe lines (Hengrun).</p></div>
+    <div class="ref"><h4>Turkey</h4><p>Eko Recycle — modular oil recycling and biogas upgrades.</p></div>
+    <div class="ref"><h4>Germany</h4><p>Biogasclean — biogas upgrading to biomethane.</p></div>
+    <div class="ref"><h4>Sweden</h4><p>Biogas upgrading and compression technology.</p></div>
+    <div class="ref"><h4>India</h4><p>BioDiesel Tech — transesterification lines.</p></div>
+    <div class="ref"><h4>UAE</h4><p>Green finance structuring and project development.</p></div>
+  </div>
+
+  <h2>Carbon Calculator (Portfolio)</h2>
+  <div class="calculator">
+    <h3>Estimate avoided CO₂ emissions</h3>
+    <label>Select project:</label>
+    <select id="project">
+      <option value="oil">Waste Oil (39 units)</option>
+      <option value="biogas">Biogas (12 units)</option>
+      <option value="pipes">Composite Pipes (12 plants)</option>
+      <option value="grain">Grain Processing</option>
+      <option value="textile">Textile Recycling</option>
+      <option value="construction">Construction Waste</option>
+    </select>
+    <label>Annual throughput (tonnes):</label>
+    <input id="throughput" type="number" value="1000" min="1">
+    <button class="btn" onclick="calcCO2()">Calculate</button>
+    <div class="calc-result" id="result">Enter data and press Calculate.</div>
   </div>
 </div>
 
@@ -72,5 +70,22 @@
   <p>Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
 
+<script>
+function calcCO2(){
+  const p = document.getElementById('project').value;
+  const t = parseFloat(document.getElementById('throughput').value)||0;
+  let kgPerTonne = 0;
+  let text = '';
+  if(p==='oil'){ kgPerTonne = 2900; text='Waste oil recycling avoids ~2.9 t CO₂ per tonne of oil (vs. improper disposal/burning).'; }
+  if(p==='biogas'){ kgPerTonne = 2000; text='Biogas from livestock waste avoids methane (~2 t CO₂-eq per tonne of waste).'; }
+  if(p==='pipes'){ kgPerTonne = 500; text='Composite pipes reduce water losses and pumping energy (~0.5 t CO₂ per tonne equivalent).'; }
+  if(p==='grain'){ kgPerTonne = 200; text='Grain processing with solar/biogas reduces energy emissions (~0.2 t CO₂ per tonne).'; }
+  if(p==='textile'){ kgPerTonne = 1500; text='Textile recycling avoids virgin fibre production (~1.5 t CO₂ per tonne).'; }
+  if(p==='construction'){ kgPerTonne = 300; text='Construction waste recycling avoids landfill and virgin material (~0.3 t CO₂ per tonne).'; }
+  const co2 = (t*kgPerTonne)/1000;
+  document.getElementById('result').innerHTML =
+    '<strong>'+co2.toLocaleString(undefined,{maximumFractionDigits:1})+' tonnes CO₂-eq / year</strong><br>'+text;
+}
+</script>
 </body>
 </html>
