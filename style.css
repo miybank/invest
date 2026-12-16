@@ -1,0 +1,94 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f4f7f9;
+  color: #16222e;
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(135deg, #0a3d62, #1e6f9f);
+  color: #fff;
+  padding: 22px 30px;
+  text-align: center;
+  border-bottom: 4px solid #f6b93b;
+}
+header h1 { margin: 0; font-size: 1.8rem; letter-spacing: 1px; }
+header p { margin: 6px 0 0; opacity: 0.9; }
+nav {
+  background: #0a3d62;
+  padding: 12px 15px;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+nav a:hover { color: #f6b93b; text-decoration: underline; }
+.container {
+  max-width: 1150px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  padding: 22px;
+  transition: transform .2s;
+}
+.card:hover { transform: translateY(-4px); }
+.card h2 { color: #0a3d62; margin-top: 0; font-size: 1.25rem; }
+.price { font-weight: bold; color: #c0392b; font-size: 1.1rem; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+th, td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e1e6ea;
+  font-size: 0.95rem;
+}
+th { background: #0a3d62; color: #fff; }
+tr:hover { background: #f1f8fc; }
+.btn {
+  display: inline-block;
+  background: #f6b93b;
+  color: #0a3d62;
+  padding: 10px 22px;
+  border-radius: 28px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 12px;
+}
+.btn:hover { background: #e0a82e; }
+footer {
+  background: #0a3d62;
+  color: #cfd8e3;
+  text-align: center;
+  padding: 22px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+.media-box {
+  background: #e8eef4;
+  border: 2px dashed #9fb3c8;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  color: #52667a;
+  margin: 15px 0;
+}
