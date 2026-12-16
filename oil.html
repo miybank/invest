@@ -60,13 +60,12 @@
       box-shadow:0 4px 12px rgba(0,0,0,.12);
     }
     .video-box {
-      background:#e8eef4;
-      border:2px dashed #9fb3c8;
-      border-radius:10px;
-      padding:35px;
-      text-align:center;
-      color:#52667a;
       margin:15px 0;
+    }
+    .video-box video {
+      width:100%;
+      border-radius:10px;
+      box-shadow:0 4px 14px rgba(0,0,0,.12);
     }
     .qr-block {
       display:flex;
@@ -145,7 +144,12 @@
     <img src="oil_3.png" alt="Laboratory">
     <img src="oil_4.png" alt="Diesel and biodiesel">
   </div>
-  <div class="video-box">Video of operating pyrolysis unit (insert YouTube iframe here)</div>
+  <div class="video-box">
+    <video controls>
+      <source src="oil_process.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
 
   <h2>Scan QR — Full Business Plan / ТЭО</h2>
   <div class="qr-block">
