@@ -16,34 +16,35 @@
 <nav>
   <a href="index.html">Home</a>
   <a href="oil.html">Waste Oil</a>
-  <a href="biogas.html">Biogas / Bio-CNG</a>
-  <a href="pipes.html">Composite Pipes</a>
-  <a href="grain.html">Grain Processing</a>
-  <a href="textile.html">Textile Recycling</a>
-  <a href="construction.html">Construction Waste</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="construction.html">Construction</a>
+  <a href="international.html">International</a>
 </nav>
 
 <div class="container">
 
   <h2>By Sector</h2>
   <div class="card-grid">
-    <div class="card"><h2>♻️ Waste Oil</h2><p>Used technical and food oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
-    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and organic fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
-    <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN1000 for water supply and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
+    <div class="card"><h2>♻️ Waste Oil</h2><p>Used oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
+    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
+    <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN1000 for water and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
     <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
     <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
     <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
   </div>
 
   <h2>By Country / Reference</h2>
-  <p>CEBIL structures projects in Uzbekistan and references proven technologies from other countries. Below are examples of operating analogues (not exhaustive):</p>
   <div class="ref-grid">
-    <div class="ref"><h4>China</h4><p>Pyrolysis and biogas equipment manufacturers (Shangqiu Sihai, Anyang), GRP pipe lines (Hengrun).</p></div>
-    <div class="ref"><h4>Turkey</h4><p>Eko Recycle — modular oil recycling and biogas upgrades.</p></div>
-    <div class="ref"><h4>Germany</h4><p>Biogasclean — biogas upgrading to biomethane.</p></div>
-    <div class="ref"><h4>Sweden</h4><p>Biogas upgrading and compression technology.</p></div>
-    <div class="ref"><h4>India</h4><p>BioDiesel Tech — transesterification lines.</p></div>
-    <div class="ref"><h4>UAE</h4><p>Green finance structuring and project development.</p></div>
+    <div class="ref"><h4>Uzbekistan</h4><p>Core market: 6 projects, over $150M.</p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>Oil, biogas, textile, construction — 50% of UZ capacity.</p></div>
+    <div class="ref"><h4>Kazakhstan</h4><p>Textile & construction — 70% of UZ capacity.</p></div>
+    <div class="ref"><h4>Mongolia</h4><p>Textile, oil, biogas — 50% of UZ capacity.</p></div>
+    <div class="ref"><h4>Cambodia</h4><p>Mixed: textile/construction 70%, oil/biogas 50%.</p></div>
+    <div class="ref"><h4>Indonesia</h4><p>Composite pipes — 100% of UZ capacity.</p></div>
+    <div class="ref"><h4>Mauritius</h4><p>Sugar cane primary processing.</p></div>
   </div>
 
   <h2>Carbon Calculator (Portfolio)</h2>
@@ -74,17 +75,15 @@
 function calcCO2(){
   const p = document.getElementById('project').value;
   const t = parseFloat(document.getElementById('throughput').value)||0;
-  let kgPerTonne = 0;
-  let text = '';
-  if(p==='oil'){ kgPerTonne = 2900; text='Waste oil recycling avoids ~2.9 t CO₂ per tonne of oil (vs. improper disposal/burning).'; }
-  if(p==='biogas'){ kgPerTonne = 2000; text='Biogas from livestock waste avoids methane (~2 t CO₂-eq per tonne of waste).'; }
-  if(p==='pipes'){ kgPerTonne = 500; text='Composite pipes reduce water losses and pumping energy (~0.5 t CO₂ per tonne equivalent).'; }
-  if(p==='grain'){ kgPerTonne = 200; text='Grain processing with solar/biogas reduces energy emissions (~0.2 t CO₂ per tonne).'; }
-  if(p==='textile'){ kgPerTonne = 1500; text='Textile recycling avoids virgin fibre production (~1.5 t CO₂ per tonne).'; }
-  if(p==='construction'){ kgPerTonne = 300; text='Construction waste recycling avoids landfill and virgin material (~0.3 t CO₂ per tonne).'; }
-  const co2 = (t*kgPerTonne)/1000;
-  document.getElementById('result').innerHTML =
-    '<strong>'+co2.toLocaleString(undefined,{maximumFractionDigits:1})+' tonnes CO₂-eq / year</strong><br>'+text;
+  let f = 0;
+  if(p==='oil') f=2.9;
+  if(p==='biogas') f=2.0;
+  if(p==='pipes') f=0.5;
+  if(p==='grain') f=0.2;
+  if(p==='textile') f=1.5;
+  if(p==='construction') f=0.3;
+  const co2 = t*f;
+  document.getElementById('result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
 }
 </script>
 </body>
