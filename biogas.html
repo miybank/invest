@@ -2,10 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <title>UzBio-CNG Metan — Biogas</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
+    .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+    .bp-hero { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding:35px 20px; text-align:center; border-radius:12px; margin-bottom:25px; }
+    .bp-hero h2 { margin:0 0 8px; font-size:1.8rem; }
+    .bp-hero p { margin:0; opacity:.9; }
+    .bp-btn { display:inline-block; margin-top:18px; background:#f6b93b; color:#0a3d62; padding:14px 32px; border-radius:30px; text-decoration:none; font-weight:700; font-size:1.05rem; transition:background .2s, transform .2s; }
+    .bp-btn:hover { background:#e0a82e; transform:translateY(-2px); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:20px 0; }
+    .gallery img { width:100%; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
+    .video-box { margin:15px 0; }
+    .video-box video { width:100%; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,.12); }
+    .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
+    .qr-block img { width:140px; height:140px; object-fit:contain; }
+    .qr-block p { margin:0; font-size:.95rem; }
+  </style>
 </head>
 <body>
+
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
 
 <header>
   <h1>UzBio-CNG Metan</h1>
@@ -20,17 +42,25 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="construction.html">Construction</a>
-  <a href="international.html">International</a>
+  <a href="international.html">Global Portfolio</a>
+  <a href="marketplace.html">Marketplace</a>
 </nav>
 
 <div class="container">
+
+  <div class="bp-hero">
+    <h2>UzBio-CNG Metan — Biogas</h2>
+    <p>12 complexes • $12 million • Payback 3–5 years • ROI ~30%</p>
+    <a href="biogas_bp.html" class="bp-btn">Open Business Plan / ТЭО →</a>
+  </div>
+
   <h2>Project Overview</h2>
   <p>Creation of <strong>12 biogas complexes</strong> (one per region) processing livestock waste into biomethane (Bio-CNG) and organic fertilisers. Total investment: <strong>$12 million</strong>.</p>
 
-  <h2>Technology & Process</h2>
+  <h2>Technology &amp; Process</h2>
   <p><strong>Anaerobic digestion</strong>, biogas upgrading (90–97% methane), compression to 200–250 atm.</p>
 
-  <h2>Equipment & Indicative Prices</h2>
+  <h2>Equipment &amp; Indicative Prices</h2>
   <table>
     <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
     <tr><td>Methane tank (digester)</td><td>50–100 m³</td><td>$5,000</td><td>China, Germany</td></tr>
@@ -40,15 +70,32 @@
     <tr><td>Bio-CNG refuelling module</td><td>set</td><td>$30,000</td><td>China, Turkey</td></tr>
   </table>
 
+  <h2>Photos &amp; Video</h2>
+  <div class="gallery">
+    <img src="biogas_1.png" alt="Biogas digester">
+    <img src="biogas_2.png" alt="Upgrade unit">
+    <img src="biogas_3.png" alt="Bio-CNG refuelling">
+    <img src="biogas_4.png" alt="Organic fertiliser">
+  </div>
+  <div class="video-box">
+    <video controls>
+      <source src="biogas_process.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <h2>Scan QR — Full Business Plan / ТЭО</h2>
+  <div class="qr-block">
+    <img src="qr_biogas_bp.png" alt="QR code to Business Plan">
+    <p>Scan this QR code to open the detailed Business Plan / ТЭО for UzBio-CNG Metan on your phone.</p>
+  </div>
+
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
     <div class="ref"><h4>Germany</h4><p>Biogasclean — biogas upgrading, since 2020.</p></div>
     <div class="ref"><h4>China</h4><p>Anyang — 50 m³/day biogas plant, since 2022.</p></div>
     <div class="ref"><h4>Turkey</h4><p>Eko Recycle — 100 m³/day, since 2023.</p></div>
   </div>
-
-  <h2>Photos & Video</h2>
-  <div class="media-box">Photo / video of operating biogas upgrade unit (to be inserted)</div>
 
   <h2>Carbon Calculator (Biogas)</h2>
   <div class="calculator">
@@ -59,7 +106,14 @@
   </div>
 </div>
 
-<footer><p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p></footer>
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
+<footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
 
 <script>
 function calcBg(){
