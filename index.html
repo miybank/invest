@@ -1,90 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>CEBIL UAE — Green Infrastructure & Waste-to-Value</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-  <h1>CEBIL UAE</h1>
-  <p>Green infrastructure, waste-to-value and circular economy investments</p>
-</header>
-
-<nav>
-  <a href="index.html">Home</a>
-  <a href="oil.html">Waste Oil</a>
-  <a href="biogas.html">Biogas</a>
-  <a href="pipes.html">Pipes</a>
-  <a href="grain.html">Grain</a>
-  <a href="textile.html">Textile</a>
-  <a href="construction.html">Construction</a>
-  <a href="international.html">International</a>
-</nav>
-
-<div class="container">
-
-  <h2>By Sector</h2>
-  <div class="card-grid">
-    <div class="card"><h2>♻️ Waste Oil</h2><p>Used oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
-    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
-    <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN1000 for water and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
-    <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
-    <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
-    <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
-  </div>
-
-  <h2>By Country / Reference</h2>
-  <div class="ref-grid">
-    <div class="ref"><h4>Uzbekistan</h4><p>Core market: 6 projects, over $150M.</p></div>
-    <div class="ref"><h4>Kyrgyzstan</h4><p>Oil, biogas, textile, construction — 50% of UZ capacity.</p></div>
-    <div class="ref"><h4>Kazakhstan</h4><p>Textile & construction — 70% of UZ capacity.</p></div>
-    <div class="ref"><h4>Mongolia</h4><p>Textile, oil, biogas — 50% of UZ capacity.</p></div>
-    <div class="ref"><h4>Cambodia</h4><p>Mixed: textile/construction 70%, oil/biogas 50%.</p></div>
-    <div class="ref"><h4>Indonesia</h4><p>Composite pipes — 100% of UZ capacity.</p></div>
-    <div class="ref"><h4>Mauritius</h4><p>Sugar cane primary processing.</p></div>
-  </div>
-
-  <h2>Carbon Calculator (Portfolio)</h2>
-  <div class="calculator">
-    <h3>Estimate avoided CO₂ emissions</h3>
-    <label>Select project:</label>
-    <select id="project">
-      <option value="oil">Waste Oil (39 units)</option>
-      <option value="biogas">Biogas (12 units)</option>
-      <option value="pipes">Composite Pipes (12 plants)</option>
-      <option value="grain">Grain Processing</option>
-      <option value="textile">Textile Recycling</option>
-      <option value="construction">Construction Waste</option>
-    </select>
-    <label>Annual throughput (tonnes):</label>
-    <input id="throughput" type="number" value="1000" min="1">
-    <button class="btn" onclick="calcCO2()">Calculate</button>
-    <div class="calc-result" id="result">Enter data and press Calculate.</div>
-  </div>
+<h2>By Country</h2>
+<div class="ref-grid">
+  <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Composite Pipes, Grain, Textile, Construction.</p></div>
+  <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction.</p></div>
+  <div class="ref"><h4>Kazakhstan</h4><p>Textile, Construction.</p></div>
+  <div class="ref"><h4>Mongolia</h4><p>Textile, Waste Oil, Biogas.</p></div>
+  <div class="ref"><h4>Cambodia</h4><p>Textile, Construction, Waste Oil, Biogas.</p></div>
+  <div class="ref"><h4>Indonesia</h4><p>Composite Pipes.</p></div>
+  <div class="ref"><h4>Mauritius</h4><p>Sugar Cane Processing.</p></div>
 </div>
-
-<footer>
-  <p>© 2026 CEBIL UAE. All rights reserved.</p>
-  <p>Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
-</footer>
-
-<script>
-function calcCO2(){
-  const p = document.getElementById('project').value;
-  const t = parseFloat(document.getElementById('throughput').value)||0;
-  let f = 0;
-  if(p==='oil') f=2.9;
-  if(p==='biogas') f=2.0;
-  if(p==='pipes') f=0.5;
-  if(p==='grain') f=0.2;
-  if(p==='textile') f=1.5;
-  if(p==='construction') f=0.3;
-  const co2 = t*f;
-  document.getElementById('result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
-}
-</script>
-</body>
-</html>
