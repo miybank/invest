@@ -15,11 +15,12 @@
 <nav>
   <a href="index.html">Home</a>
   <a href="oil.html">Waste Oil</a>
-  <a href="biogas.html">Biogas / Bio-CNG</a>
-  <a href="pipes.html">Composite Pipes</a>
-  <a href="grain.html">Grain Processing</a>
-  <a href="textile.html">Textile Recycling</a>
-  <a href="construction.html">Construction Waste</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="construction.html">Construction</a>
+  <a href="international.html">International</a>
 </nav>
 
 <div class="container">
@@ -28,32 +29,29 @@
 
   <h2>Equipment & Prices</h2>
   <table>
-    <tr>
-      <th>Equipment</th>
-      <th>Price</th>
-      <th>Manufacturer</th>
-    </tr>
-    <tr>
-      <td>Rag tearing machine</td>
-      <td>$80,000</td>
-      <td>China</td>
-    </tr>
-    <tr>
-      <td>Spinning line</td>
-      <td>$700,000</td>
-      <td>China, Turkey</td>
-    </tr>
-    <tr>
-      <td>Sorting equipment</td>
-      <td>$20,000</td>
-      <td>China</td>
-    </tr>
+    <tr><th>Equipment</th><th>Price</th><th>Manufacturer</th></tr>
+    <tr><td>Rag tearing machine</td><td>$80,000</td><td>China</td></tr>
+    <tr><td>Spinning line</td><td>$700,000</td><td>China, Turkey</td></tr>
+    <tr><td>Sorting equipment</td><td>$20,000</td><td>China</td></tr>
   </table>
+
+  <h2>Carbon Calculator (Textile)</h2>
+  <div class="calculator">
+    <label>Annual textile waste processed (tonnes):</label>
+    <input id="tex_t" type="number" value="1000" min="1">
+    <button class="btn" onclick="calcTex()">Calculate</button>
+    <div class="calc-result" id="tex_res">Press Calculate.</div>
+  </div>
 </div>
 
-<footer>
-  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p>
-</footer>
+<footer><p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p></footer>
 
+<script>
+function calcTex(){
+  const t = parseFloat(document.getElementById('tex_t').value)||0;
+  const co2 = t*1.5;
+  document.getElementById('tex_res').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
+}
+</script>
 </body>
 </html>
