@@ -3,7 +3,7 @@ header { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding
 header h1 { margin:0; font-size:1.8rem; letter-spacing:1px; }
 header p { margin:6px 0 0; opacity:.9; }
 nav { background:#0a3d62; padding:12px 15px; text-align:center; }
-nav a { color:#fff; text-decoration:none; margin:0 10px; font-weight:500; font-size:.93rem; }
+nav a { color:#fff; text-decoration:none; margin:0 9px; font-weight:500; font-size:.92rem; }
 nav a:hover { color:#f6b93b; text-decoration:underline; }
 .container { max-width:1180px; margin:30px auto; padding:0 20px; }
 .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; }
@@ -15,18 +15,16 @@ table { width:100%; border-collapse:collapse; margin:18px 0; background:#fff; bo
 th,td { padding:11px 14px; text-align:left; border-bottom:1px solid #e1e6ea; font-size:.95rem; }
 th { background:#0a3d62; color:#fff; }
 tr:hover { background:#f1f8fc; }
-.btn { display:inline-block; background:#f6b93b; color:#0a3d62; padding:10px 22px; border-radius:28px; text-decoration:none; font-weight:bold; margin-top:12px; }
+.btn { display:inline-block; background:#f6b93b; color:#0a3d62; padding:10px 22px; border-radius:28px; text-decoration:none; font-weight:bold; margin-top:12px; border:none; cursor:pointer; font-size:.95rem; }
 .btn:hover { background:#e0a82e; }
 footer { background:#0a3d62; color:#cfd8e3; text-align:center; padding:22px; margin-top:50px; font-size:.9rem; }
 .media-box { background:#e8eef4; border:2px dashed #9fb3c8; border-radius:10px; padding:30px; text-align:center; color:#52667a; margin:15px 0; }
-/* Калькулятор */
 .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
 .calculator h3 { margin-top:0; color:#0a3d62; }
 .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
 .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
 .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
 .calc-result strong { color:#0a3d62; }
-/* Референсы */
 .ref-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin:18px 0; }
 .ref { background:#fff; border-radius:10px; padding:16px; box-shadow:0 2px 8px rgba(0,0,0,.06); font-size:.93rem; }
 .ref h4 { margin:0 0 6px; color:#0a3d62; }
