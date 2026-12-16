@@ -15,48 +15,46 @@
 <nav>
   <a href="index.html">Home</a>
   <a href="oil.html">Waste Oil</a>
-  <a href="biogas.html">Biogas / Bio-CNG</a>
-  <a href="pipes.html">Composite Pipes</a>
-  <a href="grain.html">Grain Processing</a>
-  <a href="textile.html">Textile Recycling</a>
-  <a href="construction.html">Construction Waste</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="construction.html">Construction</a>
+  <a href="international.html">International</a>
 </nav>
 
 <div class="container">
   <h2>Project Overview</h2>
-  <p>Creation of 12 plants (one per region) producing GRP pipes DN1000, 100 km/year each. Total investment: <strong>$24 million</strong>.</p>
+  <p>12 plants (one per region) producing GRP pipes DN1000, 100 km/year each. Total investment: <strong>$24 million</strong>.</p>
 
   <h2>Equipment & Prices</h2>
   <table>
-    <tr>
-      <th>Equipment</th>
-      <th>Price</th>
-      <th>Manufacturer</th>
-    </tr>
-    <tr>
-      <td>GRP pipe winding line DN1000</td>
-      <td>from $1.5 million</td>
-      <td>China (Hengrun), Turkey</td>
-    </tr>
-    <tr>
-      <td>Extruders, moulds</td>
-      <td>$300,000</td>
-      <td>China</td>
-    </tr>
-    <tr>
-      <td>Quality control laboratory</td>
-      <td>$50,000</td>
-      <td>Local suppliers</td>
-    </tr>
+    <tr><th>Equipment</th><th>Price</th><th>Manufacturer</th></tr>
+    <tr><td>GRP pipe winding line DN1000</td><td>from $1.5 million</td><td>China (Hengrun), Turkey</td></tr>
+    <tr><td>Extruders, moulds</td><td>$300,000</td><td>China</td></tr>
+    <tr><td>Quality control laboratory</td><td>$50,000</td><td>Local suppliers</td></tr>
   </table>
 
   <h2>Economic Effect</h2>
-  <p>Budget savings up to <strong>1.25 trillion UZS</strong> per 1,000 km by replacing steel pipes (with internal coating and cathodic protection) with composite pipes.</p>
+  <p>Budget savings up to <strong>1.25 trillion UZS</strong> per 1,000 km by replacing steel pipes with composite.</p>
+
+  <h2>Carbon Calculator (Pipes)</h2>
+  <div class="calculator">
+    <label>Annual pipe production (km):</label>
+    <input id="p_km" type="number" value="100" min="1">
+    <button class="btn" onclick="calcPipes()">Calculate</button>
+    <div class="calc-result" id="p_res">Press Calculate.</div>
+  </div>
 </div>
 
-<footer>
-  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p>
-</footer>
+<footer><p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p></footer>
 
+<script>
+function calcPipes(){
+  const km = parseFloat(document.getElementById('p_km').value)||0;
+  const co2 = km*500;
+  document.getElementById('p_res').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
+}
+</script>
 </body>
 </html>
