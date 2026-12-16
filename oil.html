@@ -6,8 +6,25 @@
   <title>Eco One Group — Waste Oil Recycling</title>
   <link rel="stylesheet" href="style.css">
   <style>
+    .ticker {
+      overflow:hidden;
+      white-space:nowrap;
+      background:#0a3d62;
+      color:#f6b93b;
+      padding:6px 0;
+      font-size:.9rem;
+    }
+    .ticker span {
+      display:inline-block;
+      padding-left:100%;
+      animation:ticker 35s linear infinite;
+    }
+    @keyframes ticker {
+      0% { transform:translateX(0); }
+      100% { transform:translateX(-100%); }
+    }
     .bp-hero {
-      background: linear-gradient(135deg,#0a3d62,#1e6f9f);
+      background:linear-gradient(135deg,#0a3d62,#1e6f9f);
       color:#fff;
       padding:35px 20px;
       text-align:center;
@@ -55,6 +72,7 @@
 </head>
 <body>
 
+<!-- Ticker 1: top -->
 <div class="ticker">
   <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
 </div>
@@ -104,7 +122,6 @@
 
   <h2>Photos &amp; Video</h2>
   <div class="gallery">
-    <!-- Замените src на ваши реальные фото -->
     <img src="img/oil_1.jpg" alt="Pyrolysis unit">
     <img src="img/oil_2.jpg" alt="Transesterification line">
     <img src="img/oil_3.jpg" alt="Laboratory">
@@ -127,6 +144,7 @@
   </div>
 </div>
 
+<!-- Ticker 2: bottom -->
 <div class="ticker">
   <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
 </div>
