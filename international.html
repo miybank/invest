@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CEBIL UAE — International Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CEBIL UAE — International Projects</h1>
+  <p>Central Asia, Southeast Asia and Indian Ocean</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="oil.html">Waste Oil</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="construction.html">Construction</a>
+  <a href="international.html">International</a>
+</nav>
+
+<div class="container">
+
+  <h2>Kyrgyzstan — 50% of Uzbekistan capacity</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Waste Oil</h4><p>19 units. ~$9.75M.</p></div>
+    <div class="ref"><h4>Biogas</h4><p>6 complexes. ~$6M.</p></div>
+    <div class="ref"><h4>Textile</h4><p>6 points + plant. ~$1M.</p></div>
+    <div class="ref"><h4>Construction Waste</h4><p>6 plants. ~$19M.</p></div>
+  </div>
+
+  <h2>Kazakhstan — 70% of Uzbekistan capacity</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Textile</h4><p>8–9 points + plant. ~$1.4M.</p></div>
+    <div class="ref"><h4>Construction Waste</h4><p>8–9 plants. ~$26.6M.</p></div>
+  </div>
+
+  <h2>Mongolia — 50% of Uzbekistan capacity</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Textile</h4><p>6 points + plant. ~$1M.</p></div>
+    <div class="ref"><h4>Waste Oil</h4><p>19 units. ~$9.75M.</p></div>
+    <div class="ref"><h4>Biogas</h4><p>6 complexes. ~$6M.</p></div>
+  </div>
+
+  <h2>Cambodia — mixed capacity</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Textile & Construction</h4><p>70% of UZ: ~$1.4M / ~$26.6M.</p></div>
+    <div class="ref"><h4>Waste Oil & Biogas</h4><p>50% of UZ: ~$9.75M / ~$6M.</p></div>
+  </div>
+
+  <h2>Indonesia — Composite Pipes (100% of UZ)</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Composite Pipes DN1000</h4><p>12 plants, 100 km/year each. <strong>$24M</strong>.</p></div>
+  </div>
+
+  <h2>Mauritius — Sugar Cane Primary Processing</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Sugar Cane Processing</h4><p>Primary processing: juice, raw sugar, bagasse for energy.</p></div>
+  </div>
+
+  <h2>Carbon Calculator (International)</h2>
+  <div class="calculator">
+    <label>Select project:</label>
+    <select id="int_project">
+      <option value="oil">Kyrgyzstan — Waste Oil</option>
+      <option value="bg">Kyrgyzstan — Biogas</option>
+      <option value="tex">Kazakhstan — Textile</option>
+      <option value="con">Kazakhstan — Construction</option>
+      <option value="oil">Mongolia — Waste Oil</option>
+      <option value="tex">Cambodia — Textile</option>
+      <option value="pipes">Indonesia — Pipes</option>
+    </select>
+    <label>Annual throughput (tonnes):</label>
+    <input id="int_t" type="number" value="1000" min="1">
+    <button class="btn" onclick="calcInt()">Calculate</button>
+    <div class="calc-result" id="int_result">Press Calculate.</div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
+
+<script>
+function calcInt(){
+  const p = document.getElementById('int_project').value;
+  const t = parseFloat(document.getElementById('int_t').value)||0;
+  let f = 1;
+  if(p==='oil') f=2.9;
+  if(p==='bg') f=2.0;
+  if(p==='tex') f=1.5;
+  if(p==='con') f=0.3;
+  if(p==='pipes') f=0.5;
+  const co2 = t*f;
+  document.getElementById('int_result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
+}
+</script>
+</body>
+</html>
