@@ -23,65 +23,50 @@
 </nav>
 
 <div class="container">
+
   <h2>Project Overview</h2>
-  <p>Creation of 12 biogas complexes (one per region) processing livestock waste into biomethane (Bio-CNG) and organic fertilisers. Total investment: <strong>$12 million</strong>.</p>
+  <p>Creation of <strong>12 biogas complexes</strong> (one per region) processing livestock waste into biomethane (Bio-CNG) and organic fertilisers. Total investment: <strong>$12 million</strong>.</p>
 
-  <h2>Technology & Equipment</h2>
-  <p>Anaerobic digestion, biogas upgrading (90–97% methane), compression to 200–250 atm.</p>
+  <h2>Technology & Process</h2>
+  <p><strong>Anaerobic digestion</strong> in an oxygen-free reactor, followed by biogas upgrading to 90–97% methane and compression to 200–250 atm for use as Bio-CNG.</p>
 
+  <h2>Equipment & Indicative Prices</h2>
   <table>
-    <tr>
-      <th>Equipment</th>
-      <th>Capacity</th>
-      <th>Indicative Price</th>
-      <th>Manufacturer / Analogues</th>
-    </tr>
-    <tr>
-      <td>Methane tank (digester)</td>
-      <td>50–100 m³</td>
-      <td>$5,000</td>
-      <td>China, Germany</td>
-    </tr>
-    <tr>
-      <td>Gas holder</td>
-      <td>set</td>
-      <td>$3,000</td>
-      <td>China, Turkey</td>
-    </tr>
-    <tr>
-      <td>Upgrade unit</td>
-      <td>up to 100 m³/day</td>
-      <td>$150,000</td>
-      <td>Sweden (Biogasclean), China</td>
-    </tr>
-    <tr>
-      <td>Compressor (200–250 atm)</td>
-      <td>set</td>
-      <td>$50,000</td>
-      <td>China, Germany</td>
-    </tr>
-    <tr>
-      <td>Bio-CNG refuelling module</td>
-      <td>set</td>
-      <td>$30,000</td>
-      <td>China, Turkey</td>
-    </tr>
+    <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
+    <tr><td>Methane tank (digester)</td><td>50–100 m³</td><td>$5,000</td><td>China, Germany</td></tr>
+    <tr><td>Gas holder</td><td>set</td><td>$3,000</td><td>China, Turkey</td></tr>
+    <tr><td>Upgrade unit</td><td>up to 100 m³/day</td><td>$150,000</td><td>Sweden (Biogasclean), China</td></tr>
+    <tr><td>Compressor (200–250 atm)</td><td>set</td><td>$50,000</td><td>China, Germany</td></tr>
+    <tr><td>Bio-CNG refuelling module</td><td>set</td><td>$30,000</td><td>China, Turkey</td></tr>
   </table>
 
-  <h2>Photos & Video</h2>
-  <div class="media-box">Photo / video of operating biogas upgrade unit (to be inserted)</div>
-
   <h2>Where Analogues Operate</h2>
-  <ul>
-    <li>Germany — Biogasclean (100 m³/day), operating since 2020</li>
-    <li>China — Anyang (50 m³/day), operating since 2022</li>
-    <li>Turkey — Eko Recycle (100 m³/day), operating since 2023</li>
-  </ul>
+  <div class="ref-grid">
+    <div class="ref"><h4>Germany</h4><p>Biogasclean — biogas upgrading to biomethane, since 2020.</p></div>
+    <div class="ref"><h4>China</h4><p>Anyang — 50 m³/day biogas plant, since 2022.</p></div>
+    <div class="ref"><h4>Turkey</h4><p>Eko Recycle — 100 m³/day biogas upgrade, since 2023.</p></div>
+  </div>
+
+  <h2>Carbon Calculator (Biogas)</h2>
+  <div class="calculator">
+    <h3>Avoided methane / CO₂ from biogas</h3>
+    <label>Annual livestock waste processed (tonnes):</label>
+    <input id="bg_t" type="number" value="10000" min="1">
+    <button class="btn" onclick="calcBg()">Calculate</button>
+    <div class="calc-result" id="bg_result">Press Calculate.</div>
+  </div>
 </div>
 
 <footer>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p>
 </footer>
 
+<script>
+function calcBg(){
+  const t = parseFloat(document.getElementById('bg_t').value)||0;
+  const co2 = t*2;
+  document.getElementById('bg_result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong><br>Based on ~2 t CO₂-eq per tonne of livestock waste avoided.';
+}
+</script>
 </body>
 </html>
