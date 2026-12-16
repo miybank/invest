@@ -6,6 +6,23 @@
   <title>Eco One Group — Business Plan / ТЭО</title>
   <link rel="stylesheet" href="style.css">
   <style>
+    .ticker {
+      overflow:hidden;
+      white-space:nowrap;
+      background:#0a3d62;
+      color:#f6b93b;
+      padding:6px 0;
+      font-size:.9rem;
+    }
+    .ticker span {
+      display:inline-block;
+      padding-left:100%;
+      animation:ticker 35s linear infinite;
+    }
+    @keyframes ticker {
+      0% { transform:translateX(0); }
+      100% { transform:translateX(-100%); }
+    }
     .bp-section {
       background:#fff;
       border-radius:12px;
@@ -46,6 +63,7 @@
 </head>
 <body>
 
+<!-- Ticker 1: top -->
 <div class="ticker">
   <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
 </div>
@@ -99,94 +117,103 @@
 
   <div class="bp-section">
     <h2>4. Production Program (per unit)</h2>
-    <p>1 t/day UTO + 2.6 t/day food oils. 330 working days/year.</p>
-    <ul>
-      <li>UTO processed: 330 t/year</li>
-      <li>Food oils processed: 858 t/year</li>
-      <li>Diesel output: 231 t/year</li>
-      <li>Biodiesel output: 772 t/year</li>
-    </ul>
+    <table>
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>UTO processed</td><td>330 t/year</td></tr>
+      <tr><td>Food oils processed</td><td>858 t/year</td></tr>
+      <tr><td>Diesel output</td><td>231 t/year</td></tr>
+      <tr><td>Biodiesel output</td><td>772 t/year</td></tr>
+    </table>
     <p><strong>Total for 39 units:</strong> 12,870 t/year UTO + 33,462 t/year food oils = 46,332 t/year feedstock.</p>
   </div>
 
   <div class="bp-section">
     <h2>5. Full Cost (per unit per day)</h2>
-    <ul>
-      <li>Revenue: $2,058 (diesel $420 + biodiesel $1,638)</li>
-      <li>Main production: $608 (feedstock $320, chemicals $40, energy $6, labor $15, logistics $20, depreciation $30, overhead $177)</li>
-      <li>Gross profit: $1,450</li>
-      <li>Period expenses (taxes, admin): $60</li>
-      <li>Net profit: $1,390/day (≈ $458,700/year per unit)</li>
-    </ul>
+    <table>
+      <tr><th>Item</th><th>Amount</th></tr>
+      <tr><td>Revenue (diesel $420 + biodiesel $1,638)</td><td>$2,058</td></tr>
+      <tr><td>Main production</td><td>$608</td></tr>
+      <tr><td>Gross profit</td><td>$1,450</td></tr>
+      <tr><td>Period expenses (taxes, admin)</td><td>$60</td></tr>
+      <tr><td>Net profit</td><td>$1,390/day (≈ $458,700/year)</td></tr>
+    </table>
     <p><strong>Total for 39 units:</strong> net profit ≈ $17.9 million/year.</p>
   </div>
 
   <div class="bp-section">
     <h2>6. Income &amp; Expenses (5 years, full program)</h2>
-    <ul>
-      <li>Revenue: 2026 — $28.8M; 2027 — $30.2M; 2028 — $31.7M; 2029 — $33.3M; 2030 — $35.0M.</li>
-      <li>Variable costs: 2026 — $8.5M; 2027 — $8.9M; 2028 — $9.3M; 2029 — $9.8M; 2030 — $10.3M.</li>
-      <li>Gross profit: 2026 — $20.3M; 2027 — $21.3M; 2028 — $22.4M; 2029 — $23.5M; 2030 — $24.7M.</li>
-      <li>EBITDA: 2026 — $17.3M; 2027 — $18.2M; 2028 — $19.1M; 2029 — $20.0M; 2030 — $21.0M.</li>
-      <li>Net profit: 2026 — $15.6M; 2027 — $16.4M; 2028 — $17.2M; 2029 — $18.0M; 2030 — $18.9M.</li>
-    </ul>
+    <table>
+      <tr><th>Year</th><th>Revenue</th><th>Variable costs</th><th>Gross profit</th><th>EBITDA</th><th>Net profit</th></tr>
+      <tr><td>2026</td><td>$28.8M</td><td>$8.5M</td><td>$20.3M</td><td>$17.3M</td><td>$15.6M</td></tr>
+      <tr><td>2027</td><td>$30.2M</td><td>$8.9M</td><td>$21.3M</td><td>$18.2M</td><td>$16.4M</td></tr>
+      <tr><td>2028</td><td>$31.7M</td><td>$9.3M</td><td>$22.4M</td><td>$19.1M</td><td>$17.2M</td></tr>
+      <tr><td>2029</td><td>$33.3M</td><td>$9.8M</td><td>$23.5M</td><td>$20.0M</td><td>$18.0M</td></tr>
+      <tr><td>2030</td><td>$35.0M</td><td>$10.3M</td><td>$24.7M</td><td>$21.0M</td><td>$18.9M</td></tr>
+    </table>
   </div>
 
   <div class="bp-section">
     <h2>7. Raw Materials</h2>
     <ul>
-      <li>Used technical oils (UTO) — from auto services, gas stations, industrial enterprises.</li>
-      <li>Used food oils — from grease traps, restaurants, food production.</li>
-      <li>Methanol — for transesterification.</li>
-      <li>Catalyst (alkali) — for reaction.</li>
-      <li>Filter materials — for purification.</li>
-      <li>Laboratory reagents — for quality control.</li>
+      <li>Used technical oils (UTO)</li>
+      <li>Used food oils</li>
+      <li>Methanol</li>
+      <li>Catalyst (alkali)</li>
+      <li>Filter materials</li>
+      <li>Laboratory reagents</li>
     </ul>
   </div>
 
   <div class="bp-section">
     <h2>8. Organization Chart (39 units)</h2>
-    <ul>
-      <li>General Director — 1</li>
-      <li>Foreign Coordinator — 1</li>
-      <li>Production Manager — 1</li>
-      <li>Commercial Manager — 1</li>
-      <li>Pyrolysis shop: operators, technologists, mechanics — 80</li>
-      <li>Transesterification shop: operators, technologists — 60</li>
-      <li>Laboratory — 20</li>
-      <li>Logistics &amp; supply — 30</li>
-      <li>Finance, HR, security — 20</li>
-      <li><strong>Total: ~215 employees</strong></li>
-    </ul>
+    <table>
+      <tr><th>Position</th><th>Number</th></tr>
+      <tr><td>General Director</td><td>1</td></tr>
+      <tr><td>Foreign Coordinator</td><td>1</td></tr>
+      <tr><td>Production Manager</td><td>1</td></tr>
+      <tr><td>Commercial Manager</td><td>1</td></tr>
+      <tr><td>Pyrolysis shop</td><td>80</td></tr>
+      <tr><td>Transesterification shop</td><td>60</td></tr>
+      <tr><td>Laboratory</td><td>20</td></tr>
+      <tr><td>Logistics &amp; supply</td><td>30</td></tr>
+      <tr><td>Finance, HR, security</td><td>20</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>~215</strong></td></tr>
+    </table>
   </div>
 
   <div class="bp-section">
     <h2>9. Payroll Plan (5 years)</h2>
-    <ul>
-      <li>Payroll: 2026 — $2.4M; 2027 — $2.6M; 2028 — $2.8M; 2029 — $3.0M; 2030 — $3.2M.</li>
-      <li>Social tax (12%): 2026 — $0.29M; 2027 — $0.31M; 2028 — $0.34M; 2029 — $0.36M; 2030 — $0.38M.</li>
-      <li>Total payroll + tax: 2026 — $2.69M; 2027 — $2.91M; 2028 — $3.14M; 2029 — $3.36M; 2030 — $3.58M.</li>
-    </ul>
+    <table>
+      <tr><th>Item</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th></tr>
+      <tr><td>Payroll</td><td>$2.4M</td><td>$2.6M</td><td>$2.8M</td><td>$3.0M</td><td>$3.2M</td></tr>
+      <tr><td>Social tax (12%)</td><td>$0.29M</td><td>$0.31M</td><td>$0.34M</td><td>$0.36M</td><td>$0.38M</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>$2.69M</strong></td><td><strong>$2.91M</strong></td><td><strong>$3.14M</strong></td><td><strong>$3.36M</strong></td><td><strong>$3.58M</strong></td></tr>
+    </table>
   </div>
 
   <div class="bp-section">
     <h2>10. Break-Even Point (per unit per day)</h2>
-    <ul>
-      <li>Revenue at full capacity: $2,058</li>
-      <li>Fixed costs: $207 (depreciation, admin, taxes)</li>
-      <li>Variable costs: $401 (feedstock, chemicals, energy, labor, logistics)</li>
-      <li>Break-even: $207 / ($2,058 – $401) = 0.125 (12.5% load)</li>
-    </ul>
+    <table>
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>Revenue at full capacity</td><td>$2,058</td></tr>
+      <tr><td>Fixed costs</td><td>$207</td></tr>
+      <tr><td>Variable costs</td><td>$401</td></tr>
+      <tr><td>Break-even load</td><td><strong>12.5%</strong></td></tr>
+    </table>
     <p><strong>Conclusion:</strong> the project reaches break-even at just <strong>12.5%</strong> load — very high safety margin.</p>
   </div>
 
   <div class="bp-section">
     <h2>11. NPV, IRR (discount rate 20%, 5 years)</h2>
-    <ul>
-      <li>Cash flow: Year 1 — $1.28M (investment); Year 2 — $0.38M; Year 3 — $0.67M; Year 4 — $1.45M; Year 5 — $1.89M.</li>
-      <li>NPV: $618,609</li>
-      <li>IRR: 44.2% (above 20%)</li>
-    </ul>
+    <table>
+      <tr><th>Year</th><th>Cash flow</th></tr>
+      <tr><td>1</td><td>$1.28M (investment)</td></tr>
+      <tr><td>2</td><td>$0.38M</td></tr>
+      <tr><td>3</td><td>$0.67M</td></tr>
+      <tr><td>4</td><td>$1.45M</td></tr>
+      <tr><td>5</td><td>$1.89M</td></tr>
+    </table>
+    <p><strong>NPV:</strong> $618,609 &nbsp; | &nbsp; <strong>IRR:</strong> 44.2% (above 20%).</p>
   </div>
 
   <div class="bp-section">
@@ -196,19 +223,21 @@
 
   <div class="bp-section">
     <h2>13. Conclusions</h2>
-    <ul>
-      <li>Project cost: $19.5 million</li>
-      <li>Financing: equity 15%, investments 56%, debt 29%</li>
-      <li>Cumulative retained earnings: $4.59M</li>
-      <li>Payback: 4 years</li>
-      <li>Break-even: 12.5% of production program</li>
-      <li>IRR: 44.2%</li>
-      <li>NPV: $618,609</li>
-      <li>Company value: $5.79M</li>
-    </ul>
+    <table>
+      <tr><th>Indicator</th><th>Value</th></tr>
+      <tr><td>Project cost</td><td>$19.5 million</td></tr>
+      <tr><td>Financing</td><td>Equity 15%, investments 56%, debt 29%</td></tr>
+      <tr><td>Cumulative retained earnings</td><td>$4.59M</td></tr>
+      <tr><td>Payback</td><td>4 years</td></tr>
+      <tr><td>Break-even</td><td>12.5% of production program</td></tr>
+      <tr><td>IRR</td><td>44.2%</td></tr>
+      <tr><td>NPV</td><td>$618,609</td></tr>
+      <tr><td>Company value</td><td>$5.79M</td></tr>
+    </table>
   </div>
 </div>
 
+<!-- Ticker 2: bottom -->
 <div class="ticker">
   <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
 </div>
