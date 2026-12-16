@@ -6,35 +6,6 @@
   <title>CEBIL UAE — Islamic Finance & Green Infrastructure</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #0a3d62;
-      color: #fff;
-      padding: 10px 25px;
-      font-size: 0.95rem;
-    }
-    .top-bar .company-name {
-      font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-    .islamic-banner {
-      background: #eaf4fb;
-      text-align: center;
-      padding: 18px 20px;
-      border-bottom: 2px solid #f6b93b;
-      font-size: 0.95rem;
-      color: #16222e;
-    }
-    .islamic-banner strong {
-      color: #0a3d62;
-    }
-    .quran {
-      font-style: italic;
-      color: #0a3d62;
-      margin: 6px 0 0;
-    }
     .ticker {
       overflow: hidden;
       white-space: nowrap;
@@ -52,26 +23,44 @@
       0% { transform: translateX(0); }
       100% { transform: translateX(-100%); }
     }
+    .islamic-banner {
+      background: #eaf4fb;
+      text-align: center;
+      padding: 18px 20px;
+      border-bottom: 2px solid #f6b93b;
+      font-size: 0.95rem;
+      color: #16222e;
+    }
+    .islamic-banner strong { color: #0a3d62; }
+    .arabic {
+      font-size: 1.3rem;
+      color: #0a3d62;
+      margin: 10px 0 4px;
+      font-family: 'Traditional Arabic', 'Amiri', serif;
+    }
+    .quran-translation {
+      font-style: italic;
+      color: #52667a;
+      margin: 0;
+    }
   </style>
 </head>
 <body>
 
+<!-- Ticker 1: top -->
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
+
 <header>
-  <div class="top-bar">
-    <div>CEBIL UAE — Green Infrastructure &amp; Islamic Finance</div>
-    <div class="company-name">CEBIL UAE</div>
-  </div>
-  <div class="islamic-banner">
-    <p><strong>Islamic Finance</strong> — investments based on Sharia principles: prohibition of riba (interest), risk and profit sharing, and investment only in halal sectors. CEBIL UAE structures projects using murabaha, ijarah, mudaraba and sukuk.</p>
-    <p class="quran">“Allah has permitted trade and forbidden riba” (Quran, 2:275).</p>
-  </div>
-  <div class="ticker">
-    <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
-  </div>
-  <div class="ticker">
-    <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
-  </div>
+  <h1>CEBIL UAE — Green Infrastructure &amp; Islamic Finance</h1>
 </header>
+
+<div class="islamic-banner">
+  <p><strong>Islamic Finance</strong> — investments based on Sharia principles: prohibition of riba (interest), risk and profit sharing, and investment only in halal sectors. We structure projects using murabaha, ijarah, mudaraba and sukuk.</p>
+  <p class="arabic">اللَّهُ أَحَلَّ الْبَيْعَ وَحَرَّمَ الرِّبَا</p>
+  <p class="quran-translation">“Allah has permitted trade and forbidden riba” (Quran, 2:275).</p>
+</div>
 
 <nav>
   <a href="index.html">Home</a>
@@ -82,14 +71,15 @@
   <a href="textile.html">Textile</a>
   <a href="construction.html">Construction</a>
   <a href="international.html">International</a>
+  <a href="marketplace.html">Marketplace</a>
 </nav>
 
 <div class="container">
 
-  <h2>General Investment Information</h2>
-  <p>CEBIL UAE is an international investment and engineering company focused on green infrastructure, waste recycling and circular economy in Central Asia, Southeast Asia and the Indian Ocean. We structure bankable projects using Islamic finance, MIGA guarantees, EBRD loans and carbon credits.</p>
+  <h2>About the Company</h2>
+  <p><strong>CEBIL UAE</strong> is an international investment and engineering company focused on green infrastructure, waste recycling and circular economy in Central Asia, Southeast Asia and the Indian Ocean. We structure bankable projects using Islamic finance, MIGA guarantees, EBRD loans and carbon credits.</p>
 
-  <h2>By Sector</h2>
+  <h2>Investment Sectors</h2>
   <div class="card-grid">
     <div class="card"><h2>♻️ Waste Oil</h2><p>Used oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
     <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
@@ -99,7 +89,7 @@
     <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
   </div>
 
-  <h2>By Country</h2>
+  <h2>Geographic Portfolio</h2>
   <div class="ref-grid">
     <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Composite Pipes, Grain, Textile, Construction.</p></div>
     <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction.</p></div>
@@ -129,7 +119,13 @@
   </div>
 </div>
 
+<!-- Ticker 2: bottom -->
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
 <footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. All rights reserved.</p>
   <p>Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
