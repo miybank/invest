@@ -15,20 +15,20 @@
 <nav>
   <a href="index.html">Home</a>
   <a href="oil.html">Waste Oil</a>
-  <a href="biogas.html">Biogas / Bio-CNG</a>
-  <a href="pipes.html">Composite Pipes</a>
-  <a href="grain.html">Grain Processing</a>
-  <a href="textile.html">Textile Recycling</a>
-  <a href="construction.html">Construction Waste</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="construction.html">Construction</a>
+  <a href="international.html">International</a>
 </nav>
 
 <div class="container">
-
   <h2>Project Overview</h2>
   <p>Network of <strong>39 modular complexes</strong> (3 per region) processing used technical oils (UTO) and food oils into diesel and biodiesel. Total investment: <strong>$19.5 million</strong>.</p>
 
   <h2>Technology & Process</h2>
-  <p><strong>Pyrolysis</strong> for UTO (thermal decomposition without oxygen) and <strong>transesterification</strong> for food oils (methanol + catalyst). Output: diesel fraction (~70%) and biodiesel (~90%).</p>
+  <p><strong>Pyrolysis</strong> for UTO (thermal decomposition without oxygen) and <strong>transesterification</strong> for food oils. Output: diesel fraction (~70%) and biodiesel (~90%).</p>
 
   <h2>Equipment & Indicative Prices</h2>
   <table>
@@ -44,9 +44,9 @@
 
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
-    <div class="ref"><h4>China</h4><p>Shangqiu Sihai — 5 t/day pyrolysis plant, operating since 2022.</p></div>
-    <div class="ref"><h4>Turkey</h4><p>Eko Recycle — 2 t/day waste oil recycling, operating since 2021.</p></div>
-    <div class="ref"><h4>India</h4><p>BioDiesel Tech — 1.3 t/day transesterification, operating since 2023.</p></div>
+    <div class="ref"><h4>China</h4><p>Shangqiu Sihai — 5 t/day pyrolysis, since 2022.</p></div>
+    <div class="ref"><h4>Turkey</h4><p>Eko Recycle — 2 t/day, since 2021.</p></div>
+    <div class="ref"><h4>India</h4><p>BioDiesel Tech — 1.3 t/day transesterification, since 2023.</p></div>
   </div>
 
   <h2>Photos & Video</h2>
@@ -54,7 +54,6 @@
 
   <h2>Carbon Calculator (Waste Oil)</h2>
   <div class="calculator">
-    <h3>Avoided CO₂ from waste oil recycling</h3>
     <label>Annual volume of waste oil (tonnes):</label>
     <input id="oil_t" type="number" value="1000" min="1">
     <button class="btn" onclick="calcOil()">Calculate</button>
@@ -62,15 +61,13 @@
   </div>
 </div>
 
-<footer>
-  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p>
-</footer>
+<footer><p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p></footer>
 
 <script>
 function calcOil(){
   const t = parseFloat(document.getElementById('oil_t').value)||0;
   const co2 = t*2.9;
-  document.getElementById('oil_result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong><br>Based on ~2.9 t CO₂ per tonne of waste oil avoided.';
+  document.getElementById('oil_result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
 }
 </script>
 </body>
