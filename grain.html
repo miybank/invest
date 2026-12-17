@@ -2,14 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <title>Grain Processing — Mini Agro-Complexes</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
+    .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+    .bp-hero { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding:35px 20px; text-align:center; border-radius:12px; margin-bottom:25px; }
+    .bp-hero h2 { margin:0 0 8px; font-size:1.8rem; }
+    .bp-hero p { margin:0; opacity:.9; }
+    .bp-btn { display:inline-block; margin-top:18px; background:#f6b93b; color:#0a3d62; padding:14px 32px; border-radius:30px; text-decoration:none; font-weight:700; font-size:1.05rem; transition:background .2s, transform .2s; }
+    .bp-btn:hover { background:#e0a82e; transform:translateY(-2px); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:20px 0; }
+    .gallery img { width:100%; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
+    .video-box { margin:15px 0; }
+    .video-box video { width:100%; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,.12); }
+    .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
+    .qr-block img { width:140px; height:140px; object-fit:contain; }
+    .qr-block p { margin:0; font-size:.95rem; }
+  </style>
 </head>
 <body>
 
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
+
 <header>
   <h1>Mini Agro-Complexes (100 t/day)</h1>
-  <p>Flour, cereals, pasta, bakery, feed, yeast</p>
+  <p>Flour, cereals, pasta, bakery, animal feed, yeast</p>
 </header>
 
 <nav>
@@ -20,21 +42,63 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="construction.html">Construction</a>
-  <a href="international.html">International</a>
+  <a href="international.html">Global Portfolio</a>
+  <a href="marketplace.html">Marketplace</a>
 </nav>
 
 <div class="container">
-  <h2>Project Overview</h2>
-  <p>Mini agro-complexes (100 t/day): mill, cereal line, pasta, bakery, feed, yeast. Cost: from <strong>$1.4 million</strong> per complex.</p>
 
-  <h2>Equipment & Prices</h2>
+  <div class="bp-hero">
+    <h2>Mini Agro-Complexes (100 t/day)</h2>
+    <p>Full-cycle grain processing • $1.4M per complex • Solar + biogas</p>
+    <a href="grain_bp.html" class="bp-btn">Open Feasibility Study →</a>
+  </div>
+
+  <h2>Project Overview</h2>
+  <p>Mini agro-complexes (100 t/day): mill, cereal line, pasta, bakery, feed mill, yeast module. Cost: from <strong>$1.4 million</strong> per complex. Solar panels (2×200 kW) and biogas unit for energy self-sufficiency.</p>
+
+  <h2>Technology &amp; Process</h2>
+  <p>Grain intake → cleaning → milling → flour, cereals, bran → pasta line → bakery → feed mill → yeast module. Bran and waste used for feed and biogas.</p>
+
+  <h2>Equipment &amp; Indicative Prices</h2>
   <table>
-    <tr><th>Equipment</th><th>Price</th><th>Manufacturer</th></tr>
-    <tr><td>Flour mill 100 t/day</td><td>from $600,000</td><td>China (Anyang), Turkey</td></tr>
-    <tr><td>Pasta line (200 kg/h)</td><td>$32,000</td><td>China</td></tr>
-    <tr><td>Mini bakery (200 kg/day)</td><td>$12,000</td><td>China, Turkey</td></tr>
-    <tr><td>Feed mill (1 t/h)</td><td>$3,500</td><td>China</td></tr>
+    <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
+    <tr><td>Flour mill</td><td>100 t/day</td><td>from $600,000</td><td>China (Anyang), Turkey</td></tr>
+    <tr><td>Pasta line</td><td>200 kg/h</td><td>$32,000</td><td>China</td></tr>
+    <tr><td>Mini bakery</td><td>200 kg/day</td><td>$12,000</td><td>China, Turkey</td></tr>
+    <tr><td>Feed mill</td><td>1 t/h</td><td>$3,500</td><td>China</td></tr>
+    <tr><td>Solar panels (2×200 kW)</td><td>400 kW</td><td>$132,000</td><td>China, Europe</td></tr>
   </table>
+
+  <h2>Feasibility (per complex)</h2>
+  <p>CAPEX $1.4M. Revenue $1.2M/year. OPEX $0.8M/year. Gross profit $0.4M/year. Payback 3–4 years.</p>
+
+  <h2>Photos &amp; Video</h2>
+  <div class="gallery">
+    <img src="grain_1.png" alt="Flour mill">
+    <img src="grain_2.png" alt="Pasta line">
+    <img src="grain_3.png" alt="Mini bakery">
+    <img src="grain_4.png" alt="Feed mill">
+  </div>
+  <div class="video-box">
+    <video controls>
+      <source src="grain_process.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <h2>Scan QR — Full Feasibility Study</h2>
+  <div class="qr-block">
+    <img src="qr_grain_bp.png" alt="QR code to Feasibility Study">
+    <p>Scan this QR code to open the detailed Feasibility Study for Grain Processing on your phone.</p>
+  </div>
+
+  <h2>Where Analogues Operate</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>China</h4><p>Anyang — flour mills and feed lines, since 2021.</p></div>
+    <div class="ref"><h4>Turkey</h4><p>Compact agro-complexes, since 2022.</p></div>
+    <div class="ref"><h4>Uzbekistan</h4><p>Regional agro-complexes (100 t/day), since 2024.</p></div>
+  </div>
 
   <h2>Carbon Calculator (Grain)</h2>
   <div class="calculator">
@@ -45,7 +109,14 @@
   </div>
 </div>
 
-<footer><p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com</p></footer>
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
+<footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
 
 <script>
 function calcGrain(){
