@@ -21,6 +21,12 @@
     .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
     .qr-block img { width:140px; height:140px; object-fit:contain; }
     .qr-block p { margin:0; font-size:.95rem; }
+    .country-select { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
+    .country-select label { font-weight:600; color:#0a3d62; }
+    .country-select select { padding:8px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:.95rem; }
+    .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
+    .country-card h3 { margin:0 0 6px; color:#0a3d62; }
+    .country-card a { color:#0a3d62; font-weight:600; }
   </style>
 </head>
 <body>
@@ -41,12 +47,28 @@
   <a href="pipes.html">Pipes</a>
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
-  <a href="construction.html">Construction</a>
+  <a href="ewaste.html">E-Waste</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
 
 <div class="container">
+
+  <div class="country-select">
+    <label for="country">Select country / region:</label>
+    <select id="country" onchange="showCountry()">
+      <option value="">— Choose —</option>
+      <option value="uz">Uzbekistan</option>
+      <option value="kz">Kazakhstan</option>
+      <option value="kg">Kyrgyzstan</option>
+      <option value="mn">Mongolia</option>
+      <option value="kh">Cambodia</option>
+      <option value="id">Indonesia</option>
+      <option value="mu">Mauritius</option>
+    </select>
+  </div>
+
+  <div id="country_card" class="country-card"></div>
 
   <div class="bp-hero">
     <h2>Mini Agro-Complexes (100 t/day)</h2>
@@ -69,9 +91,6 @@
     <tr><td>Feed mill</td><td>1 t/h</td><td>$3,500</td><td>China</td></tr>
     <tr><td>Solar panels (2×200 kW)</td><td>400 kW</td><td>$132,000</td><td>China, Europe</td></tr>
   </table>
-
-  <h2>Feasibility (per complex)</h2>
-  <p>CAPEX $1.4M. Revenue $1.2M/year. OPEX $0.8M/year. Gross profit $0.4M/year. Payback 3–4 years.</p>
 
   <h2>Photos &amp; Video</h2>
   <div class="gallery">
@@ -119,6 +138,23 @@
 </footer>
 
 <script>
+const countries = {
+  uz: {name:"Uzbekistan", text:"Mini agro-complexes (100 t/day). ~$1.4M per complex. Status: active.", link:"international.html#uzbekistan"},
+  kz: {name:"Kazakhstan", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
+  kg: {name:"Kyrgyzstan", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
+  mn: {name:"Mongolia", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
+  kh: {name:"Cambodia", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#cambodia"},
+  id: {name:"Indonesia", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#indonesia"},
+  mu: {name:"Mauritius", text:"Sugar cane processing (planned). Link to Global Portfolio.", link:"international.html#mauritius"}
+};
+function showCountry(){
+  const v = document.getElementById('country').value;
+  const card = document.getElementById('country_card');
+  if(!v){ card.style.display='none'; card.innerHTML=''; return; }
+  const c = countries[v];
+  card.style.display='block';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+}
 function calcGrain(){
   const t = parseFloat(document.getElementById('g_t').value)||0;
   const co2 = t*0.2;
