@@ -38,7 +38,7 @@
   <a href="pipes.html">Pipes</a>
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
-  <a href="construction.html">Construction</a>
+  <a href="ewaste.html">E-Waste</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -54,12 +54,12 @@
     <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN100–DN1600 for water and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
     <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
     <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
-    <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
+    <div class="card"><h2>💻 E-Waste</h2><p>Electronic waste → precious metals and clean materials.</p><a href="ewaste.html" class="btn">Details</a></div>
   </div>
 
   <h2>Geographic Portfolio</h2>
   <div class="ref-grid">
-    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Composite Pipes, Grain, Textile, Construction.</p></div>
+    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Composite Pipes, Grain, Textile, E-Waste.</p></div>
     <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction.</p></div>
     <div class="ref"><h4>Kazakhstan</h4><p>Textile, Construction.</p></div>
     <div class="ref"><h4>Mongolia</h4><p>Textile, Waste Oil, Biogas.</p></div>
@@ -78,7 +78,7 @@
       <option value="pipes">Composite Pipes (12 plants)</option>
       <option value="grain">Grain Processing</option>
       <option value="textile">Textile Recycling</option>
-      <option value="construction">Construction Waste</option>
+      <option value="ewaste">E-Waste</option>
     </select>
     <label>Annual throughput (tonnes):</label>
     <input id="throughput" type="number" value="1000" min="1">
@@ -107,7 +107,7 @@ function calcCO2(){
   if(p==='pipes') f=0.5;
   if(p==='grain') f=0.2;
   if(p==='textile') f=1.5;
-  if(p==='construction') f=0.3;
+  if(p==='ewaste') f=1.2;
   const co2 = t*f;
   document.getElementById('result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
 }
