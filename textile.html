@@ -27,6 +27,8 @@
     .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
     .country-card h3 { margin:0 0 6px; color:#0a3d62; }
     .country-card a { color:#0a3d62; font-weight:600; }
+    .phase { background:#fff; border-radius:12px; padding:22px; margin:20px 0; box-shadow:0 4px 14px rgba(0,0,0,.08); }
+    .phase h2 { color:#0a3d62; border-bottom:2px solid #f6b93b; padding-bottom:8px; }
   </style>
 </head>
 <body>
@@ -73,15 +75,26 @@
 
   <div class="bp-hero">
     <h2>Textile Waste Recycling</h2>
-    <p>12 collection points + 1 plant • $2 million • Payback 3–4 years</p>
+    <p>Phase 1: collection + fibre • Phase 2: pyrolysis + materials • $2M base</p>
     <a href="textile_bp.html" class="bp-btn">Open Feasibility Study →</a>
   </div>
 
-  <h2>Project Overview</h2>
-  <p>12 collection points and 1 plant converting used clothes and textile waste into regenerated fibre. Cost: <strong>$2 million</strong>.</p>
+  <div class="phase">
+    <h2>Phase 1 — Collection, Sorting, Regenerated Fibre</h2>
+    <p>12 collection points (one per region) and 1 central plant: collection → sorting → rag tearing (fibre opening) → spinning into regenerated yarn. Output: regenerated fibre for furniture fabrics, denim, carpets and non-woven materials. <strong>$2 million</strong>.</p>
+  </div>
 
-  <h2>Technology &amp; Process</h2>
-  <p>Mechanical recycling: collection, sorting, rag tearing (fibre opening), spinning into regenerated yarn. Output: regenerated fibre for furniture fabrics, denim, carpets and non-woven materials.</p>
+  <div class="phase">
+    <h2>Phase 2 — Pyrolysis &amp; Finished Materials (development)</h2>
+    <p><strong>Pyrolysis of synthetic textile waste</strong> (polyester, mixed fabrics): thermal decomposition without oxygen → pyrolysis oil (fuel), carbon black, gas (reused for heating).</p>
+    <p><strong>Finished materials from regenerated fibre:</strong></p>
+    <ul>
+      <li>Non-woven fabrics (insulation, geotextiles, filters).</li>
+      <li>Fabrics for work gloves and protective clothing.</li>
+      <li>Denim fabrics (recycled cotton blends).</li>
+    </ul>
+    <p><strong>Investment:</strong> additional <strong>~$1.5–2 million</strong> (pyrolysis unit + non-woven line + weaving).</p>
+  </div>
 
   <h2>Equipment &amp; Indicative Prices</h2>
   <table>
@@ -90,6 +103,8 @@
     <tr><td>Spinning line</td><td>500–1000 t/year</td><td>$700,000</td><td>China, Turkey</td></tr>
     <tr><td>Sorting equipment</td><td>set</td><td>$20,000</td><td>China</td></tr>
     <tr><td>Baling press</td><td>set</td><td>$15,000</td><td>China</td></tr>
+    <tr><td>Pyrolysis unit (synthetic textile)</td><td>1–2 t/day</td><td>$250,000</td><td>China, Turkey</td></tr>
+    <tr><td>Non-woven line</td><td>500 t/year</td><td>$300,000</td><td>China, Europe</td></tr>
   </table>
 
   <h2>Photos &amp; Video</h2>
@@ -110,6 +125,14 @@
   <div class="qr-block">
     <img src="qr_textile_bp.png" alt="QR code to Feasibility Study">
     <p>Scan this QR code to open the detailed Feasibility Study for Textile Waste Recycling on your phone.</p>
+  </div>
+
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>Textile recycling — 8–9 points + plant. <a href="textile_kz_bp.html">Business plan →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>Textile recycling — 6 points + plant. <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>Textile recycling — 6 points + plant. <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Cambodia</h4><p>Textile recycling — 8–9 points + plant. <a href="international.html#cambodia">Global Portfolio →</a></p></div>
   </div>
 
   <h2>Where Analogues Operate</h2>
@@ -139,11 +162,11 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"12 collection points + plant. ~$2M. Status: active.", link:"international.html#uzbekistan"},
-  kz: {name:"Kazakhstan", text:"Textile recycling project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
-  kg: {name:"Kyrgyzstan", text:"Textile recycling project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
-  mn: {name:"Mongolia", text:"Textile recycling project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
-  kh: {name:"Cambodia", text:"Textile recycling project (planned). Link to Global Portfolio.", link:"international.html#cambodia"},
+  uz: {name:"Uzbekistan", text:"12 collection points + plant. ~$2M (Phase 1). Status: active.", link:"international.html#uzbekistan"},
+  kz: {name:"Kazakhstan", text:"Textile recycling project — 8–9 points + plant. ~$1.4M. Business plan available.", link:"textile_kz_bp.html"},
+  kg: {name:"Kyrgyzstan", text:"Textile recycling — 6 points + plant. ~$1M. Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
+  mn: {name:"Mongolia", text:"Textile recycling — 6 points + plant. ~$1M. Link to Global Portfolio.", link:"international.html#mongolia"},
+  kh: {name:"Cambodia", text:"Textile recycling — 8–9 points + plant. ~$1.4M. Link to Global Portfolio.", link:"international.html#cambodia"},
   id: {name:"Indonesia", text:"Textile recycling project (planned). Link to Global Portfolio.", link:"international.html#indonesia"},
   mu: {name:"Mauritius", text:"Sugar cane processing (planned). Link to Global Portfolio.", link:"international.html#mauritius"}
 };
@@ -153,7 +176,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcTex(){
   const t = parseFloat(document.getElementById('tex_t').value)||0;
