@@ -49,6 +49,7 @@
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
   <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -112,6 +113,13 @@
     <p>Scan this QR code to open the detailed Feasibility Study for E-Waste Recycling on your phone.</p>
   </div>
 
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>E-waste project (planned). <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>E-waste project (planned). <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>E-waste project (planned). <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+  </div>
+
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
     <div class="ref"><h4>China</h4><p>PCB processing plants, since 2020.</p></div>
@@ -139,7 +147,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"1 plant + 12 collection points. ~$3.8M. Status: active.", link:"international.html#uzbekistan"},
+  uz: {name:"Uzbekistan", text:"1 plant + 12 collection points. ~$3.8M. Status: active.", link:"ewaste_bp.html"},
   kz: {name:"Kazakhstan", text:"E-waste project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"E-waste project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"E-waste project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
@@ -153,7 +161,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcEw(){
   const t = parseFloat(document.getElementById('ew_t').value)||0;
