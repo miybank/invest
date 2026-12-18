@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Yangi EcoRoof — Solar Rooftops</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
+    .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+    .bp-hero { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding:35px 20px; text-align:center; border-radius:12px; margin-bottom:25px; }
+    .bp-hero h2 { margin:0 0 8px; font-size:1.8rem; }
+    .bp-hero p { margin:0; opacity:.9; }
+    .bp-btn { display:inline-block; margin-top:18px; background:#f6b93b; color:#0a3d62; padding:14px 32px; border-radius:30px; text-decoration:none; font-weight:700; font-size:1.05rem; transition:background .2s, transform .2s; }
+    .bp-btn:hover { background:#e0a82e; transform:translateY(-2px); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:20px 0; }
+    .gallery img { width:100%; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
+    .video-box { margin:15px 0; }
+    .video-box video { width:100%; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,.12); }
+    .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
+    .qr-block img { width:140px; height:140px; object-fit:contain; }
+    .qr-block p { margin:0; font-size:.95rem; }
+    .country-select { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
+    .country-select label { font-weight:600; color:#0a3d62; }
+    .country-select select { padding:8px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:.95rem; }
+    .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
+    .country-card h3 { margin:0 0 6px; color:#0a3d62; }
+    .country-card a { color:#0a3d62; font-weight:600; }
+  </style>
+</head>
+<body>
+
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
+
+<header>
+  <h1>Yangi EcoRoof — Solar Rooftops</h1>
+  <p>Solar power stations on rooftops of multi-apartment buildings and kindergartens</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="oil.html">Waste Oil</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="ewaste.html">E-Waste</a>
+  <a href="international.html">Global Portfolio</a>
+  <a href="marketplace.html">Marketplace</a>
+</nav>
+
+<div class="container">
+
+  <div class="country-select">
+    <label for="country">Select country / region:</label>
+    <select id="country" onchange="showCountry()">
+      <option value="">— Choose —</option>
+      <option value="uz">Uzbekistan</option>
+      <option value="kz">Kazakhstan</option>
+      <option value="kg">Kyrgyzstan</option>
+      <option value="mn">Mongolia</option>
+      <option value="kh">Cambodia</option>
+      <option value="id">Indonesia</option>
+      <option value="mu">Mauritius</option>
+    </select>
+  </div>
+
+  <div id="country_card" class="country-card"></div>
+
+  <div class="bp-hero">
+    <h2>Yangi EcoRoof — Solar Rooftops</h2>
+    <p>1500 kW solar stations • 3.78 million kWh/year • Payback 5–7 years</p>
+    <a href="solar_bp.html" class="bp-btn">Open Feasibility Study →</a>
+  </div>
+
+  <h2>Project Overview</h2>
+  <p>Solar power stations on rooftops of multi-apartment buildings and kindergartens with hybrid mono-crystalline panels. Annual generation: 3.78 million kWh (605,426 kWh for houses + 3,183,165 kWh for EV charging and grid).</p>
+
+  <h2>Technology &amp; Process</h2>
+  <p>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers. Surplus sold to grid at "green" tariff; EV chargers monetize daytime generation.</p>
+
+  <h2>Equipment &amp; Indicative Prices</h2>
+  <table>
+    <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
+    <tr><td>PV panels (mono, Grade A)</td><td>1500 kW (2 × 750 kW)</td><td>$628,200</td><td>China, Europe</td></tr>
+    <tr><td>Transformers 1000 kVA (2 pcs)</td><td>set</td><td>$35,000</td><td>China, Turkey</td></tr>
+    <tr><td>Generator 630 kW</td><td>set</td><td>$32,150</td><td>China, Europe</td></tr>
+    <tr><td>EV Charger 120 kWh (6 sets)</td><td>6 pcs</td><td>$60,000</td><td>China, Europe</td></tr>
+    <tr><td>Roof fire safety system</td><td>set</td><td>$32,000</td><td>Local suppliers</td></tr>
+    <tr><td>Installation works (CMP)</td><td>—</td><td>$144,000</td><td>Local contractors</td></tr>
+  </table>
+
+  <h2>Photos &amp; Video</h2>
+  <div class="gallery">
+    <img src="solar_1.png" alt="Solar panels on rooftop">
+    <img src="solar_2.png" alt="EV charging station">
+    <img src="solar_3.png" alt="Inverters and transformer">
+    <img src="solar_4.png" alt="Solar station">
+  </div>
+  <div class="video-box">
+    <video controls>
+      <source src="solar_process.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <h2>Scan QR — Full Feasibility Study</h2>
+  <div class="qr-block">
+    <img src="qr_solar_bp.png" alt="QR code to Feasibility Study">
+    <p>Scan this QR code to open the detailed Feasibility Study for Yangi EcoRoof on your phone.</p>
+  </div>
+
+  <h2>Where Analogues Operate</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>China</h4><p>Rooftop solar systems, since 2020.</p></div>
+    <div class="ref"><h4>Germany</h4><p>Rooftop PV + EV charging, since 2019.</p></div>
+    <div class="ref"><h4>UAE</h4><p>Rooftop solar with grid feed-in, since 2021.</p></div>
+  </div>
+
+  <h2>Carbon Calculator (Solar)</h2>
+  <div class="calculator">
+    <label>Annual generation (million kWh):</label>
+    <input id="sol_m" type="number" value="3.78" step="0.01" min="0.01">
+    <button class="btn" onclick="calcSolar()">Calculate</button>
+    <div class="calc-result" id="sol_res">Press Calculate.</div>
+  </div>
+</div>
+
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
+<footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
+
+<script>
+const countries = {
+  uz: {name:"Uzbekistan", text:"1500 kW rooftop solar + EV charging. ~$1M. Status: active.", link:"international.html#uzbekistan"},
+  kz: {name:"Kazakhstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
+  kg: {name:"Kyrgyzstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
+  mn: {name:"Mongolia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
+  kh: {name:"Cambodia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#cambodia"},
+  id: {name:"Indonesia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#indonesia"},
+  mu: {name:"Mauritius", text:"Sugar cane processing (planned). Link to Global Portfolio.", link:"international.html#mauritius"}
+};
+function showCountry(){
+  const v = document.getElementById('country').value;
+  const card = document.getElementById('country_card');
+  if(!v){ card.style.display='none'; card.innerHTML=''; return; }
+  const c = countries[v];
+  card.style.display='block';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+}
+function calcSolar(){
+  const m = parseFloat(document.getElementById('sol_m').value)||0;
+  const co2 = m*1000*0.4;
+  document.getElementById('sol_res').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
+}
+</script>
+</body>
+</html>
