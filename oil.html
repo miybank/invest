@@ -49,6 +49,7 @@
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
   <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -112,6 +113,14 @@
     <p>Scan this QR code to open the detailed Feasibility Study for Eco One Group on your phone.</p>
   </div>
 
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>19 modular units. ~$9.75M. <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>19 modular units. ~$9.75M. <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>19 modular units. ~$9.75M. <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Cambodia</h4><p>19 modular units. ~$9.75M. <a href="international.html#cambodia">Global Portfolio →</a></p></div>
+  </div>
+
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
     <div class="ref"><h4>China</h4><p>Shangqiu Sihai — 5 t/day pyrolysis, since 2022.</p></div>
@@ -139,7 +148,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"39 modular units. Investment: ~$19.5M. Status: active.", link:"international.html#uzbekistan"},
+  uz: {name:"Uzbekistan", text:"39 modular units. Investment: ~$19.5M. Status: active.", link:"oil_bp.html"},
   kz: {name:"Kazakhstan", text:"19 modular units. Investment: ~$9.75M. Status: negotiation.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"19 modular units. Investment: ~$9.75M. Status: negotiation.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"19 modular units. Investment: ~$9.75M. Status: negotiation.", link:"international.html#mongolia"},
@@ -153,7 +162,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcOil(){
   const t = parseFloat(document.getElementById('oil_t').value)||0;
