@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>CEBIL UAE — Islamic Finance & Green Infrastructure</title>
+  <title>CEBIL UAE — Islamic Finance &amp; Green Infrastructure</title>
   <link rel="stylesheet" href="style.css">
   <style>
     .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
@@ -39,6 +39,7 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="solar.html">Solar</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -50,16 +51,17 @@
   <h2>Investment Sectors</h2>
   <div class="card-grid">
     <div class="card"><h2>♻️ Waste Oil</h2><p>Used oils → diesel and biodiesel.</p><a href="oil.html" class="btn">Details</a></div>
-    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
+    <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane, CO₂ and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
     <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN100–DN1600 for water and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
     <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
     <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
     <div class="card"><h2>💻 E-Waste</h2><p>Electronic waste → precious metals and clean materials.</p><a href="ewaste.html" class="btn">Details</a></div>
+    <div class="card"><h2>☀️ Solar Rooftops</h2><p>Rooftop solar stations + EV charging (Yangi EcoRoof).</p><a href="solar.html" class="btn">Details</a></div>
   </div>
 
   <h2>Geographic Portfolio</h2>
   <div class="ref-grid">
-    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Composite Pipes, Grain, Textile, E-Waste.</p></div>
+    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Pipes, Grain, Textile, E-Waste, Solar, Construction.</p></div>
     <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction.</p></div>
     <div class="ref"><h4>Kazakhstan</h4><p>Textile, Construction.</p></div>
     <div class="ref"><h4>Mongolia</h4><p>Textile, Waste Oil, Biogas.</p></div>
@@ -79,8 +81,9 @@
       <option value="grain">Grain Processing</option>
       <option value="textile">Textile Recycling</option>
       <option value="ewaste">E-Waste</option>
+      <option value="solar">Solar Rooftops (1500 kW)</option>
     </select>
-    <label>Annual throughput (tonnes):</label>
+    <label>Annual throughput (tonnes or kWh):</label>
     <input id="throughput" type="number" value="1000" min="1">
     <button class="btn" onclick="calcCO2()">Calculate</button>
     <div class="calc-result" id="result">Enter data and press Calculate.</div>
@@ -108,6 +111,7 @@ function calcCO2(){
   if(p==='grain') f=0.2;
   if(p==='textile') f=1.5;
   if(p==='ewaste') f=1.2;
+  if(p==='solar') f=0.4;
   const co2 = t*f;
   document.getElementById('result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
 }
