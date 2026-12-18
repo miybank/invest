@@ -48,6 +48,8 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -77,10 +79,10 @@
   </div>
 
   <h2>Project Overview</h2>
-  <p>Creation of <strong>12 biogas complexes</strong> (one per region) processing livestock waste into biomethane (Bio-CNG), liquid CO₂ and organic fertilisers. Total investment: <strong>$13.5 million</strong> (including CO₂ liquefaction).</p>
+  <p>Creation of <strong>12 biogas complexes</strong> (one per region) processing livestock waste into biomethane (Bio-CNG), liquid CO₂ and organic fertilisers. Total investment: <strong>$13.5 million</strong>.</p>
 
   <h2>Technology &amp; Process</h2>
-  <p><strong>Anaerobic digestion</strong> → biogas upgrading (90–97% methane) → compression to 200–250 atm (Bio-CNG). Separated CO₂ is liquefied and sold (food industry, greenhouses, dry ice). Digestate is used as organic fertiliser.</p>
+  <p><strong>Anaerobic digestion</strong> → biogas upgrading (90–97% methane) → compression to 200–250 atm (Bio-CNG). Separated CO₂ is liquefied and sold. Digestate is used as organic fertiliser.</p>
 
   <h2>Equipment &amp; Indicative Prices</h2>
   <table>
@@ -92,9 +94,6 @@
     <tr><td>Compressor (200–250 atm)</td><td>set</td><td>$50,000</td><td>China, Germany</td></tr>
     <tr><td>Bio-CNG refuelling module</td><td>set</td><td>$30,000</td><td>China, Turkey</td></tr>
   </table>
-
-  <h2>CO₂ Utilization</h2>
-  <p>CO₂ separated during biogas upgrading is compressed and liquefied, then sold to food industry, greenhouses (CO₂ fertilization), dry ice production, and concrete mineralization. Volume: ~6,000 t/year (12 complexes). Conservative income: <strong>$600K/year</strong>; optimistic: <strong>$1.8M/year</strong>.</p>
 
   <h2>Photos &amp; Video</h2>
   <div class="gallery">
@@ -114,6 +113,14 @@
   <div class="qr-block">
     <img src="qr_biogas_bp.png" alt="QR code to Feasibility Study">
     <p>Scan this QR code to open the detailed Feasibility Study for UzBio-CNG Metan on your phone.</p>
+  </div>
+
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>6 complexes. ~$6.75M. <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>6 complexes. ~$6.75M. <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>6 complexes. ~$6.75M. <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Cambodia</h4><p>6 complexes. ~$6.75M. <a href="international.html#cambodia">Global Portfolio →</a></p></div>
   </div>
 
   <h2>Where Analogues Operate</h2>
@@ -143,7 +150,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"12 complexes. Investment: ~$13.5M. Status: active.", link:"international.html#uzbekistan"},
+  uz: {name:"Uzbekistan", text:"12 complexes. Investment: ~$13.5M. Status: active.", link:"biogas_bp.html"},
   kz: {name:"Kazakhstan", text:"6 complexes. Investment: ~$6.75M. Status: negotiation.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"6 complexes. Investment: ~$6.75M. Status: negotiation.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"6 complexes. Investment: ~$6.75M. Status: negotiation.", link:"international.html#mongolia"},
@@ -157,7 +164,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcBg(){
   const t = parseFloat(document.getElementById('bg_t').value)||0;
