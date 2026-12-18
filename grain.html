@@ -49,6 +49,7 @@
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
   <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -113,6 +114,13 @@
     <p>Scan this QR code to open the detailed Feasibility Study for Grain Processing on your phone.</p>
   </div>
 
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>Grain processing project (planned). <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>Grain processing project (planned). <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>Grain processing project (planned). <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+  </div>
+
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
     <div class="ref"><h4>China</h4><p>Anyang — flour mills and feed lines, since 2021.</p></div>
@@ -140,7 +148,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"Mini agro-complexes (100 t/day). ~$1.4M per complex. Status: active.", link:"international.html#uzbekistan"},
+  uz: {name:"Uzbekistan", text:"Mini agro-complexes (100 t/day). ~$1.4M per complex. Status: active.", link:"grain_bp.html"},
   kz: {name:"Kazakhstan", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"Grain processing project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
@@ -154,7 +162,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcGrain(){
   const t = parseFloat(document.getElementById('g_t').value)||0;
