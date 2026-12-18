@@ -49,6 +49,7 @@
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
   <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -111,6 +112,13 @@
     <p>Scan this QR code to open the detailed Feasibility Study for Composite Pipes on your phone.</p>
   </div>
 
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Indonesia</h4><p>12 plants, DN100–DN1600, 100 km/year each. <a href="international.html#indonesia">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kazakhstan</h4><p>Composite pipes project (planned). <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>Composite pipes project (planned). <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
+  </div>
+
   <h2>Where Analogues Operate</h2>
   <div class="ref-grid">
     <div class="ref"><h4>China</h4><p>Hengrun — GRP pipe lines DN100–DN1600, since 2021.</p></div>
@@ -138,7 +146,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"12 plants, DN100–DN1600. Investment: ~$24M. Status: active.", link:"international.html#uzbekistan"},
+  uz: {name:"Uzbekistan", text:"12 plants, DN100–DN1600. Investment: ~$24M. Status: active.", link:"pipes_bp.html"},
   kz: {name:"Kazakhstan", text:"Composite pipes project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"Composite pipes project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"Composite pipes project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
@@ -152,7 +160,7 @@ function showCountry(){
   if(!v){ card.style.display='none'; card.innerHTML=''; return; }
   const c = countries[v];
   card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open Global Portfolio →</a></p>';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
 }
 function calcPipes(){
   const km = parseFloat(document.getElementById('p_km').value)||0;
