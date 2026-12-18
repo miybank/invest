@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Artificial Diamonds — CVD &amp; HPHT</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
+    .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+    .bp-hero { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding:35px 20px; text-align:center; border-radius:12px; margin-bottom:25px; }
+    .bp-hero h2 { margin:0 0 8px; font-size:1.8rem; }
+    .bp-hero p { margin:0; opacity:.9; }
+    .bp-btn { display:inline-block; margin-top:18px; background:#f6b93b; color:#0a3d62; padding:14px 32px; border-radius:30px; text-decoration:none; font-weight:700; font-size:1.05rem; transition:background .2s, transform .2s; }
+    .bp-btn:hover { background:#e0a82e; transform:translateY(-2px); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:20px 0; }
+    .gallery img { width:100%; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
+    .video-box { margin:15px 0; }
+    .video-box video { width:100%; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,.12); }
+    .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
+    .qr-block img { width:140px; height:140px; object-fit:contain; }
+    .qr-block p { margin:0; font-size:.95rem; }
+    .country-select { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
+    .country-select label { font-weight:600; color:#0a3d62; }
+    .country-select select { padding:8px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:.95rem; }
+    .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
+    .country-card h3 { margin:0 0 6px; color:#0a3d62; }
+    .country-card a { color:#0a3d62; font-weight:600; }
+  </style>
+</head>
+<body>
+
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
+
+<header>
+  <h1>Artificial Diamonds — CVD &amp; HPHT</h1>
+  <p>12 CVD units + 12 HPHT presses — lab-grown diamonds with cutting and polishing</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="oil.html">Waste Oil</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="ewaste.html">E-Waste</a>
+  <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
+  <a href="international.html">Global Portfolio</a>
+  <a href="marketplace.html">Marketplace</a>
+</nav>
+
+<div class="container">
+
+  <div class="country-select">
+    <label for="country">Select country / region:</label>
+    <select id="country" onchange="showCountry()">
+      <option value="">— Choose —</option>
+      <option value="uz">Uzbekistan</option>
+      <option value="kz">Kazakhstan</option>
+      <option value="kg">Kyrgyzstan</option>
+      <option value="mn">Mongolia</option>
+      <option value="kh">Cambodia</option>
+      <option value="id">Indonesia</option>
+      <option value="mu">Mauritius</option>
+    </select>
+  </div>
+
+  <div id="country_card" class="country-card"></div>
+
+  <div class="bp-hero">
+    <h2>Artificial Diamonds — CVD &amp; HPHT</h2>
+    <p>12 CVD + 12 HPHT • $5–6M • Payback 3–4 years</p>
+    <a href="diamond_bp.html" class="bp-btn">Open Feasibility Study →</a>
+  </div>
+
+  <h2>Project Overview</h2>
+  <p>Creation of a lab-grown diamond production facility: <strong>12 CVD (Chemical Vapor Deposition) units</strong> + <strong>12 HPHT (High Pressure High Temperature) presses</strong>, with cutting and polishing lines. Output: jewelry diamonds (1 carat ~$100–800) and technical diamonds for tools and semiconductors.</p>
+
+  <h2>Technology &amp; Process</h2>
+  <p><strong>CVD:</strong> diamond growth from methane-hydrogen plasma at low pressure — high-purity crystals for jewelry and electronics.</p>
+  <p><strong>HPHT:</strong> synthesis at 5–6 GPa and 1300–1600°C with metal catalyst — large single crystals and technical diamonds.</p>
+  <p><strong>Cutting &amp; polishing:</strong> laser cutting, grinding, polishing — finished gemstones.</p>
+
+  <h2>Equipment &amp; Indicative Prices</h2>
+  <table>
+    <tr><th>Equipment</th><th>Quantity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
+    <tr><td>CVD unit</td><td>12</td><td>from $165,000 each</td><td>China, India, USA</td></tr>
+    <tr><td>HPHT press</td><td>12</td><td>from $165,000 each</td><td>China, Russia, India</td></tr>
+    <tr><td>Cutting &amp; polishing line</td><td>set</td><td>$300,000</td><td>China, India</td></tr>
+    <tr><td>Laboratory</td><td>set</td><td>$100,000</td><td>Local suppliers</td></tr>
+  </table>
+
+  <h2>Photos &amp; Video</h2>
+  <div class="gallery">
+    <img src="diamond_1.png" alt="CVD unit">
+    <img src="diamond_2.png" alt="HPHT press">
+    <img src="diamond_3.png" alt="Lab-grown diamonds">
+    <img src="diamond_4.png" alt="Cutting and polishing">
+  </div>
+  <div class="video-box">
+    <video controls>
+      <source src="diamond_process.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <h2>Scan QR — Full Feasibility Study</h2>
+  <div class="qr-block">
+    <img src="qr_diamond_bp.png" alt="QR code to Feasibility Study">
+    <p>Scan this QR code to open the detailed Feasibility Study for Artificial Diamonds on your phone.</p>
+  </div>
+
+  <h2>Other Countries</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>Kazakhstan</h4><p>12 CVD + 12 HPHT. <a href="diamond_kz_bp.html">Business plan →</a></p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>6 CVD + 6 HPHT. <a href="diamond_kg_bp.html">Business plan →</a></p></div>
+    <div class="ref"><h4>Mongolia</h4><p>6 CVD + 6 HPHT. <a href="diamond_mn_bp.html">Business plan →</a></p></div>
+    <div class="ref"><h4>Cambodia</h4><p>6 CVD + 6 HPHT. <a href="diamond_kh_bp.html">Business plan →</a></p></div>
+  </div>
+
+  <h2>Where Analogues Operate</h2>
+  <div class="ref-grid">
+    <div class="ref"><h4>India</h4><p>Lab-grown diamond production, since 2020.</p></div>
+    <div class="ref"><h4>China</h4><p>CVD/HPHT diamond plants, since 2019.</p></div>
+    <div class="ref"><h4>USA</h4><p>CVD diamond for electronics, since 2021.</p></div>
+  </div>
+</div>
+
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
+<footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
+
+<script>
+const countries = {
+  uz: {name:"Uzbekistan", text:"12 CVD + 12 HPHT. ~$5–6M. Status: active.", link:"diamond_bp.html"},
+  kz: {name:"Kazakhstan", text:"12 CVD + 12 HPHT. ~$5–6M. Business plan available.", link:"diamond_kz_bp.html"},
+  kg: {name:"Kyrgyzstan", text:"6 CVD + 6 HPHT. ~$3M. Business plan available.", link:"diamond_kg_bp.html"},
+  mn: {name:"Mongolia", text:"6 CVD + 6 HPHT. ~$3M. Business plan available.", link:"diamond_mn_bp.html"},
+  kh: {name:"Cambodia", text:"6 CVD + 6 HPHT. ~$3M. Business plan available.", link:"diamond_kh_bp.html"},
+  id: {name:"Indonesia", text:"Diamond project (planned). Link to Global Portfolio.", link:"international.html#indonesia"},
+  mu: {name:"Mauritius", text:"Diamond project (planned). Link to Global Portfolio.", link:"international.html#mauritius"}
+};
+function showCountry(){
+  const v = document.getElementById('country').value;
+  const card = document.getElementById('country_card');
+  if(!v){ card.style.display='none'; card.innerHTML=''; return; }
+  const c = countries[v];
+  card.style.display='block';
+  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
+}
+</script>
+</body>
+</html>
