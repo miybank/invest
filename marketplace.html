@@ -16,7 +16,8 @@
     .market-card .specs { font-size:.9rem; color:#52667a; margin:8px 0; }
     .market-card a { color:#0a3d62; font-weight:600; }
     .market-card ul { padding-left:18px; font-size:.9rem; }
-    .market-card .media { font-size:.8rem; color:#8a99a8; margin-top:6px; }
+    .market-card img { width:100%; height:170px; object-fit:cover; border-radius:8px; margin:10px 0; }
+    .media-caption { font-size:.8rem; color:#8a99a8; margin-top:4px; }
   </style>
 </head>
 <body>
@@ -27,7 +28,7 @@
 
 <header>
   <h1>Equipment Marketplace</h1>
-  <p>All equipment from CEBIL projects — prices, capacities, technologies, manufacturers</p>
+  <p>All equipment from CEBIL projects — prices, capacities, technologies, manufacturers, photos</p>
 </header>
 
 <nav>
@@ -49,300 +50,333 @@
   <h2>Solar Rooftops (Yangi EcoRoof)</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="solar_1.png" alt="PV panels">
       <h3>PV Panels (Mono, Grade A)</h3>
       <p class="price">$64.6 million (97.5 MW)</p>
       <p class="specs">Capacity: 97.5 MW • 520 buildings</p>
       <p><strong>Technology:</strong> Monocrystalline silicon, 550–600 W per panel, efficiency 21–22%.</p>
       <p><strong>Manufacturers:</strong> <a href="#">JINKO Solar (China)</a>, <a href="#">LONGi (China)</a>, <a href="#">RISEN Energy (China)</a>, <a href="#">Eco Green Energy (France)</a>.</p>
-      <p class="media">Media: solar_1.png</p>
+      <p class="media-caption">Photo: solar_1.png</p>
     </div>
     <div class="market-card">
+      <img src="solar_3.png" alt="Inverters">
       <h3>Inverters (MPPT, 3-phase)</h3>
       <p class="price">$8–12 million (97.5 MW)</p>
       <p class="specs">Capacity: 97.5 MW • On-grid</p>
       <p><strong>Technology:</strong> MPPT, 3-phase, 220/380V AC, 50/60 Hz.</p>
       <p><strong>Manufacturers:</strong> <a href="#">SOLIS (China)</a>, <a href="#">GOODWE (China)</a>, <a href="#">SOLAX POWER (China)</a>, <a href="#">SMA (Germany)</a>.</p>
-      <p class="media">Media: solar_3.png</p>
+      <p class="media-caption">Photo: solar_3.png</p>
     </div>
     <div class="market-card">
+      <img src="solar_2.png" alt="EV chargers">
       <h3>EV Chargers 120 kWh</h3>
       <p class="price">$7.8 million (780 units)</p>
       <p class="specs">780 units • 5 hours/day</p>
       <p><strong>Technology:</strong> DC fast charging, 120 kWh, CCS/CHAdeMO connectors.</p>
       <p><strong>Manufacturers:</strong> <a href="#">AHA Co., Ltd (South Korea)</a>, <a href="#">MT Makina (Turkey)</a>, <a href="#">ABB (Switzerland)</a>.</p>
-      <p class="media">Media: solar_2.png</p>
+      <p class="media-caption">Photo: solar_2.png</p>
     </div>
     <div class="market-card">
+      <img src="solar_4.png" alt="Solar station">
       <h3>PV Panels (Mono, High Power)</h3>
       <p class="price">$80–90 million (120+ MW)</p>
-      <p class="specs">Capacity: 120+ MW • large utility-scale</p>
+      <p class="specs">Capacity: 120+ MW • utility-scale</p>
       <p><strong>Technology:</strong> Bifacial monocrystalline, 600–700 W per panel, efficiency 22–23%.</p>
       <p><strong>Manufacturers:</strong> <a href="#">JINKO Solar (China)</a>, <a href="#">LONGi (China)</a>, <a href="#">Trina Solar (China)</a>, <a href="#">First Solar (USA)</a>.</p>
-      <p class="media">Media: solar_4.png</p>
+      <p class="media-caption">Photo: solar_4.png</p>
     </div>
   </div>
 
   <h2>Waste Oil Recycling (Eco One Group)</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="oil_1.png" alt="Pyrolysis unit">
       <h3>Modular Pyrolysis Unit (Small)</h3>
       <p class="price">$20,000 – $200,000</p>
       <p class="specs">Capacity: 1–5 t/day</p>
       <p><strong>Technology:</strong> Thermal decomposition without oxygen at 400–500°C. Output: diesel fraction (70%), carbon black, gas.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Shangqiu Sihai (China)</a>, <a href="#">Xinxiang Huayin (China)</a>, <a href="#">Chongqing Vbolt (China)</a>, <a href="#">SAKTHI VEERA (India)</a>.</p>
-      <p class="media">Media: oil_1.png</p>
+      <p class="media-caption">Photo: oil_1.png</p>
     </div>
     <div class="market-card">
+      <img src="oil_4.png" alt="Large pyrolysis">
       <h3>Modular Pyrolysis Unit (Large)</h3>
       <p class="price">$300,000 – $600,000</p>
       <p class="specs">Capacity: 10–15 t/day</p>
       <p><strong>Technology:</strong> Continuous pyrolysis, higher throughput, diesel fraction (70%).</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>, <a href="#">Turkey suppliers</a>.</p>
-      <p class="media">Media: oil_4.png</p>
+      <p class="media-caption">Photo: oil_4.png</p>
     </div>
     <div class="market-card">
+      <img src="oil_2.png" alt="Transesterification line">
       <h3>Transesterification Line (Small)</h3>
       <p class="price">$150,000 – $400,000</p>
       <p class="specs">Capacity: 1.3–5 t/day</p>
       <p><strong>Technology:</strong> Reaction with methanol and alkali catalyst. Output: biodiesel (90%), glycerol.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Henan Doing (China)</a>, <a href="#">Anyang (China)</a>, <a href="#">BioDiesel Tech (India)</a>.</p>
-      <p class="media">Media: oil_2.png</p>
+      <p class="media-caption">Photo: oil_2.png</p>
     </div>
     <div class="market-card">
+      <img src="oil_3.png" alt="Large biodiesel">
       <h3>Transesterification Line (Large)</h3>
       <p class="price">$500,000 – $900,000</p>
       <p class="specs">Capacity: 10–20 t/day</p>
       <p><strong>Technology:</strong> Continuous transesterification, biodiesel (90%).</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>, <a href="#">Europe suppliers</a>.</p>
-      <p class="media">Media: oil_3.png</p>
+      <p class="media-caption">Photo: oil_3.png</p>
     </div>
   </div>
 
   <h2>Biogas / Bio-CNG (UzBio-CNG Metan)</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="biogas_1.png" alt="Digester">
       <h3>Anaerobic Digester (Small)</h3>
       <p class="price">$5,000 – $50,000</p>
       <p class="specs">Capacity: 50–100 m³</p>
       <p><strong>Technology:</strong> Oxygen-free reactor at 35–55°C. Bacteria produce biogas (50–60% methane).</p>
       <p><strong>Manufacturers:</strong> <a href="#">Veolia (France)</a>, <a href="#">SUEZ (France)</a>, <a href="#">Anaergia (Canada)</a>, <a href="#">EnviTec Biogas (Germany)</a>.</p>
-      <p class="media">Media: biogas_1.png</p>
+      <p class="media-caption">Photo: biogas_1.png</p>
     </div>
     <div class="market-card">
+      <img src="biogas_4.png" alt="Large digester">
       <h3>Anaerobic Digester (Large)</h3>
       <p class="price">$100,000 – $300,000</p>
       <p class="specs">Capacity: 200–500 m³</p>
       <p><strong>Technology:</strong> Continuous anaerobic digestion, higher gas output.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Veolia (France)</a>, <a href="#">SUEZ (France)</a>, <a href="#">Anaergia (Canada)</a>.</p>
-      <p class="media">Media: biogas_4.png</p>
+      <p class="media-caption">Photo: biogas_4.png</p>
     </div>
     <div class="market-card">
+      <img src="biogas_2.png" alt="Upgrade unit">
       <h3>Biogas Upgrade Unit</h3>
       <p class="price">$150,000 – $300,000</p>
       <p class="specs">Capacity: up to 100 m³/day</p>
       <p><strong>Technology:</strong> Cleaning of CO₂ and impurities to 90–97% methane.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Biogasclean (Sweden)</a>, <a href="#">EnviThan (Germany)</a>, <a href="#">Xylem (USA)</a>.</p>
-      <p class="media">Media: biogas_2.png</p>
+      <p class="media-caption">Photo: biogas_2.png</p>
     </div>
     <div class="market-card">
+      <img src="biogas_3.png" alt="CO2 liquefaction">
       <h3>CO₂ Liquefaction Unit</h3>
       <p class="price">$100,000</p>
       <p class="specs">Capacity: ~500 t/year CO₂</p>
       <p><strong>Technology:</strong> Compression and cooling of separated CO₂ to liquid state.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>, <a href="#">Europe suppliers</a>.</p>
-      <p class="media">Media: biogas_3.png</p>
+      <p class="media-caption">Photo: biogas_3.png</p>
     </div>
   </div>
 
   <h2>Composite Pipes (DN100–DN1600)</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="pipes_1.png" alt="GRP winding line">
       <h3>Universal GRP Pipe Winding Line</h3>
       <p class="price">from $1.5 million</p>
       <p class="specs">Capacity: DN100–DN1600, 100 km/year</p>
-      <p><strong>Technology:</strong> Spiral-cross winding (EURO-IV method). Filament winding of fibreglass roving onto mandrel.</p>
+      <p><strong>Technology:</strong> Spiral-cross winding (EURO-IV). Filament winding of fibreglass roving onto mandrel.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Hengrun (China)</a>, <a href="#">Superlight Boru (Turkey)</a>.</p>
-      <p class="media">Media: pipes_1.png</p>
+      <p class="media-caption">Photo: pipes_1.png</p>
     </div>
     <div class="market-card">
+      <img src="pipes_2.png" alt="High capacity GRP">
       <h3>GRP Pipe Winding Line (High Capacity)</h3>
       <p class="price">from $2.5 million</p>
       <p class="specs">Capacity: 200 km/year</p>
       <p><strong>Technology:</strong> High-speed winding, larger diameters.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Hengrun (China)</a>, <a href="#">Europe suppliers</a>.</p>
-      <p class="media">Media: pipes_2.png</p>
+      <p class="media-caption">Photo: pipes_2.png</p>
     </div>
   </div>
 
   <h2>Grain Processing (Mini Agro-Complexes)</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="grain_1.png" alt="Flour mill">
       <h3>Flour Mill (100 t/day)</h3>
       <p class="price">from $600,000</p>
       <p class="specs">Capacity: 100 t/day</p>
       <p><strong>Technology:</strong> Grain cleaning → milling → flour, cereals, bran.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Anyang (China)</a>, <a href="#">Turkey suppliers</a>.</p>
-      <p class="media">Media: grain_1.png</p>
+      <p class="media-caption">Photo: grain_1.png</p>
     </div>
     <div class="market-card">
+      <img src="grain_1.png" alt="Flour mill 200">
       <h3>Flour Mill (200 t/day)</h3>
       <p class="price">from $1.2 million</p>
       <p class="specs">Capacity: 200 t/day</p>
       <p><strong>Technology:</strong> High-capacity milling, automated.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>, <a href="#">Turkey suppliers</a>.</p>
-      <p class="media">Media: grain_1.png</p>
+      <p class="media-caption">Photo: grain_1.png</p>
     </div>
     <div class="market-card">
+      <img src="grain_2.png" alt="Pasta line">
       <h3>Pasta Line</h3>
       <p class="price">$32,000</p>
       <p class="specs">Capacity: 200 kg/h</p>
       <p><strong>Technology:</strong> Extrusion, drying, cutting.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
-      <p class="media">Media: grain_2.png</p>
+      <p class="media-caption">Photo: grain_2.png</p>
     </div>
     <div class="market-card">
+      <img src="grain_3.png" alt="Mini bakery">
       <h3>Mini Bakery</h3>
       <p class="price">$12,000</p>
       <p class="specs">Capacity: 200 kg/day</p>
       <p><strong>Technology:</strong> Rotary oven, dough mixer, proofing cabinet.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
-      <p class="media">Media: grain_3.png</p>
+      <p class="media-caption">Photo: grain_3.png</p>
     </div>
     <div class="market-card">
+      <img src="grain_4.png" alt="Feed mill">
       <h3>Feed Mill</h3>
       <p class="price">$3,500</p>
       <p class="specs">Capacity: 1 t/h</p>
       <p><strong>Technology:</strong> Hammer mill, mixer, pellet press.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
-      <p class="media">Media: grain_4.png</p>
+      <p class="media-caption">Photo: grain_4.png</p>
     </div>
   </div>
 
   <h2>Textile Recycling</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="textile_2.png" alt="Rag tearing">
       <h3>Rag Tearing Machine (Small)</h3>
       <p class="price">$1,000 – $35,000</p>
       <p class="specs">Capacity: 500–1000 t/year</p>
       <p><strong>Technology:</strong> Mechanical shredding of fabrics into loose fibre.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Shandong Xingsai (China)</a>, <a href="#">Zhengzhou Liangpu (China)</a>, <a href="#">HVST Reusing (USA)</a>, <a href="#">Kooen Machinery (China)</a>.</p>
-      <p class="media">Media: textile_2.png</p>
+      <p class="media-caption">Photo: textile_2.png</p>
     </div>
     <div class="market-card">
+      <img src="textile_2.png" alt="Rag tearing large">
       <h3>Rag Tearing Machine (Large)</h3>
       <p class="price">$50,000 – $75,000</p>
       <p class="specs">Capacity: 2000 t/year</p>
       <p><strong>Technology:</strong> High-capacity fibre opening.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
-      <p class="media">Media: textile_2.png</p>
+      <p class="media-caption">Photo: textile_2.png</p>
     </div>
     <div class="market-card">
+      <img src="textile_3.png" alt="Spinning line">
       <h3>Spinning Line</h3>
       <p class="price">$700,000</p>
       <p class="specs">Capacity: 500–1000 t/year</p>
       <p><strong>Technology:</strong> Regenerated fibre spun into yarn.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
-      <p class="media">Media: textile_3.png</p>
+      <p class="media-caption">Photo: textile_3.png</p>
     </div>
     <div class="market-card">
+      <img src="textile_1.png" alt="Pyrolysis textile">
       <h3>Pyrolysis Unit (Synthetic Textile)</h3>
       <p class="price">$250,000</p>
       <p class="specs">Capacity: 1–2 t/day</p>
       <p><strong>Technology:</strong> Thermal decomposition of polyester/mixed fabrics → pyrolysis oil, carbon black, gas.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
-      <p class="media">Media: textile_1.png</p>
+      <p class="media-caption">Photo: textile_1.png</p>
     </div>
   </div>
 
   <h2>E-Waste Recycling</h2>
   <div class="market-grid">
     <div class="market-card">
-      <h3>Sorting & Dismantling Line</h3>
+      <img src="ewaste_2.png" alt="E-waste sorting">
+      <h3>Sorting &amp; Dismantling Line</h3>
       <p class="price">$150,000</p>
       <p class="specs">Capacity: 500 t/year</p>
       <p><strong>Technology:</strong> Manual/automated sorting of PCBs, electronics.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Europe suppliers</a>.</p>
-      <p class="media">Media: ewaste_2.png</p>
+      <p class="media-caption">Photo: ewaste_2.png</p>
     </div>
     <div class="market-card">
+      <img src="ewaste_3.png" alt="Hydrometallurgical unit">
       <h3>Hydrometallurgical Unit (PCB)</h3>
       <p class="price">$400,000</p>
       <p class="specs">Capacity: 500 t/year</p>
       <p><strong>Technology:</strong> Chemical recovery of gold, silver, palladium, copper.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, India suppliers</a>.</p>
-      <p class="media">Media: ewaste_3.png</p>
+      <p class="media-caption">Photo: ewaste_3.png</p>
     </div>
   </div>
 
-  <h2>Artificial Diamonds (CVD & HPHT)</h2>
+  <h2>Artificial Diamonds (CVD &amp; HPHT)</h2>
   <div class="market-grid">
     <div class="market-card">
-      <h3>CVD Unit (Chemical Vapor Deposition)</h3>
+      <img src="diamond_1.png" alt="CVD unit">
+      <h3>CVD Unit</h3>
       <p class="price">from $165,000 each</p>
       <p class="specs">12 units • 5,000 carats/year</p>
       <p><strong>Technology:</strong> Diamond growth from methane-hydrogen plasma at low pressure.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, India, USA suppliers</a>.</p>
-      <p class="media">Media: diamond_1.png</p>
+      <p class="media-caption">Photo: diamond_1.png</p>
     </div>
     <div class="market-card">
+      <img src="diamond_1.png" alt="CVD high capacity">
       <h3>CVD Unit (High Capacity)</h3>
       <p class="price">from $250,000 each</p>
       <p class="specs">large production</p>
       <p><strong>Technology:</strong> High-throughput CVD, larger crystals.</p>
       <p><strong>Manufacturers:</strong> <a href="#">USA, India suppliers</a>.</p>
-      <p class="media">Media: diamond_1.png</p>
+      <p class="media-caption">Photo: diamond_1.png</p>
     </div>
     <div class="market-card">
-      <h3>HPHT Press (High Pressure High Temperature)</h3>
+      <img src="diamond_2.png" alt="HPHT press">
+      <h3>HPHT Press</h3>
       <p class="price">from $165,000 each</p>
       <p class="specs">12 units • 20,000 carats/year</p>
       <p><strong>Technology:</strong> Synthesis at 5–6 GPa and 1300–1600°C with metal catalyst.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Russia, India suppliers</a>.</p>
-      <p class="media">Media: diamond_2.png</p>
+      <p class="media-caption">Photo: diamond_2.png</p>
     </div>
     <div class="market-card">
-      <h3>Cutting & Polishing Line</h3>
+      <img src="diamond_4.png" alt="Cutting and polishing">
+      <h3>Cutting &amp; Polishing Line</h3>
       <p class="price">$300,000</p>
       <p class="specs">set</p>
       <p><strong>Technology:</strong> Laser cutting, grinding, polishing of gemstones.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, India suppliers</a>.</p>
-      <p class="media">Media: diamond_4.png</p>
+      <p class="media-caption">Photo: diamond_4.png</p>
     </div>
   </div>
 
   <h2>Construction Waste Recycling</h2>
   <div class="market-grid">
     <div class="market-card">
+      <img src="construction_1.png" alt="Crusher">
       <h3>Crusher (Jaw/Hammer)</h3>
       <p class="price">$150,000</p>
       <p class="specs">Capacity: 12 plants</p>
       <p><strong>Technology:</strong> Crushing of demolition waste into aggregate.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Metso (Finland)</a>, <a href="#">Sandvik (Sweden)</a>, <a href="#">China suppliers</a>.</p>
-      <p class="media">Media: construction_1.png</p>
+      <p class="media-caption">Photo: construction_1.png</p>
     </div>
     <div class="market-card">
+      <img src="construction_2.png" alt="Vibropress">
       <h3>Vibropress for Tiles</h3>
       <p class="price">$80,000</p>
       <p class="specs">set</p>
       <p><strong>Technology:</strong> Pressing of paving tiles, blocks, kerbs.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
-      <p class="media">Media: construction_2.png</p>
+      <p class="media-caption">Photo: construction_2.png</p>
     </div>
     <div class="market-card">
+      <img src="construction_3.png" alt="Mixer">
       <h3>Mixer</h3>
       <p class="price">$50,000</p>
       <p class="specs">set</p>
       <p><strong>Technology:</strong> Mixing of aggregate with cement/binder.</p>
       <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
-      <p class="media">Media: construction_3.png</p>
+      <p class="media-caption">Photo: construction_3.png</p>
     </div>
     <div class="market-card">
+      <img src="construction_4.png" alt="High capacity crusher">
       <h3>Crusher (High Capacity)</h3>
       <p class="price">$250,000</p>
       <p class="specs">large capacity</p>
       <p><strong>Technology:</strong> High-throughput crushing for large demolition sites.</p>
       <p><strong>Manufacturers:</strong> <a href="#">Metso (Finland)</a>, <a href="#">Sandvik (Sweden)</a>.</p>
-      <p class="media">Media: construction_4.png</p>
+      <p class="media-caption">Photo: construction_4.png</p>
     </div>
   </div>
 
