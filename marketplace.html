@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>CEBIL UAE — Equipment Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
+    .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+    .market-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:22px; margin:20px 0; }
+    .market-card { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); }
+    .market-card h3 { color:#0a3d62; margin-top:0; border-bottom:2px solid #f6b93b; padding-bottom:6px; }
+    .market-card .price { font-weight:bold; color:#c0392b; font-size:1.1rem; }
+    .market-card .specs { font-size:.9rem; color:#52667a; margin:8px 0; }
+    .market-card a { color:#0a3d62; font-weight:600; }
+    .market-card ul { padding-left:18px; font-size:.9rem; }
+  </style>
+</head>
+<body>
+
+<div class="ticker">
+  <span>Types of Islamic investments: murabaha • ijarah • mudaraba • musharaka • sukuk • takaful • wakala • salam • istisna • qard hasan • zakat • waqf</span>
+</div>
+
+<header>
+  <h1>Equipment Marketplace</h1>
+  <p>All equipment from CEBIL projects — prices, capacities, technologies, manufacturers</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="oil.html">Waste Oil</a>
+  <a href="biogas.html">Biogas</a>
+  <a href="pipes.html">Pipes</a>
+  <a href="grain.html">Grain</a>
+  <a href="textile.html">Textile</a>
+  <a href="ewaste.html">E-Waste</a>
+  <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
+  <a href="international.html">Global Portfolio</a>
+  <a href="marketplace.html">Marketplace</a>
+</nav>
+
+<div class="container">
+
+  <h2>Solar Rooftops (Yangi EcoRoof)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>PV Panels (Mono, Grade A)</h3>
+      <p class="price">$64.6 million (97.5 MW)</p>
+      <p class="specs">Capacity: 97.5 MW • 520 buildings</p>
+      <p><strong>Technology:</strong> Monocrystalline silicon, 550–600 W per panel, efficiency 21–22%.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">JINKO Solar (China)</a>, <a href="#">LONGi (China)</a>, <a href="#">RISEN Energy (China)</a>, <a href="#">Eco Green Energy (France)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Inverters (MPPT, 3-phase)</h3>
+      <p class="price">$8–12 million (97.5 MW)</p>
+      <p class="specs">Capacity: 97.5 MW • On-grid</p>
+      <p><strong>Technology:</strong> MPPT, 3-phase, 220/380V AC, 50/60 Hz.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">SOLIS (China)</a>, <a href="#">GOODWE (China)</a>, <a href="#">SOLAX POWER (China)</a>, <a href="#">SMA (Germany)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>EV Chargers 120 kWh</h3>
+      <p class="price">$7.8 million (780 units)</p>
+      <p class="specs">780 units • 5 hours/day</p>
+      <p><strong>Technology:</strong> DC fast charging, 120 kWh, CCS/CHAdeMO connectors.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">AHA Co., Ltd (South Korea)</a>, <a href="#">MT Makina (Turkey)</a>, <a href="#">ABB (Switzerland)</a>.</p>
+    </div>
+  </div>
+
+  <h2>Waste Oil Recycling (Eco One Group)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Modular Pyrolysis Unit</h3>
+      <p class="price">$20,000 – $200,000</p>
+      <p class="specs">Capacity: 1–15 t/day</p>
+      <p><strong>Technology:</strong> Thermal decomposition without oxygen at 400–500°C. Output: diesel fraction (70%), carbon black, gas.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Shangqiu Sihai (China)</a>, <a href="#">Xinxiang Huayin (China)</a>, <a href="#">Chongqing Vbolt (China)</a>, <a href="#">SAKTHI VEERA (India)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Transesterification Line</h3>
+      <p class="price">$150,000 – $400,000</p>
+      <p class="specs">Capacity: 1.3–5 t/day</p>
+      <p><strong>Technology:</strong> Reaction with methanol and alkali catalyst. Output: biodiesel (90%), glycerol.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Henan Doing (China)</a>, <a href="#">Anyang (China)</a>, <a href="#">BioDiesel Tech (India)</a>.</p>
+    </div>
+  </div>
+
+  <h2>Biogas / Bio-CNG (UzBio-CNG Metan)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Anaerobic Digester (Methane Tank)</h3>
+      <p class="price">$5,000 – $50,000</p>
+      <p class="specs">Capacity: 50–100 m³</p>
+      <p><strong>Technology:</strong> Oxygen-free reactor at 35–55°C. Bacteria produce biogas (50–60% methane).</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Veolia (France)</a>, <a href="#">SUEZ (France)</a>, <a href="#">Anaergia (Canada)</a>, <a href="#">EnviTec Biogas (Germany)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Biogas Upgrade Unit</h3>
+      <p class="price">$150,000 – $300,000</p>
+      <p class="specs">Capacity: up to 100 m³/day</p>
+      <p><strong>Technology:</strong> Cleaning of CO₂ and impurities to 90–97% methane.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Biogasclean (Sweden)</a>, <a href="#">EnviThan (Germany)</a>, <a href="#">Xylem (USA)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>CO₂ Liquefaction Unit</h3>
+      <p class="price">$100,000</p>
+      <p class="specs">Capacity: ~500 t/year CO₂</p>
+      <p><strong>Technology:</strong> Compression and cooling of separated CO₂ to liquid state.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>, <a href="#">Europe suppliers</a>.</p>
+    </div>
+  </div>
+
+  <h2>Composite Pipes (DN100–DN1600)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Universal GRP Pipe Winding Line</h3>
+      <p class="price">from $1.5 million</p>
+      <p class="specs">Capacity: DN100–DN1600, 100 km/year</p>
+      <p><strong>Technology:</strong> Spiral-cross winding (EURO-IV method). Filament winding of fibreglass roving onto mandrel.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Hengrun (China)</a>, <a href="#">Superlight Boru (Turkey)</a>.</p>
+    </div>
+  </div>
+
+  <h2>Grain Processing (Mini Agro-Complexes)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Flour Mill</h3>
+      <p class="price">from $600,000</p>
+      <p class="specs">Capacity: 100 t/day</p>
+      <p><strong>Technology:</strong> Grain cleaning → milling → flour, cereals, bran.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Anyang (China)</a>, <a href="#">Turkey suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Pasta Line</h3>
+      <p class="price">$32,000</p>
+      <p class="specs">Capacity: 200 kg/h</p>
+      <p><strong>Technology:</strong> Extrusion, drying, cutting.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Mini Bakery</h3>
+      <p class="price">$12,000</p>
+      <p class="specs">Capacity: 200 kg/day</p>
+      <p><strong>Technology:</strong> Rotary oven, dough mixer, proofing cabinet.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Feed Mill</h3>
+      <p class="price">$3,500</p>
+      <p class="specs">Capacity: 1 t/h</p>
+      <p><strong>Technology:</strong> Hammer mill, mixer, pellet press.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
+    </div>
+  </div>
+
+  <h2>Textile Recycling</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Rag Tearing Machine (Fibre Opening)</h3>
+      <p class="price">$1,000 – $35,000</p>
+      <p class="specs">Capacity: 500–1000 t/year</p>
+      <p><strong>Technology:</strong> Mechanical shredding of fabrics into loose fibre.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Shandong Xingsai (China)</a>, <a href="#">Zhengzhou Liangpu (China)</a>, <a href="#">HVST Reusing (USA)</a>, <a href="#">Kooen Machinery (China)</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Spinning Line</h3>
+      <p class="price">$700,000</p>
+      <p class="specs">Capacity: 500–1000 t/year</p>
+      <p><strong>Technology:</strong> Regenerated fibre spun into yarn.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Pyrolysis Unit (Synthetic Textile)</h3>
+      <p class="price">$250,000</p>
+      <p class="specs">Capacity: 1–2 t/day</p>
+      <p><strong>Technology:</strong> Thermal decomposition of polyester/mixed fabrics → pyrolysis oil, carbon black, gas.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
+    </div>
+  </div>
+
+  <h2>E-Waste Recycling</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Sorting & Dismantling Line</h3>
+      <p class="price">$150,000</p>
+      <p class="specs">Capacity: 500 t/year</p>
+      <p><strong>Technology:</strong> Manual/automated sorting of PCBs, electronics.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Europe suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Hydrometallurgical Unit (PCB)</h3>
+      <p class="price">$400,000</p>
+      <p class="specs">Capacity: 500 t/year</p>
+      <p><strong>Technology:</strong> Chemical recovery of gold, silver, palladium, copper.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, India suppliers</a>.</p>
+    </div>
+  </div>
+
+  <h2>Artificial Diamonds (CVD & HPHT)</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>CVD Unit (Chemical Vapor Deposition)</h3>
+      <p class="price">from $165,000 each</p>
+      <p class="specs">12 units • 5,000 carats/year</p>
+      <p><strong>Technology:</strong> Diamond growth from methane-hydrogen plasma at low pressure.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, India, USA suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>HPHT Press (High Pressure High Temperature)</h3>
+      <p class="price">from $165,000 each</p>
+      <p class="specs">12 units • 20,000 carats/year</p>
+      <p><strong>Technology:</strong> Synthesis at 5–6 GPa and 1300–1600°C with metal catalyst.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Russia, India suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Cutting & Polishing Line</h3>
+      <p class="price">$300,000</p>
+      <p class="specs">set</p>
+      <p><strong>Technology:</strong> Laser cutting, grinding, polishing of gemstones.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, India suppliers</a>.</p>
+    </div>
+  </div>
+
+  <h2>Construction Waste Recycling</h2>
+  <div class="market-grid">
+    <div class="market-card">
+      <h3>Crusher (Jaw/Hammer)</h3>
+      <p class="price">$150,000</p>
+      <p class="specs">Capacity: 12 plants</p>
+      <p><strong>Technology:</strong> Crushing of demolition waste into aggregate.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">Metso (Finland)</a>, <a href="#">Sandvik (Sweden)</a>, <a href="#">China suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Vibropress for Tiles</h3>
+      <p class="price">$80,000</p>
+      <p class="specs">set</p>
+      <p><strong>Technology:</strong> Pressing of paving tiles, blocks, kerbs.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China, Turkey suppliers</a>.</p>
+    </div>
+    <div class="market-card">
+      <h3>Mixer</h3>
+      <p class="price">$50,000</p>
+      <p class="specs">set</p>
+      <p><strong>Technology:</strong> Mixing of aggregate with cement/binder.</p>
+      <p><strong>Manufacturers:</strong> <a href="#">China suppliers</a>.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="ticker">
+  <span>Market indicators: CEBIL UAE — portfolio growth +12% • Islamic funds yield 8–14% • Sukuk — stable • Green bonds — high demand • Carbon credits $6–30/t • MIGA — guarantees • EBRD — GEFF</span>
+</div>
+
+<footer>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
+</footer>
+</body>
+</html>
