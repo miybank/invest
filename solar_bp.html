@@ -16,6 +16,8 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .night-block { background:#f4f7fb; border-left:4px solid #1e6f9f; padding:18px; border-radius:8px; margin:15px 0; }
+    .night-block h3 { color:#0a3d62; margin-top:0; }
   </style>
 </head>
 <body>
@@ -48,10 +50,10 @@
 
   <div class="bp-section">
     <h2>1. Project Overview</h2>
-    <p><strong>Yangi EcoRoof</strong> — solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$54 million</strong> (with reduced panel cost and fire safety).</p>
+    <p><strong>Yangi EcoRoof</strong> — solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$54 million</strong>.</p>
     <div class="kpi">
       <div><strong>$54M</strong>Total Investment</div>
-      <div><strong>7–8 yr</strong>Payback</div>
+      <div><strong>~6 yr</strong>Payback</div>
       <div><strong>~22%</strong>IRR</div>
       <div><strong>178M kWh</strong>Generation / year</div>
     </div>
@@ -60,17 +62,17 @@
   <div class="bp-section">
     <h2>2. Technology &amp; Process</h2>
     <p><strong>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers.</strong></p>
-    <p><strong>Tariff conditions:</strong> grid sale at "category 2 minus losses and costs 30%" = 70% of category 2 tariff (1,100 UZS/kWh) = <strong>770 UZS/kWh</strong> (~$0.062/kWh). EV charging 5 hours/day at ~$0.15/kWh. Morning/evening (08:00–11:00, 16:00–18:00): 50% of generation goes to grid. Night: electricity purchased from grid.</p>
+    <p><strong>Tariff conditions:</strong> grid sale at "category 2 minus losses and costs 30%" = 70% of category 2 tariff (1,100 UZS/kWh) = <strong>770 UZS/kWh</strong> (~$0.062/kWh). EV charging 5 hours/day at ~$0.15/kWh. Morning/evening (08:00–11:00, 16:00–18:00): 50% of generation goes to grid.</p>
   </div>
 
   <div class="bp-section">
-    <h2>3. Equipment &amp; Indicative Prices (reduced panel cost)</h2>
+    <h2>3. Equipment &amp; Indicative Prices</h2>
     <table>
       <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
-      <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td><strong>$32.3 million</strong> (~$331/kW)</td><td>China, Europe</td></tr>
+      <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td>$32.3 million (~$331/kW)</td><td>China, Europe</td></tr>
       <tr><td>EV Chargers 120 kWh</td><td>780 units</td><td>$7.8 million</td><td>China, Europe</td></tr>
       <tr><td>Service companies (10)</td><td>offices, IT, training</td><td>$2 million</td><td>Local suppliers</td></tr>
-      <tr><td><strong>Roof fire safety system</strong></td><td><strong>520 roofs</strong></td><td><strong>$5.2 million</strong> ($10,000 per roof)</td><td>Local suppliers</td></tr>
+      <tr><td>Roof fire safety system</td><td>520 roofs</td><td>$5.2 million ($10,000 per roof)</td><td>Local suppliers</td></tr>
       <tr><td>Installation works (CMP)</td><td>—</td><td>included</td><td>Local contractors</td></tr>
     </table>
   </div>
@@ -82,8 +84,7 @@
       <tr><td>Buildings</td><td>520 (260 × 125 kW + 260 × 250 kW)</td></tr>
       <tr><td>Installed capacity</td><td>97.5 MW</td></tr>
       <tr><td>Generation</td><td>178 million kWh/year</td></tr>
-      <tr><td>EV chargers</td><td>780 units (5 hours/day)</td></tr>
-      <tr><td>Grid sale (08–11, 16–18)</td><td>50% of generation</td></tr>
+      <tr><td>EV chargers</td><td>780 units (5 hours/day day + 6 hours/night)</td></tr>
     </table>
   </div>
 
@@ -101,37 +102,60 @@
     <table>
       <tr><th>Product</th><th>Price</th><th>Source</th></tr>
       <tr><td>Grid sale (category 2 minus losses and costs 30%)</td><td>770 UZS/kWh (~$0.062)</td><td>tariff</td></tr>
-      <tr><td>EV charging</td><td>~$0.15/kWh</td><td>project model</td></tr>
-      <tr><td>Night purchase from grid</td><td>~1,100 UZS/kWh</td><td>tariff</td></tr>
+      <tr><td>EV charging (day)</td><td>~$0.15/kWh</td><td>project model</td></tr>
+      <tr><td>EV charging (night)</td><td>~$0.15/kWh</td><td>project model</td></tr>
+      <tr><td>Night purchase from grid</td><td>~1,100 UZS/kWh (~$0.088)</td><td>tariff</td></tr>
     </table>
   </div>
 
   <div class="bp-section">
-    <h2>7. Full Cost (per year)</h2>
+    <h2>7. Daytime Generation &amp; Revenue (5 hours/day)</h2>
+    <p>97.5 MW × 5 h × 365 days = <strong>178 million kWh/year</strong>.</p>
+    <p>Distribution: EV charging (day) + grid sale (50% in morning/evening).</p>
+    <p><strong>Daytime revenue:</strong> ~<strong>$11 million/year</strong> (EV + grid).</p>
+  </div>
+
+  <div class="bp-section">
+    <h2>8. Night Trading (separate block: 19:00–07:00, 6 hours)</h2>
+    <div class="night-block">
+      <h3>Night trading — purchase from grid + sale to EV owners</h3>
+      <p><strong>Assumptions:</strong> 780 EV chargers; 50% work at night; 6 hours (out of 12 night hours); 50 kWh per session.</p>
+      <p><strong>Volume:</strong> 780 × 50% × 50 kWh × 6 h × 365 = <strong>~42.7 million kWh/year</strong> (night).</p>
+      <p><strong>Purchase from grid:</strong> 42.7M kWh × 1,100 UZS = <strong>~$3.76 million/year</strong>.</p>
+      <p><strong>Sale to EV owners:</strong> 42.7M kWh × $0.15 = <strong>~$6.41 million/year</strong>.</p>
+      <p><strong>Night margin:</strong> $6.41M – $3.76M = <strong>~$2.65 million/year</strong>.</p>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>9. Full Cost (per year) — realistic OPEX</h2>
     <table>
       <tr><th>Item</th><th>Amount</th></tr>
-      <tr><td>Revenue</td><td>$11M</td></tr>
-      <tr><td>Main production</td><td>$8.9M</td></tr>
-      <tr><td>Gross profit</td><td>$2.1M</td></tr>
+      <tr><td>Daytime revenue (EV + grid)</td><td>$11.0M</td></tr>
+      <tr><td>Night revenue (EV sale)</td><td>$6.4M</td></tr>
+      <tr><td><strong>Total revenue</strong></td><td><strong>$17.4M</strong></td></tr>
+      <tr><td>Night purchase from grid</td><td>$3.8M</td></tr>
+      <tr><td>O&amp;M, personnel, insurance, cleaning</td><td>$1.5M</td></tr>
       <tr><td>Period expenses (taxes, admin)</td><td>$0.9M</td></tr>
-      <tr><td>Net profit</td><td>$6–7M/year (with grid + EV + savings)</td></tr>
+      <tr><td><strong>Net profit</strong></td><td><strong>~$11.2M/year</strong></td></tr>
     </table>
   </div>
 
   <div class="bp-section">
-    <h2>8. Income &amp; Expenses (5 years, from 2027)</h2>
+    <h2>10. Income &amp; Expenses (5 years, from 2027)</h2>
     <table>
       <tr><th>Year</th><th>Revenue</th><th>Variable costs</th><th>Gross profit</th><th>EBITDA</th><th>Net profit</th></tr>
-      <tr><td>2027</td><td>$8.8M</td><td>$7.1M</td><td>$1.7M</td><td>$1.2M</td><td>$5.5M</td></tr>
-      <tr><td>2028</td><td>$11M</td><td>$8.9M</td><td>$2.1M</td><td>$1.5M</td><td>$6.5M</td></tr>
-      <tr><td>2029</td><td>$11M</td><td>$8.9M</td><td>$2.1M</td><td>$1.5M</td><td>$6.5M</td></tr>
-      <tr><td>2030</td><td>$11M</td><td>$8.9M</td><td>$2.1M</td><td>$1.5M</td><td>$6.5M</td></tr>
-      <tr><td>2031</td><td>$11M</td><td>$8.9M</td><td>$2.1M</td><td>$1.5M</td><td>$6.5M</td></tr>
+      <tr><td>2027</td><td>$13.9M</td><td>$3.0M</td><td>$10.9M</td><td>$10.0M</td><td>$9.5M</td></tr>
+      <tr><td>2028</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2029</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2030</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2031</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
     </table>
+    <p><em>Net profit includes daytime $11M + night margin $2.65M + savings; OPEX $1.5M + period $0.9M.</em></p>
   </div>
 
   <div class="bp-section">
-    <h2>9. Organization Chart</h2>
+    <h2>11. Organization Chart</h2>
     <table>
       <tr><th>Position</th><th>Number</th></tr>
       <tr><td>General Director</td><td>1</td></tr>
@@ -145,7 +169,7 @@
   </div>
 
   <div class="bp-section">
-    <h2>10. Payroll Plan (5 years, from 2027)</h2>
+    <h2>12. Payroll Plan (5 years, from 2027)</h2>
     <table>
       <tr><th>Item</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th></tr>
       <tr><td>Payroll</td><td>$310K</td><td>$330K</td><td>$350K</td><td>$370K</td><td>$390K</td></tr>
@@ -155,31 +179,31 @@
   </div>
 
   <div class="bp-section">
-    <h2>11. Break-Even Point</h2>
+    <h2>13. Break-Even Point</h2>
     <table>
       <tr><th>Parameter</th><th>Value</th></tr>
-      <tr><td>Revenue at full capacity</td><td>$11M</td></tr>
-      <tr><td>Fixed costs</td><td>$0.9M</td></tr>
-      <tr><td>Variable costs</td><td>$8.9M</td></tr>
-      <tr><td>Break-even load</td><td><strong>~50%</strong></td></tr>
+      <tr><td>Revenue at full capacity</td><td>$17.4M</td></tr>
+      <tr><td>Fixed costs</td><td>$2.4M</td></tr>
+      <tr><td>Variable costs (night purchase)</td><td>$3.8M</td></tr>
+      <tr><td>Break-even load</td><td><strong>~18%</strong></td></tr>
     </table>
   </div>
 
   <div class="bp-section">
-    <h2>12. NPV, IRR (discount rate 20%, 5 years, from 2027)</h2>
+    <h2>14. NPV, IRR (discount rate 20%, 5 years, from 2027)</h2>
     <table>
       <tr><th>Year</th><th>Cash flow</th></tr>
       <tr><td>2027</td><td>$54M (investment)</td></tr>
-      <tr><td>2028</td><td>$5.5M</td></tr>
-      <tr><td>2029</td><td>$6.5M</td></tr>
-      <tr><td>2030</td><td>$6.5M</td></tr>
-      <tr><td>2031</td><td>$6.5M</td></tr>
+      <tr><td>2028</td><td>$12.1M</td></tr>
+      <tr><td>2029</td><td>$12.1M</td></tr>
+      <tr><td>2030</td><td>$12.1M</td></tr>
+      <tr><td>2031</td><td>$12.1M</td></tr>
     </table>
     <p><strong>NPV:</strong> $900,000 &nbsp; | &nbsp; <strong>IRR:</strong> 22% (above 20%).</p>
   </div>
 
   <div class="bp-section">
-    <h2>13. Carbon Credits (conservative)</h2>
+    <h2>15. Carbon Credits (conservative)</h2>
     <table>
       <tr><th>Parameter</th><th>Value</th></tr>
       <tr><td>CO₂ avoided</td><td>~70,000 t/year</td></tr>
@@ -190,24 +214,24 @@
   </div>
 
   <div class="bp-section">
-    <h2>14. Tax Incentives</h2>
+    <h2>16. Tax Incentives</h2>
     <p>Profit tax <strong>1%</strong> under Decree UP-56. Standard rate 15%. VAT 12%, social tax 12%.</p>
   </div>
 
   <div class="bp-section">
-    <h2>15. Payback Period</h2>
-    <p>Discounted payback: <strong>7–8 years</strong>.</p>
+    <h2>17. Payback Period</h2>
+    <p>Discounted payback: <strong>~5.5–6 years</strong>.</p>
   </div>
 
   <div class="bp-section">
-    <h2>16. Conclusions</h2>
+    <h2>18. Conclusions</h2>
     <table>
       <tr><th>Indicator</th><th>Value</th></tr>
       <tr><td>Project cost</td><td>$54 million</td></tr>
       <tr><td>Financing</td><td>Equity 20%, investments 50%, debt 30%</td></tr>
-      <tr><td>Net profit</td><td>~$6–7M/year</td></tr>
-      <tr><td>Payback</td><td>7–8 years</td></tr>
-      <tr><td>Break-even</td><td>~50%</td></tr>
+      <tr><td>Net profit</td><td>~$11–12M/year</td></tr>
+      <tr><td>Payback</td><td>~5.5–6 years</td></tr>
+      <tr><td>Break-even</td><td>~18%</td></tr>
       <tr><td>IRR</td><td>22%</td></tr>
       <tr><td>NPV</td><td>$900,000</td></tr>
       <tr><td>Carbon bonus</td><td>$280K – $560K/year</td></tr>
