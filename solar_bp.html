@@ -3,30 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>Yangi EcoRoof — Solar Rooftops</title>
+  <title>Yangi EcoRoof — Feasibility Study</title>
   <link rel="stylesheet" href="style.css">
   <style>
     .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
     .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
     @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
-    .bp-hero { background:linear-gradient(135deg,#0a3d62,#1e6f9f); color:#fff; padding:35px 20px; text-align:center; border-radius:12px; margin-bottom:25px; }
-    .bp-hero h2 { margin:0 0 8px; font-size:1.8rem; }
-    .bp-hero p { margin:0; opacity:.9; }
-    .bp-btn { display:inline-block; margin-top:18px; background:#f6b93b; color:#0a3d62; padding:14px 32px; border-radius:30px; text-decoration:none; font-weight:700; font-size:1.05rem; transition:background .2s, transform .2s; }
-    .bp-btn:hover { background:#e0a82e; transform:translateY(-2px); }
-    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:20px 0; }
-    .gallery img { width:100%; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
-    .video-box { margin:15px 0; }
-    .video-box video { width:100%; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,.12); }
-    .qr-block { display:flex; align-items:center; gap:20px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:20px 0; }
-    .qr-block img { width:140px; height:140px; object-fit:contain; }
-    .qr-block p { margin:0; font-size:.95rem; }
-    .country-select { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:20px; box-shadow:0 4px 14px rgba(0,0,0,.08); display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
-    .country-select label { font-weight:600; color:#0a3d62; }
-    .country-select select { padding:8px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:.95rem; }
-    .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
-    .country-card h3 { margin:0 0 6px; color:#0a3d62; }
-    .country-card a { color:#0a3d62; font-weight:600; }
+    .bp-section { background:#fff; border-radius:12px; padding:25px; margin:20px 0; box-shadow:0 4px 14px rgba(0,0,0,.08); }
+    .bp-section h2 { color:#0a3d62; border-bottom:2px solid #f6b93b; padding-bottom:8px; }
+    .kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:15px; margin:20px 0; }
+    .kpi div { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; }
+    .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
+    .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
+    .back-btn:hover { background:#1e6f9f; }
     .night-block { background:#f4f7fb; border-left:4px solid #1e6f9f; padding:18px; border-radius:8px; margin:15px 0; }
     .night-block h3 { color:#0a3d62; margin-top:0; }
   </style>
@@ -38,7 +27,7 @@
 </div>
 
 <header>
-  <h1>Yangi EcoRoof — Solar Rooftops</h1>
+  <h1>Feasibility Study — Yangi EcoRoof</h1>
   <p>520 buildings • 97.5 MW • 178 million kWh/year • 780 EV chargers</p>
 </header>
 
@@ -57,95 +46,195 @@
 </nav>
 
 <div class="container">
+  <a href="solar.html" class="back-btn">← Back to Solar</a>
 
-  <div class="country-select">
-    <label for="country">Select country / region:</label>
-    <select id="country" onchange="showCountry()">
-      <option value="">— Choose —</option>
-      <option value="uz">Uzbekistan</option>
-      <option value="kz">Kazakhstan</option>
-      <option value="kg">Kyrgyzstan</option>
-      <option value="mn">Mongolia</option>
-      <option value="kh">Cambodia</option>
-      <option value="id">Indonesia</option>
-      <option value="mu">Mauritius</option>
-    </select>
+  <div class="bp-section">
+    <h2>1. Project Overview</h2>
+    <p><strong>Yangi EcoRoof</strong> — solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$54 million</strong>.</p>
+    <div class="kpi">
+      <div><strong>$54M</strong>Total Investment</div>
+      <div><strong>≤5 yr</strong>Payback</div>
+      <div><strong>~22%</strong>IRR</div>
+      <div><strong>178M kWh</strong>Generation / year</div>
+    </div>
   </div>
 
-  <div id="country_card" class="country-card"></div>
-
-  <div class="bp-hero">
-    <h2>Yangi EcoRoof — Solar Rooftops</h2>
-    <p>520 buildings • 97.5 MW • $54M • Payback ≤5 years</p>
-    <a href="solar_bp.html" class="bp-btn">Open Feasibility Study →</a>
+  <div class="bp-section">
+    <h2>2. Technology &amp; Process</h2>
+    <p><strong>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers.</strong></p>
+    <p><strong>Tariff conditions:</strong> grid sale at "category 2 minus losses and costs 30%" = 70% of category 2 tariff (1,100 UZS/kWh) = <strong>770 UZS/kWh</strong> (~$0.062/kWh). EV charging 5 hours/day at ~$0.15/kWh. Morning/evening (08:00–11:00, 16:00–18:00): 50% of generation goes to grid.</p>
   </div>
 
-  <h2>Project Overview</h2>
-  <p>Solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$54 million</strong> (with reduced panel cost and roof fire safety).</p>
-
-  <h2>Technology &amp; Process</h2>
-  <p>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers. Surplus sold to grid at "category 2 minus losses and costs 30%" (770 UZS/kWh). EV chargers operate 5 hours/day (day) and 6 hours/night. In morning/evening (08:00–11:00, 16:00–18:00) 50% of generation goes to grid. At night — electricity purchased from grid for EV chargers.</p>
-
-  <h2>Night Trading (separate block)</h2>
-  <div class="night-block">
-    <h3>Night trading — purchase from grid + sale to EV owners</h3>
-    <p><strong>Assumptions:</strong> 780 EV chargers; 50% work at night; 6 hours; 50 kWh per session.</p>
-    <p><strong>Volume:</strong> ~42.7 million kWh/year.</p>
-    <p><strong>Purchase from grid:</strong> ~$3.76 million/year.</p>
-    <p><strong>Sale to EV owners:</strong> ~$6.41 million/year.</p>
-    <p><strong>Night margin:</strong> ~$2.65 million/year.</p>
+  <div class="bp-section">
+    <h2>3. Equipment &amp; Indicative Prices</h2>
+    <table>
+      <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
+      <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td>$32.3 million (~$331/kW)</td><td>China, Europe</td></tr>
+      <tr><td>EV Chargers 120 kWh</td><td>780 units</td><td>$7.8 million</td><td>China, Europe</td></tr>
+      <tr><td>Service companies (10)</td><td>offices, IT, training</td><td>$2 million</td><td>Local suppliers</td></tr>
+      <tr><td>Roof fire safety system</td><td>520 roofs</td><td>$5.2 million ($10,000 per roof)</td><td>Local suppliers</td></tr>
+      <tr><td>Installation works (CMP)</td><td>—</td><td>included</td><td>Local contractors</td></tr>
+    </table>
   </div>
 
-  <h2>Equipment &amp; Indicative Prices</h2>
-  <table>
-    <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
-    <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td>$32.3 million (~$331/kW)</td><td>China, Europe</td></tr>
-    <tr><td>EV Chargers 120 kWh</td><td>780 units</td><td>$7.8 million</td><td>China, Europe</td></tr>
-    <tr><td>Service companies (10)</td><td>offices, IT, training</td><td>$2 million</td><td>Local suppliers</td></tr>
-    <tr><td>Roof fire safety system</td><td>520 roofs</td><td>$5.2 million ($10,000 per roof)</td><td>Local suppliers</td></tr>
-    <tr><td>Installation works (CMP)</td><td>—</td><td>included</td><td>Local contractors</td></tr>
-  </table>
-
-  <h2>Photos &amp; Video</h2>
-  <div class="gallery">
-    <img src="solar_1.png" alt="Solar panels on rooftop">
-    <img src="solar_2.png" alt="EV charging station">
-    <img src="solar_3.png" alt="Inverters and transformer">
-    <img src="solar_4.png" alt="Solar station">
-  </div>
-  <div class="video-box">
-    <video controls>
-      <source src="solar_process.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
+  <div class="bp-section">
+    <h2>4. Production Program (per year)</h2>
+    <table>
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>Buildings</td><td>520 (260 × 125 kW + 260 × 250 kW)</td></tr>
+      <tr><td>Installed capacity</td><td>97.5 MW</td></tr>
+      <tr><td>Generation</td><td>178 million kWh/year</td></tr>
+      <tr><td>EV chargers</td><td>780 units (5 hours/day day + 6 hours/night)</td></tr>
+    </table>
   </div>
 
-  <h2>Scan QR — Full Feasibility Study</h2>
-  <div class="qr-block">
-    <img src="qr_solar_bp.png" alt="QR code to Feasibility Study">
-    <p>Scan this QR code to open the detailed Feasibility Study for Yangi EcoRoof on your phone.</p>
+  <div class="bp-section">
+    <h2>5. Raw Material Prices</h2>
+    <table>
+      <tr><th>Material</th><th>Price</th><th>Source</th></tr>
+      <tr><td>Solar irradiation</td><td>1,557 kWh/m²/year</td><td>Global Solar Atlas</td></tr>
+      <tr><td>Water for cleaning</td><td>market price</td><td>local</td></tr>
+    </table>
   </div>
 
-  <h2>Other Countries</h2>
-  <div class="ref-grid">
-    <div class="ref"><h4>Kazakhstan</h4><p>Solar rooftop project (planned). <a href="international.html#kazakhstan">Global Portfolio →</a></p></div>
-    <div class="ref"><h4>Kyrgyzstan</h4><p>Solar rooftop project (planned). <a href="international.html#kyrgyzstan">Global Portfolio →</a></p></div>
-    <div class="ref"><h4>Mongolia</h4><p>Solar rooftop project (planned). <a href="international.html#mongolia">Global Portfolio →</a></p></div>
+  <div class="bp-section">
+    <h2>6. Selling Prices</h2>
+    <table>
+      <tr><th>Product</th><th>Price</th><th>Source</th></tr>
+      <tr><td>Grid sale (category 2 minus losses and costs 30%)</td><td>770 UZS/kWh (~$0.062)</td><td>tariff</td></tr>
+      <tr><td>EV charging (day)</td><td>~$0.15/kWh</td><td>project model</td></tr>
+      <tr><td>EV charging (night)</td><td>~$0.15/kWh</td><td>project model</td></tr>
+      <tr><td>Night purchase from grid</td><td>~1,100 UZS/kWh (~$0.088)</td><td>tariff</td></tr>
+    </table>
   </div>
 
-  <h2>Where Analogues Operate</h2>
-  <div class="ref-grid">
-    <div class="ref"><h4>China</h4><p>Rooftop solar systems, since 2020.</p></div>
-    <div class="ref"><h4>Germany</h4><p>Rooftop PV + EV charging, since 2019.</p></div>
-    <div class="ref"><h4>UAE</h4><p>Rooftop solar with grid feed-in, since 2021.</p></div>
+  <div class="bp-section">
+    <h2>7. Daytime Generation &amp; Revenue (5 hours/day)</h2>
+    <p>97.5 MW × 5 h × 365 days = <strong>178 million kWh/year</strong>.</p>
+    <p><strong>Daytime revenue:</strong> ~<strong>$11 million/year</strong> (EV + grid).</p>
   </div>
 
-  <h2>Carbon Calculator (Solar)</h2>
-  <div class="calculator">
-    <label>Annual generation (million kWh):</label>
-    <input id="sol_m" type="number" value="178" step="0.01" min="0.01">
-    <button class="btn" onclick="calcSolar()">Calculate</button>
-    <div class="calc-result" id="sol_res">Press Calculate.</div>
+  <div class="bp-section">
+    <h2>8. Night Trading (separate block: 19:00–07:00, 6 hours)</h2>
+    <div class="night-block">
+      <h3>Night trading — purchase from grid + sale to EV owners</h3>
+      <p><strong>Assumptions:</strong> 780 EV chargers; 50% work at night; 6 hours; 50 kWh per session.</p>
+      <p><strong>Volume:</strong> 780 × 50% × 50 kWh × 6 h × 365 = <strong>~42.7 million kWh/year</strong>.</p>
+      <p><strong>Purchase from grid:</strong> 42.7M × 1,100 UZS = <strong>~$3.76 million/year</strong>.</p>
+      <p><strong>Sale to EV owners:</strong> 42.7M × $0.15 = <strong>~$6.41 million/year</strong>.</p>
+      <p><strong>Night margin:</strong> $6.41M – $3.76M = <strong>~$2.65 million/year</strong>.</p>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>9. Full Cost (per year) — realistic OPEX</h2>
+    <table>
+      <tr><th>Item</th><th>Amount</th></tr>
+      <tr><td>Daytime revenue (EV + grid)</td><td>$11.0M</td></tr>
+      <tr><td>Night revenue (EV sale)</td><td>$6.4M</td></tr>
+      <tr><td><strong>Total revenue</strong></td><td><strong>$17.4M</strong></td></tr>
+      <tr><td>Night purchase from grid</td><td>$3.8M</td></tr>
+      <tr><td>O&amp;M, personnel, insurance, cleaning</td><td>$1.5M</td></tr>
+      <tr><td>Period expenses (taxes, admin)</td><td>$0.9M</td></tr>
+      <tr><td><strong>Net profit</strong></td><td><strong>~$11.2M/year</strong></td></tr>
+    </table>
+  </div>
+
+  <div class="bp-section">
+    <h2>10. Income &amp; Expenses (5 years, from 2027)</h2>
+    <table>
+      <tr><th>Year</th><th>Revenue</th><th>Variable costs</th><th>Gross profit</th><th>EBITDA</th><th>Net profit</th></tr>
+      <tr><td>2027</td><td>$13.9M</td><td>$3.0M</td><td>$10.9M</td><td>$10.0M</td><td>$9.5M</td></tr>
+      <tr><td>2028</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2029</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2030</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+      <tr><td>2031</td><td>$17.4M</td><td>$3.8M</td><td>$13.6M</td><td>$12.7M</td><td>$12.1M</td></tr>
+    </table>
+    <p><em>Net profit includes daytime $11M + night margin $2.65M + savings; OPEX $1.5M + period $0.9M.</em></p>
+  </div>
+
+  <div class="bp-section">
+    <h2>11. Organization Chart</h2>
+    <table>
+      <tr><th>Position</th><th>Number</th></tr>
+      <tr><td>General Director</td><td>1</td></tr>
+      <tr><td>Production Manager</td><td>1</td></tr>
+      <tr><td>Commercial Manager</td><td>1</td></tr>
+      <tr><td>Operators</td><td>40</td></tr>
+      <tr><td>Maintenance</td><td>40</td></tr>
+      <tr><td>Finance, HR, security</td><td>18</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>~101</strong></td></tr>
+    </table>
+  </div>
+
+  <div class="bp-section">
+    <h2>12. Payroll Plan (5 years, from 2027)</h2>
+    <table>
+      <tr><th>Item</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th></tr>
+      <tr><td>Payroll</td><td>$310K</td><td>$330K</td><td>$350K</td><td>$370K</td><td>$390K</td></tr>
+      <tr><td>Social tax (12%)</td><td>$37K</td><td>$40K</td><td>$42K</td><td>$44K</td><td>$47K</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>$347K</strong></td><td><strong>$370K</strong></td><td><strong>$392K</strong></td><td><strong>$414K</strong></td><td><strong>$437K</strong></td></tr>
+    </table>
+  </div>
+
+  <div class="bp-section">
+    <h2>13. Break-Even Point</h2>
+    <table>
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>Revenue at full capacity</td><td>$17.4M</td></tr>
+      <tr><td>Fixed costs</td><td>$2.4M</td></tr>
+      <tr><td>Variable costs (night purchase)</td><td>$3.8M</td></tr>
+      <tr><td>Break-even load</td><td><strong>~18%</strong></td></tr>
+    </table>
+  </div>
+
+  <div class="bp-section">
+    <h2>14. NPV, IRR (discount rate 20%, 5 years, from 2027)</h2>
+    <table>
+      <tr><th>Year</th><th>Cash flow</th></tr>
+      <tr><td>2027</td><td>$54M (investment)</td></tr>
+      <tr><td>2028</td><td>$12.1M</td></tr>
+      <tr><td>2029</td><td>$12.1M</td></tr>
+      <tr><td>2030</td><td>$12.1M</td></tr>
+      <tr><td>2031</td><td>$12.1M</td></tr>
+    </table>
+    <p><strong>NPV:</strong> $900,000 &nbsp; | &nbsp; <strong>IRR:</strong> 22% (above 20%).</p>
+  </div>
+
+  <div class="bp-section">
+    <h2>15. Carbon Credits (conservative)</h2>
+    <table>
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>CO₂ avoided</td><td>~70,000 t/year</td></tr>
+      <tr><td>Price</td><td>$5–10/t</td></tr>
+      <tr><td>Share after 20% state</td><td>80%</td></tr>
+      <tr><td>Potential income</td><td>$280K – $560K/year</td></tr>
+    </table>
+  </div>
+
+  <div class="bp-section">
+    <h2>16. Tax Incentives</h2>
+    <p>Profit tax <strong>1%</strong> under Decree UP-56. Standard rate 15%. VAT 12%, social tax 12%.</p>
+  </div>
+
+  <div class="bp-section">
+    <h2>17. Payback Period</h2>
+    <p>Discounted payback: <strong>≤5 years</strong>.</p>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Conclusions</h2>
+    <table>
+      <tr><th>Indicator</th><th>Value</th></tr>
+      <tr><td>Project cost</td><td>$54 million</td></tr>
+      <tr><td>Financing</td><td>Equity 20%, investments 50%, debt 30%</td></tr>
+      <tr><td>Net profit</td><td>~$11–12M/year</td></tr>
+      <tr><td>Payback</td><td>≤5 years</td></tr>
+      <tr><td>Break-even</td><td>~18%</td></tr>
+      <tr><td>IRR</td><td>22%</td></tr>
+      <tr><td>NPV</td><td>$900,000</td></tr>
+      <tr><td>Carbon bonus</td><td>$280K – $560K/year</td></tr>
+    </table>
   </div>
 </div>
 
@@ -157,30 +246,5 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
-
-<script>
-const countries = {
-  uz: {name:"Uzbekistan", text:"97.5 MW on 520 buildings + 780 EV chargers. ~$54M. Payback ≤5 years. Status: active.", link:"solar_bp.html"},
-  kz: {name:"Kazakhstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
-  kg: {name:"Kyrgyzstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
-  mn: {name:"Mongolia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
-  kh: {name:"Cambodia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#cambodia"},
-  id: {name:"Indonesia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#indonesia"},
-  mu: {name:"Mauritius", text:"Sugar cane processing (planned). Link to Global Portfolio.", link:"international.html#mauritius"}
-};
-function showCountry(){
-  const v = document.getElementById('country').value;
-  const card = document.getElementById('country_card');
-  if(!v){ card.style.display='none'; card.innerHTML=''; return; }
-  const c = countries[v];
-  card.style.display='block';
-  card.innerHTML = '<h3>'+c.name+'</h3><p>'+c.text+'</p><p><a href="'+c.link+'">Open →</a></p>';
-}
-function calcSolar(){
-  const m = parseFloat(document.getElementById('sol_m').value)||0;
-  const co2 = m*1000*0.4;
-  document.getElementById('sol_res').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
-}
-</script>
 </body>
 </html>
