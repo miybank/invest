@@ -39,7 +39,10 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="plastic.html">Plastic</a>
   <a href="solar.html">Solar</a>
+  <a href="diamond.html">Diamonds</a>
+  <a href="construction.html">Construction</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -54,18 +57,21 @@
     <div class="card"><h2>🔥 Biogas / Bio-CNG</h2><p>Livestock waste → biomethane, CO₂ and fertilisers.</p><a href="biogas.html" class="btn">Details</a></div>
     <div class="card"><h2>🔧 Composite Pipes</h2><p>GRP pipes DN100–DN1600 for water and sewerage.</p><a href="pipes.html" class="btn">Details</a></div>
     <div class="card"><h2>🌾 Grain Processing</h2><p>Mini agro-complexes: flour, cereals, pasta, feed.</p><a href="grain.html" class="btn">Details</a></div>
-    <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre.</p><a href="textile.html" class="btn">Details</a></div>
-    <div class="card"><h2>💻 E-Waste</h2><p>Electronic waste → precious metals and clean materials.</p><a href="ewaste.html" class="btn">Details</a></div>
+    <div class="card"><h2>🧵 Textile Recycling</h2><p>Used clothes → regenerated fibre and denim fabric.</p><a href="textile.html" class="btn">Details</a></div>
+    <div class="card"><h2>💻 E-Waste</h2><p>Electronic waste → precious metals and secondary materials.</p><a href="ewaste.html" class="btn">Details</a></div>
+    <div class="card"><h2>🧴 Plastic Recycling</h2><p>PET bottles → food-grade rPET.</p><a href="plastic.html" class="btn">Details</a></div>
     <div class="card"><h2>☀️ Solar Rooftops</h2><p>Rooftop solar stations + EV charging (Yangi EcoRoof).</p><a href="solar.html" class="btn">Details</a></div>
+    <div class="card"><h2>💎 Artificial Diamonds</h2><p>CVD &amp; HPHT lab-grown diamonds + energy block.</p><a href="diamond.html" class="btn">Details</a></div>
+    <div class="card"><h2>🏗️ Construction Waste</h2><p>Demolition waste → paving tiles, blocks, kerbs.</p><a href="construction.html" class="btn">Details</a></div>
   </div>
 
   <h2>Geographic Portfolio</h2>
   <div class="ref-grid">
-    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Pipes, Grain, Textile, E-Waste, Solar, Construction.</p></div>
-    <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction.</p></div>
-    <div class="ref"><h4>Kazakhstan</h4><p>Textile, Construction.</p></div>
-    <div class="ref"><h4>Mongolia</h4><p>Textile, Waste Oil, Biogas.</p></div>
-    <div class="ref"><h4>Cambodia</h4><p>Textile, Construction, Waste Oil, Biogas.</p></div>
+    <div class="ref"><h4>Uzbekistan</h4><p>Waste Oil, Biogas, Pipes, Grain, Textile, E-Waste, Plastic, Solar, Diamonds, Construction.</p></div>
+    <div class="ref"><h4>Kyrgyzstan</h4><p>Waste Oil, Biogas, Textile, Construction, Diamonds.</p></div>
+    <div class="ref"><h4>Kazakhstan</h4><p>Waste Oil, Biogas, Textile, Construction, Diamonds.</p></div>
+    <div class="ref"><h4>Mongolia</h4><p>Textile, Waste Oil, Biogas, Diamonds.</p></div>
+    <div class="ref"><h4>Cambodia</h4><p>Textile, Construction, Waste Oil, Biogas, Diamonds.</p></div>
     <div class="ref"><h4>Indonesia</h4><p>Composite Pipes.</p></div>
     <div class="ref"><h4>Mauritius</h4><p>Sugar Cane Processing.</p></div>
   </div>
@@ -81,9 +87,12 @@
       <option value="grain">Grain Processing</option>
       <option value="textile">Textile Recycling</option>
       <option value="ewaste">E-Waste</option>
-      <option value="solar">Solar Rooftops (1500 kW)</option>
+      <option value="plastic">Plastic Recycling (rPET)</option>
+      <option value="solar">Solar Rooftops (97.5 MW, 178M kWh/year)</option>
+      <option value="diamond">Artificial Diamonds</option>
+      <option value="construction">Construction Waste</option>
     </select>
-    <label>Annual throughput (tonnes or kWh):</label>
+    <label>Annual throughput (tonnes or million kWh):</label>
     <input id="throughput" type="number" value="1000" min="1">
     <button class="btn" onclick="calcCO2()">Calculate</button>
     <div class="calc-result" id="result">Enter data and press Calculate.</div>
@@ -111,7 +120,10 @@ function calcCO2(){
   if(p==='grain') f=0.2;
   if(p==='textile') f=1.5;
   if(p==='ewaste') f=1.2;
-  if(p==='solar') f=0.4;
+  if(p==='plastic') f=0.5;
+  if(p==='solar') f=400; // million kWh -> t CO2 (0.4 t/MWh * 1000)
+  if(p==='diamond') f=0.5;
+  if(p==='construction') f=0.3;
   const co2 = t*f;
   document.getElementById('result').innerHTML = '<strong>'+co2.toLocaleString()+' tonnes CO₂-eq / year</strong>';
 }
