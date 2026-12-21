@@ -27,6 +27,8 @@
     .country-card { background:#eaf4fb; border-left:4px solid #0a3d62; padding:15px; border-radius:8px; margin-bottom:20px; display:none; }
     .country-card h3 { margin:0 0 6px; color:#0a3d62; }
     .country-card a { color:#0a3d62; font-weight:600; }
+    .night-block { background:#f4f7fb; border-left:4px solid #1e6f9f; padding:18px; border-radius:8px; margin:15px 0; }
+    .night-block h3 { color:#0a3d62; margin-top:0; }
   </style>
 </head>
 <body>
@@ -74,22 +76,33 @@
 
   <div class="bp-hero">
     <h2>Yangi EcoRoof — Solar Rooftops</h2>
-    <p>520 buildings • 97.5 MW • $74.4M • Payback 10–12 years</p>
+    <p>520 buildings • 97.5 MW • $54M • Payback ≤5 years</p>
     <a href="solar_bp.html" class="bp-btn">Open Feasibility Study →</a>
   </div>
 
   <h2>Project Overview</h2>
-  <p>Solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$74.4 million</strong>.</p>
+  <p>Solar power stations on rooftops of 520 old housing stock buildings in Tashkent: 260 buildings × 125 kW + 260 buildings × 250 kW = <strong>97.5 MW</strong>. Annual generation: <strong>178 million kWh</strong>. 780 EV chargers. Total investment: <strong>$54 million</strong> (with reduced panel cost and roof fire safety).</p>
 
   <h2>Technology &amp; Process</h2>
-  <p>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers. Surplus sold to grid at tariff "category 2 minus 30%". EV chargers operate 5 hours/day. In morning/evening (08:00–11:00, 16:00–18:00) 50% of generation goes to grid. At night — electricity purchased from grid.</p>
+  <p>PV panels → inverters (MPPT, 3-phase) → grid (On-grid) → EV chargers. Surplus sold to grid at "category 2 minus losses and costs 30%" (770 UZS/kWh). EV chargers operate 5 hours/day (day) and 6 hours/night. In morning/evening (08:00–11:00, 16:00–18:00) 50% of generation goes to grid. At night — electricity purchased from grid for EV chargers.</p>
+
+  <h2>Night Trading (separate block)</h2>
+  <div class="night-block">
+    <h3>Night trading — purchase from grid + sale to EV owners</h3>
+    <p><strong>Assumptions:</strong> 780 EV chargers; 50% work at night; 6 hours; 50 kWh per session.</p>
+    <p><strong>Volume:</strong> ~42.7 million kWh/year.</p>
+    <p><strong>Purchase from grid:</strong> ~$3.76 million/year.</p>
+    <p><strong>Sale to EV owners:</strong> ~$6.41 million/year.</p>
+    <p><strong>Night margin:</strong> ~$2.65 million/year.</p>
+  </div>
 
   <h2>Equipment &amp; Indicative Prices</h2>
   <table>
     <tr><th>Equipment</th><th>Capacity</th><th>Indicative Price</th><th>Manufacturer / Analogues</th></tr>
-    <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td>$64.6 million</td><td>China, Europe</td></tr>
+    <tr><td>PV panels (mono, Grade A)</td><td>97.5 MW (520 buildings)</td><td>$32.3 million (~$331/kW)</td><td>China, Europe</td></tr>
     <tr><td>EV Chargers 120 kWh</td><td>780 units</td><td>$7.8 million</td><td>China, Europe</td></tr>
     <tr><td>Service companies (10)</td><td>offices, IT, training</td><td>$2 million</td><td>Local suppliers</td></tr>
+    <tr><td>Roof fire safety system</td><td>520 roofs</td><td>$5.2 million ($10,000 per roof)</td><td>Local suppliers</td></tr>
     <tr><td>Installation works (CMP)</td><td>—</td><td>included</td><td>Local contractors</td></tr>
   </table>
 
@@ -147,7 +160,7 @@
 
 <script>
 const countries = {
-  uz: {name:"Uzbekistan", text:"97.5 MW on 520 buildings + 780 EV chargers. ~$74.4M. Payback 10–12 years. Status: active.", link:"solar_bp.html"},
+  uz: {name:"Uzbekistan", text:"97.5 MW on 520 buildings + 780 EV chargers. ~$54M. Payback ≤5 years. Status: active.", link:"solar_bp.html"},
   kz: {name:"Kazakhstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kazakhstan"},
   kg: {name:"Kyrgyzstan", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#kyrgyzstan"},
   mn: {name:"Mongolia", text:"Solar rooftop project (planned). Link to Global Portfolio.", link:"international.html#mongolia"},
