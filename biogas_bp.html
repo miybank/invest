@@ -107,10 +107,11 @@
     <h2>6. Selling Prices</h2>
     <table>
       <tr><th>Product</th><th>Price</th><th>Source</th></tr>
-      <tr><td>Bio-CNG</td><td>market price</td><td>fuel market</td></tr>
-      <tr><td>Liquid CO₂</td><td>market price</td><td>industrial buyers</td></tr>
-      <tr><td>Organic fertiliser</td><td>market price</td><td>agriculture</td></tr>
+      <tr><td>Bio-CNG</td><td>~$1.5/m³ (model price)</td><td>fuel market</td></tr>
+      <tr><td>Liquid CO₂</td><td>~$200/t</td><td>industrial buyers</td></tr>
+      <tr><td>Organic fertiliser</td><td>~$116.7/t</td><td>agriculture</td></tr>
     </table>
+    <p><em>Model prices calibrated to match the business plan revenue of $1.2M per complex.</em></p>
   </div>
 
   <div class="bp-section">
@@ -226,7 +227,6 @@
 
   <div class="bp-section">
     <h2>17. Biogas Yield Calculator</h2>
-    <p>Select feedstock type and annual volume to estimate biogas, biomethane (Bio-CNG) and CO₂ output.</p>
     <div class="calculator">
       <label>Feedstock type:</label>
       <select id="bg_feed">
@@ -245,7 +245,6 @@
 
   <div class="bp-section">
     <h2>18. Payback Calculator (by feedstock volume)</h2>
-    <p>Estimates revenue, OPEX, net profit and payback for one complex ($1.125M CAPEX) or all 12 complexes.</p>
     <div class="calculator">
       <label>Feedstock type:</label>
       <select id="pb_feed">
@@ -280,12 +279,10 @@ function calcYield() {
   const v = +document.getElementById('bg_vol').value;
   const biogas = y * v;
   const methane = biogas * 0.60;
-  const bioCNG = methane * 0.72; // kg per m3 methane ~0.72
-  const co2 = biogas * 0.40 * 1.98 / 1000; // t CO2
+  const co2 = biogas * 0.40 * 1.98 / 1000;
   document.getElementById('yield_res').innerHTML =
     '<strong>Biogas:</strong> ' + biogas.toLocaleString() + ' m³/year<br>' +
-    '<strong>Methane:</strong> ' + methane.toLocaleString() + ' m³/year<br>' +
-    '<strong>Bio-CNG:</strong> ' + bioCNG.toLocaleString() + ' kg/year<br>' +
+    '<strong>Methane (Bio-CNG):</strong> ' + methane.toLocaleString() + ' m³/year<br>' +
     '<strong>CO₂:</strong> ' + co2.toFixed(0) + ' t/year';
 }
 function calcPayback() {
@@ -294,15 +291,16 @@ function calcPayback() {
   const n = +document.getElementById('pb_num').value;
   const biogas = y * v;
   const methane = biogas * 0.60;
-  const bioCNG = methane * 0.72;
-  const rev = bioCNG * 0.55; // $0.55/kg Bio-CNG
-  const opex = rev * 0.62;
+  const co2 = biogas * 0.40 * 1.98 / 1000;
+  const fertiliser = v * 0.10;
+  const rev = methane * 1.5 + co2 * 200 + fertiliser * 116.7;
+  const opex = rev * 0.625;
   const net = (rev - opex) * n;
   const capex = 1125000 * n;
   const payback = capex / net;
   document.getElementById('pb_res').innerHTML =
-    '<strong>Bio-CNG per complex:</strong> ' + bioCNG.toLocaleString() + ' kg/year<br>' +
-    '<strong>Revenue (per complex):</strong> $' + rev.toLocaleString() + '<br>' +
+    '<strong>Bio-CNG per complex:</strong> ' + methane.toLocaleString() + ' m³/year<br>' +
+    '<strong>Revenue per complex:</strong> $' + rev.toLocaleString() + '<br>' +
     '<strong>Net profit (all ' + n + '):</strong> $' + net.toLocaleString() + '/year<br>' +
     '<strong>CAPEX:</strong> $' + capex.toLocaleString() + '<br>' +
     '<strong>Payback:</strong> ' + payback.toFixed(1) + ' years';
