@@ -131,7 +131,7 @@
       <tr><td>Period expenses (taxes, admin)</td><td>$0.18M</td></tr>
       <tr><td>Net profit</td><td>$0.72M/year</td></tr>
     </table>
-    <p><em>Дополнительный доход от продажи пластика, стекла, металлов оптом: ~$300K–500K/year.</em></p>
+    <p><em>Additional income from bulk sale of plastic, glass and metals: ~$300K–500K/year.</em></p>
   </div>
 
   <div class="bp-section">
@@ -250,7 +250,7 @@
       <label>CAPEX, $:</label>
       <input id="ew_capex" type="number" value="3800000" min="1">
       <label>Net profit per year, $:</label>
-      <input id="ew_net" type="number" value="720000" min="1">
+      <input id="ew_net" type="number" value="950000" min="1">
       <button class="btn" onclick="calcEwPayback()">Calculate</button>
       <div class="calc-result" id="ew_pb_res">Press Calculate.</div>
     </div>
@@ -262,7 +262,7 @@
 </div>
 
 <footer>
-  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Finance</p>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
 
@@ -270,10 +270,10 @@
 function calcEwMetals() {
   const pcb = +document.getElementById('ew_pcb').value;
   const total = +document.getElementById('ew_total').value;
-  const gold = pcb * 0.010; // ~10 g/t -> kg
-  const silver = pcb * 0.10; // ~100 g/t -> kg
-  const copper = pcb * 0.15; // 15%
-  const palladium = pcb * 0.0002; // 0.2 g/t -> kg
+  const gold = pcb * 0.010;
+  const silver = pcb * 0.10;
+  const copper = pcb * 0.15;
+  const palladium = pcb * 0.0002;
   const plastic = total * 0.20;
   const glass = total * 0.10;
   const ferrous = total * 0.13;
