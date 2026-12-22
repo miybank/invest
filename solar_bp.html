@@ -18,6 +18,10 @@
     .back-btn:hover { background:#1e6f9f; }
     .night-block { background:#f4f7fb; border-left:4px solid #1e6f9f; padding:18px; border-radius:8px; margin:15px 0; }
     .night-block h3 { color:#0a3d62; margin-top:0; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -238,6 +242,34 @@
       <tr><td>Carbon bonus</td><td>$280K – $560K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>19. Night Trading Calculator</h2>
+    <div class="calculator">
+      <label>Number of EV chargers:</label>
+      <input id="nt_chargers" type="number" value="780" min="1">
+      <label>Share working at night, %:</label>
+      <input id="nt_share" type="number" value="50" min="0" max="100">
+      <label>Night hours:</label>
+      <input id="nt_hours" type="number" value="7" min="1" max="12">
+      <label>kWh per session:</label>
+      <input id="nt_kwh" type="number" value="50" min="1">
+      <button class="btn" onclick="calcNight()">Calculate</button>
+      <div class="calc-result" id="nt_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>20. Payback Calculator</h2>
+    <div class="calculator">
+      <label>CAPEX, $:</label>
+      <input id="pb_capex" type="number" value="54000000" min="1">
+      <label>Net profit per year, $:</label>
+      <input id="pb_net" type="number" value="11570000" min="1">
+      <button class="btn" onclick="calcSolarPayback()">Calculate</button>
+      <div class="calc-result" id="pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -248,5 +280,31 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcNight() {
+  const c = +document.getElementById('nt_chargers').value;
+  const s = +document.getElementById('nt_share').value / 100;
+  const h = +document.getElementById('nt_hours').value;
+  const kwh = +document.getElementById('nt_kwh').value;
+  const volume = c * s * kwh * h * 365;
+  const purchase = volume * 1100 / 12500; // UZS to USD approx
+  const sale = volume * 0.15;
+  const margin = sale - purchase;
+  document.getElementById('nt_res').innerHTML =
+    '<strong>Night volume:</strong> ' + volume.toLocaleString() + ' kWh/year<br>' +
+    '<strong>Purchase from grid:</strong> $' + purchase.toLocaleString() + '<br>' +
+    '<strong>Sale to EV owners:</strong> $' + sale.toLocaleString() + '<br>' +
+    '<strong>Night margin:</strong> $' + margin.toLocaleString();
+}
+function calcSolarPayback() {
+  const capex = +document.getElementById('pb_capex').value;
+  const net = +document.getElementById('pb_net').value;
+  const payback = capex / net;
+  document.getElementById('pb_res').innerHTML =
+    '<strong>Payback:</strong> ' + payback.toFixed(2) + ' years<br>' +
+    '<strong>ROI:</strong> ' + (net / capex * 100).toFixed(1) + '%';
+}
+</script>
 </body>
 </html>
