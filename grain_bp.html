@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -228,6 +232,32 @@
       <tr><td>Carbon bonus</td><td>$26K – $53K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Grain Output Calculator (own + tolling)</h2>
+    <div class="calculator">
+      <label>Total grain processed, t/day:</label>
+      <input id="gr_total" type="number" value="100" min="1">
+      <label>Working days per year:</label>
+      <input id="gr_days" type="number" value="330" min="1">
+      <label>Tolling share, %:</label>
+      <input id="gr_toll" type="number" value="20" min="0" max="100">
+      <button class="btn" onclick="calcGrainOut()">Calculate</button>
+      <div class="calc-result" id="gr_out_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator</h2>
+    <div class="calculator">
+      <label>CAPEX, $:</label>
+      <input id="gr_capex" type="number" value="1400000" min="1">
+      <label>Net profit per year, $:</label>
+      <input id="gr_net" type="number" value="430000" min="1">
+      <button class="btn" onclick="calcGrainPayback()">Calculate</button>
+      <div class="calc-result" id="gr_pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -238,5 +268,36 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcGrainOut() {
+  const t = +document.getElementById('gr_total').value;
+  const d = +document.getElementById('gr_days').value;
+  const s = +document.getElementById('gr_toll').value / 100;
+  const total = t * d;
+  const tolling = total * s;
+  const own = total * (1 - s);
+  const flour = own * 0.72;
+  const bran = own * 0.23;
+  const feed = own * 0.12;
+  const tollRev = tolling * 80;
+  document.getElementById('gr_out_res').innerHTML =
+    '<strong>Total grain:</strong> ' + total.toLocaleString() + ' t/year<br>' +
+    '<strong>Own grain:</strong> ' + own.toLocaleString() + ' t/year<br>' +
+    '<strong>Tolling:</strong> ' + tolling.toLocaleString() + ' t/year<br>' +
+    '<strong>Flour:</strong> ' + flour.toLocaleString() + ' t/year<br>' +
+    '<strong>Bran &amp; waste:</strong> ' + bran.toLocaleString() + ' t/year<br>' +
+    '<strong>Feed:</strong> ' + feed.toLocaleString() + ' t/year<br>' +
+    '<strong>Tolling revenue:</strong> $' + tollRev.toLocaleString();
+}
+function calcGrainPayback() {
+  const capex = +document.getElementById('gr_capex').value;
+  const net = +document.getElementById('gr_net').value;
+  const payback = capex / net;
+  document.getElementById('gr_pb_res').innerHTML =
+    '<strong>Payback:</strong> ' + payback.toFixed(2) + ' years<br>' +
+    '<strong>ROI:</strong> ' + (net / capex * 100).toFixed(1) + '%';
+}
+</script>
 </body>
 </html>
