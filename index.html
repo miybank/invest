@@ -3,7 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>CEBIL UAE — Islamic Finance &amp; Green Infrastructure</title>
+  <title>CEBIL UAE — Green Infrastructure &amp; Islamic Finance</title>
+  <meta name="description" content="CEBIL UAE — investments in green infrastructure and recycling: Waste Oil, Biogas, GRP Pipes, Grain, Textile, E-Waste, Plastic, Solar, Diamonds, Construction. Islamic finance, MIGA, EBRD, carbon credits.">
+  <meta name="keywords" content="CEBIL UAE, invest, green infrastructure, waste recycling, Islamic finance, Uzbekistan, GRP pipes, biogas, solar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://miybank.github.io/invest/">
+
+  <!-- Google Search Console (paste code after verification) -->
+  <!-- <meta name="google-site-verification" content="INSERT_CODE"> -->
+  <!-- Yandex (paste code after verification) -->
+  <!-- <meta name="yandex-verification" content="INSERT_CODE"> -->
+
+  <!-- Open Graph for Telegram / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://miybank.github.io/invest/">
+  <meta property="og:title" content="CEBIL UAE — Green Infrastructure &amp; Islamic Finance">
+  <meta property="og:description" content="Investments in green infrastructure and recycling: Waste Oil, Biogas, GRP Pipes, Grain, Textile, E-Waste, Plastic, Solar, Diamonds, Construction.">
+  <meta property="og:image" content="https://miybank.github.io/invest/og-cover.jpg">
+
+  <!-- JSON-LD for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CEBIL UAE",
+    "url": "https://miybank.github.io/invest/",
+    "description": "Green infrastructure, waste recycling and circular economy in Central Asia, Southeast Asia and the Indian Ocean."
+  }
+  </script>
+
   <link rel="stylesheet" href="style.css">
   <style>
     .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
@@ -121,7 +149,7 @@ function calcCO2(){
   if(p==='textile') f=1.5;
   if(p==='ewaste') f=1.2;
   if(p==='plastic') f=0.5;
-  if(p==='solar') f=400; // million kWh -> t CO2 (0.4 t/MWh * 1000)
+  if(p==='solar') f=400;
   if(p==='diamond') f=0.5;
   if(p==='construction') f=0.3;
   const co2 = t*f;
