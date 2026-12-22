@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -37,8 +41,10 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="plastic.html">Plastic</a>
   <a href="solar.html">Solar</a>
   <a href="diamond.html">Diamonds</a>
+  <a href="construction.html">Construction</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -211,6 +217,58 @@
       <tr><td>Carbon bonus</td><td>$200K – $400K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>16. GRP Price Calculator (PN6 / PN10, SN5000)</h2>
+    <p>Formula: pipe weight × $1.1/kg + 10% NDT + 3% rubber rings + 5% other + 10% profit + 15% VAT.</p>
+    <div class="calculator">
+      <label>DN:</label>
+      <select id="grp_dn">
+        <option value="100">100</option><option value="150">150</option><option value="200">200</option><option value="250">250</option>
+        <option value="300">300</option><option value="350">350</option><option value="400">400</option><option value="500">500</option>
+        <option value="600">600</option><option value="700">700</option><option value="800">800</option><option value="900">900</option>
+        <option value="1000">1000</option><option value="1200">1200</option><option value="1400">1400</option><option value="1600">1600</option>
+      </select>
+      <label>PN:</label>
+      <select id="grp_pn"><option value="10">10</option><option value="6">6</option></select>
+      <label>Length, m:</label>
+      <input id="grp_len" type="number" value="1000" min="1">
+      <button class="btn" onclick="calcGRP()">Calculate</button>
+      <div class="calc-result" id="grp_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>17. GRP vs PE100 (PN10, 1000 m, 50 years)</h2>
+    <div class="calculator">
+      <label>DN:</label>
+      <select id="pe_dn">
+        <option value="100">100</option><option value="200">200</option><option value="300">300</option><option value="350">350</option>
+        <option value="400">400</option><option value="500">500</option><option value="600">600</option><option value="700">700</option>
+        <option value="800">800</option><option value="1000">1000</option><option value="1200">1200</option><option value="1400">1400</option><option value="1600">1600</option>
+      </select>
+      <label>Length, m:</label>
+      <input id="pe_len" type="number" value="1000" min="1">
+      <button class="btn" onclick="calcPE()">Calculate</button>
+      <div class="calc-result" id="pe_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. GRP vs Steel (PN10, 1000 m, 50 years)</h2>
+    <div class="calculator">
+      <label>DN:</label>
+      <select id="st_dn">
+        <option value="100">100</option><option value="200">200</option><option value="300">300</option><option value="350">350</option>
+        <option value="400">400</option><option value="500">500</option><option value="600">600</option><option value="700">700</option>
+        <option value="800">800</option><option value="1000">1000</option><option value="1200">1200</option><option value="1400">1400</option><option value="1600">1600</option>
+      </select>
+      <label>Length, m:</label>
+      <input id="st_len" type="number" value="1000" min="1">
+      <button class="btn" onclick="calcST()">Calculate</button>
+      <div class="calc-result" id="st_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -221,5 +279,68 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+const grp = {
+  100: {pn10: 23.57, pn6: 23.57, L: 6},
+  150: {pn10: 34.85, pn6: 34.85, L: 6},
+  200: {pn10: 47.12, pn6: 47.12, L: 6},
+  250: {pn10: 58.63, pn6: 58.63, L: 6},
+  300: {pn10: 81.23, pn6: 75.50, L: 6},
+  350: {pn10: 101.20, pn6: 87.93, L: 6},
+  400: {pn10: 115.13, pn6: 119.55, L: 6},
+  500: {pn10: 338.08, pn6: 346.44, L: 12},
+  600: {pn10: 465.71, pn6: 494.08, L: 12},
+  700: {pn10: 713.48, pn6: 660.05, L: 12},
+  800: {pn10: 781.53, pn6: 857.68, L: 12},
+  900: {pn10: 987.75, pn6: 1056.07, L: 12},
+  1000: {pn10: 1198.08, pn6: 1287.70, L: 12},
+  1200: {pn10: 1891.79, pn6: 1996.64, L: 12},
+  1400: {pn10: 2529.32, pn6: 2652.00, L: 12},
+  1600: {pn10: 3180.15, pn6: 3462.55, L: 12}
+};
+function grpPrice(dn, pn) {
+  const g = grp[dn];
+  const w = (pn === 10) ? g.pn10 : g.pn6;
+  let p = (w * 1.1) / g.L;
+  p *= 1.10 * 1.03 * 1.05 * 1.10;
+  return {exw: p, vat: p * 1.15};
+}
+function calcGRP() {
+  const dn = +document.getElementById('grp_dn').value;
+  const pn = +document.getElementById('grp_pn').value;
+  const len = +document.getElementById('grp_len').value;
+  const r = grpPrice(dn, pn);
+  document.getElementById('grp_res').innerHTML =
+    '<strong>DN' + dn + ' PN' + pn + ' SN5000</strong><br>' +
+    'EXW without VAT: $' + r.exw.toFixed(2) + '/m<br>' +
+    'EXW with VAT 15%: $' + r.vat.toFixed(2) + '/m<br>' +
+    'For ' + len + ' m: $' + (r.vat * len).toLocaleString();
+}
+const pe = {100: 1.1, 200: 10.5, 300: 32, 350: 44, 400: 58, 500: 95, 600: 138, 700: 190, 800: 253.45, 1000: 395, 1200: 570, 1400: 775, 1600: 1010};
+const steel = {100: 8, 200: 35, 300: 80, 350: 110, 400: 145, 500: 125, 600: 130, 700: 200, 800: 260, 1000: 420, 1200: 180, 1400: 120, 1600: 780};
+function totalPE(dn, len) { return pe[dn] * len * 1.18 + 5000; }
+function totalST(dn, len) { return steel[dn] * len * 1.30 * 1.12 + 80000; }
+function totalGRP(dn, len) {
+  const r = grpPrice(dn, 10);
+  return r.vat * len * 1.15 + 10000;
+}
+function calcPE() {
+  const dn = +document.getElementById('pe_dn').value;
+  const len = +document.getElementById('pe_len').value;
+  const g = totalGRP(dn, len), p = totalPE(dn, len);
+  const diff = g - p;
+  let msg = (diff > 0) ? 'Перерасход GRP vs PE: +$' + diff.toLocaleString() : 'Перерасхода нет: GRP дешевле на $' + Math.abs(diff).toLocaleString();
+  document.getElementById('pe_res').innerHTML = '<strong>DN' + dn + ', ' + len + ' m</strong><br>GRP: $' + g.toLocaleString() + '<br>PE100: $' + p.toLocaleString() + '<br><strong>' + msg + '</strong>';
+}
+function calcST() {
+  const dn = +document.getElementById('st_dn').value;
+  const len = +document.getElementById('st_len').value;
+  const g = totalGRP(dn, len), s = totalST(dn, len);
+  const diff = g - s;
+  let msg = (diff > 0) ? 'Перерасход GRP vs steel: +$' + diff.toLocaleString() : 'Перерасхода нет: GRP дешевле на $' + Math.abs(diff).toLocaleString();
+  document.getElementById('st_res').innerHTML = '<strong>DN' + dn + ', ' + len + ' m</strong><br>GRP: $' + g.toLocaleString() + '<br>Steel: $' + s.toLocaleString() + '<br><strong>' + msg + '</strong>';
+}
+</script>
 </body>
 </html>
