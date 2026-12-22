@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -37,8 +41,10 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="plastic.html">Plastic</a>
   <a href="solar.html">Solar</a>
   <a href="diamond.html">Diamonds</a>
+  <a href="construction.html">Construction</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -214,6 +220,40 @@
       <tr><td>Carbon bonus</td><td>$594K – $1.19M/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Biodiesel Yield Calculator</h2>
+    <p>Select feedstock type and annual volume to estimate biodiesel, diesel fraction and CO₂ output.</p>
+    <div class="calculator">
+      <label>Feedstock type:</label>
+      <select id="oil_feed">
+        <option value="0.9">Food oils — biodiesel yield 90%</option>
+        <option value="0.7">Used technical oils (UTO) — diesel fraction 70%</option>
+      </select>
+      <label>Annual volume, t:</label>
+      <input id="oil_vol" type="number" value="1000" min="1">
+      <button class="btn" onclick="calcOilYield()">Calculate</button>
+      <div class="calc-result" id="oil_yield_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator (by feedstock volume)</h2>
+    <p>Estimates revenue, OPEX, net profit and payback for one unit ($500K CAPEX) or all 39 units.</p>
+    <div class="calculator">
+      <label>Feedstock type:</label>
+      <select id="oil_pb_feed">
+        <option value="0.9">Food oils — biodiesel yield 90%</option>
+        <option value="0.7">Used technical oils (UTO) — diesel fraction 70%</option>
+      </select>
+      <label>Annual volume, t:</label>
+      <input id="oil_pb_vol" type="number" value="1000" min="1">
+      <label>Number of units:</label>
+      <input id="oil_pb_num" type="number" value="39" min="1">
+      <button class="btn" onclick="calcOilPayback()">Calculate</button>
+      <div class="calc-result" id="oil_pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -224,5 +264,37 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcOilYield() {
+  const y = +document.getElementById('oil_feed').value;
+  const v = +document.getElementById('oil_vol').value;
+  const output = y * v;
+  const glycerol = v * (1 - y);
+  const co2 = v * 2.9;
+  document.getElementById('oil_yield_res').innerHTML =
+    '<strong>Main output:</strong> ' + output.toLocaleString() + ' t/year<br>' +
+    '<strong>By-product (glycerol/other):</strong> ' + glycerol.toLocaleString() + ' t/year<br>' +
+    '<strong>CO₂ avoided:</strong> ' + co2.toFixed(0) + ' t/year';
+}
+function calcOilPayback() {
+  const y = +document.getElementById('oil_pb_feed').value;
+  const v = +document.getElementById('oil_pb_vol').value;
+  const n = +document.getElementById('oil_pb_num').value;
+  const output = y * v;
+  const price = (y === 0.9) ? 1100 : 900;
+  const rev = output * price;
+  const opex = rev * 0.65;
+  const net = (rev - opex) * n;
+  const capex = 500000 * n;
+  const payback = capex / net;
+  document.getElementById('oil_pb_res').innerHTML =
+    '<strong>Output per unit:</strong> ' + output.toLocaleString() + ' t/year<br>' +
+    '<strong>Revenue per unit:</strong> $' + rev.toLocaleString() + '<br>' +
+    '<strong>Net profit (all ' + n + '):</strong> $' + net.toLocaleString() + '/year<br>' +
+    '<strong>CAPEX:</strong> $' + capex.toLocaleString() + '<br>' +
+    '<strong>Payback:</strong> ' + payback.toFixed(1) + ' years';
+}
+</script>
 </body>
 </html>
