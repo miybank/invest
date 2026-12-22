@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -37,8 +41,10 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="plastic.html">Plastic</a>
   <a href="solar.html">Solar</a>
   <a href="diamond.html">Diamonds</a>
+  <a href="construction.html">Construction</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -225,6 +231,30 @@
       <tr><td>Carbon bonus</td><td>$2.4K – $4.8K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Precious Metals &amp; Secondary Materials Calculator</h2>
+    <div class="calculator">
+      <label>PCB processed, t/year:</label>
+      <input id="ew_pcb" type="number" value="500" min="1">
+      <label>E-waste collected, t/year:</label>
+      <input id="ew_total" type="number" value="3000" min="1">
+      <button class="btn" onclick="calcEwMetals()">Calculate</button>
+      <div class="calc-result" id="ew_metals_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator</h2>
+    <div class="calculator">
+      <label>CAPEX, $:</label>
+      <input id="ew_capex" type="number" value="3800000" min="1">
+      <label>Net profit per year, $:</label>
+      <input id="ew_net" type="number" value="720000" min="1">
+      <button class="btn" onclick="calcEwPayback()">Calculate</button>
+      <div class="calc-result" id="ew_pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -232,8 +262,40 @@
 </div>
 
 <footer>
-  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
+  <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcEwMetals() {
+  const pcb = +document.getElementById('ew_pcb').value;
+  const total = +document.getElementById('ew_total').value;
+  const gold = pcb * 0.010; // ~10 g/t -> kg
+  const silver = pcb * 0.10; // ~100 g/t -> kg
+  const copper = pcb * 0.15; // 15%
+  const palladium = pcb * 0.0002; // 0.2 g/t -> kg
+  const plastic = total * 0.20;
+  const glass = total * 0.10;
+  const ferrous = total * 0.13;
+  const revenue = gold * 85000 + silver * 1000 + palladium * 30000 + copper * 8.5 + plastic * 400 + glass * 75 + ferrous * 250;
+  document.getElementById('ew_metals_res').innerHTML =
+    '<strong>Gold:</strong> ' + gold.toFixed(1) + ' kg<br>' +
+    '<strong>Silver:</strong> ' + silver.toFixed(1) + ' kg<br>' +
+    '<strong>Palladium:</strong> ' + palladium.toFixed(2) + ' kg<br>' +
+    '<strong>Copper:</strong> ' + copper.toFixed(1) + ' t<br>' +
+    '<strong>Plastic:</strong> ' + plastic.toFixed(0) + ' t<br>' +
+    '<strong>Glass:</strong> ' + glass.toFixed(0) + ' t<br>' +
+    '<strong>Ferrous:</strong> ' + ferrous.toFixed(0) + ' t<br>' +
+    '<strong>Estimated revenue:</strong> $' + revenue.toLocaleString();
+}
+function calcEwPayback() {
+  const capex = +document.getElementById('ew_capex').value;
+  const net = +document.getElementById('ew_net').value;
+  const payback = capex / net;
+  document.getElementById('ew_pb_res').innerHTML =
+    '<strong>Payback:</strong> ' + payback.toFixed(2) + ' years<br>' +
+    '<strong>ROI:</strong> ' + (net / capex * 100).toFixed(1) + '%';
+}
+</script>
 </body>
 </html>
