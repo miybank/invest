@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -37,8 +41,10 @@
   <a href="grain.html">Grain</a>
   <a href="textile.html">Textile</a>
   <a href="ewaste.html">E-Waste</a>
+  <a href="plastic.html">Plastic</a>
   <a href="solar.html">Solar</a>
   <a href="diamond.html">Diamonds</a>
+  <a href="construction.html">Construction</a>
   <a href="international.html">Global Portfolio</a>
   <a href="marketplace.html">Marketplace</a>
 </nav>
@@ -217,6 +223,30 @@
       <tr><td>Carbon bonus</td><td>$8K – $16K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Textile Output Calculator</h2>
+    <div class="calculator">
+      <label>Textile waste processed, t/year:</label>
+      <input id="tx_vol" type="number" value="1000" min="1">
+      <label>Denim share, %:</label>
+      <input id="tx_denim" type="number" value="20" min="0" max="100">
+      <button class="btn" onclick="calcTexOut()">Calculate</button>
+      <div class="calc-result" id="tx_out_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator</h2>
+    <div class="calculator">
+      <label>CAPEX, $:</label>
+      <input id="tx_capex" type="number" value="2600000" min="1">
+      <label>Net profit per year, $:</label>
+      <input id="tx_net" type="number" value="420000" min="1">
+      <button class="btn" onclick="calcTexPayback()">Calculate</button>
+      <div class="calc-result" id="tx_pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -227,5 +257,29 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcTexOut() {
+  const v = +document.getElementById('tx_vol').value;
+  const d = +document.getElementById('tx_denim').value / 100;
+  const fibre = v * 0.80;
+  const yarn = v * 0.80;
+  const denim = v * d;
+  const rev = fibre * 10000 + yarn * 20000 + denim * 30000;
+  document.getElementById('tx_out_res').innerHTML =
+    '<strong>Regenerated fibre:</strong> ' + fibre.toLocaleString() + ' t/year<br>' +
+    '<strong>Yarn:</strong> ' + yarn.toLocaleString() + ' t/year<br>' +
+    '<strong>Denim fabric:</strong> ' + denim.toLocaleString() + ' t/year<br>' +
+    '<strong>Estimated revenue:</strong> $' + rev.toLocaleString();
+}
+function calcTexPayback() {
+  const capex = +document.getElementById('tx_capex').value;
+  const net = +document.getElementById('tx_net').value;
+  const payback = capex / net;
+  document.getElementById('tx_pb_res').innerHTML =
+    '<strong>Payback:</strong> ' + payback.toFixed(2) + ' years<br>' +
+    '<strong>ROI:</strong> ' + (net / capex * 100).toFixed(1) + '%';
+}
+</script>
 </body>
 </html>
