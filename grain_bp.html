@@ -278,8 +278,8 @@ function calcGrainOut() {
   const tolling = total * s;
   const own = total * (1 - s);
   const flour = own * 0.72;
-  const bran = own * 0.23;
-  const feed = own * 0.12;
+  const bran = own * 0.20;
+  const feed = own * 0.08;
   const tollRev = tolling * 80;
   document.getElementById('gr_out_res').innerHTML =
     '<strong>Total grain:</strong> ' + total.toLocaleString() + ' t/year<br>' +
