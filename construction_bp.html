@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -223,6 +227,28 @@
       <tr><td>Carbon bonus</td><td>$240K – $480K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Construction Output Calculator</h2>
+    <div class="calculator">
+      <label>Demolition waste processed, t/year:</label>
+      <input id="cn_vol" type="number" value="50000" min="1">
+      <button class="btn" onclick="calcConOut()">Calculate</button>
+      <div class="calc-result" id="cn_out_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator</h2>
+    <div class="calculator">
+      <label>CAPEX, $:</label>
+      <input id="cn_capex" type="number" value="38000000" min="1">
+      <label>Net profit per year, $:</label>
+      <input id="cn_net" type="number" value="7800000" min="1">
+      <button class="btn" onclick="calcConPayback()">Calculate</button>
+      <div class="calc-result" id="cn_pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -233,5 +259,30 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcConOut() {
+  const v = +document.getElementById('cn_vol').value;
+  const aggregate = v * 0.85;
+  const tiles = v * 15;
+  const blocks = v * 10;
+  const kerbs = v * 3;
+  const rev = tiles * 1.5 + blocks * 1.8 + kerbs * 2.5;
+  document.getElementById('cn_out_res').innerHTML =
+    '<strong>Aggregate output:</strong> ' + aggregate.toLocaleString() + ' t/year<br>' +
+    '<strong>Paving tiles:</strong> ' + tiles.toLocaleString() + ' pcs/year<br>' +
+    '<strong>Blocks:</strong> ' + blocks.toLocaleString() + ' pcs/year<br>' +
+    '<strong>Kerbs:</strong> ' + kerbs.toLocaleString() + ' pcs/year<br>' +
+    '<strong>Estimated revenue:</strong> $' + rev.toLocaleString();
+}
+function calcConPayback() {
+  const capex = +document.getElementById('cn_capex').value;
+  const net = +document.getElementById('cn_net').value;
+  const payback = capex / net;
+  document.getElementById('cn_pb_res').innerHTML =
+    '<strong>Payback:</strong> ' + payback.toFixed(2) + ' years<br>' +
+    '<strong>ROI:</strong> ' + (net / capex * 100).toFixed(1) + '%';
+}
+</script>
 </body>
 </html>
