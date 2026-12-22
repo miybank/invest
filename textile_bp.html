@@ -242,7 +242,7 @@
       <label>CAPEX, $:</label>
       <input id="tx_capex" type="number" value="2600000" min="1">
       <label>Net profit per year, $:</label>
-      <input id="tx_net" type="number" value="420000" min="1">
+      <input id="tx_net" type="number" value="650000" min="1">
       <button class="btn" onclick="calcTexPayback()">Calculate</button>
       <div class="calc-result" id="tx_pb_res">Press Calculate.</div>
     </div>
@@ -265,7 +265,7 @@ function calcTexOut() {
   const fibre = v * 0.80;
   const yarn = v * 0.80;
   const denim = v * d;
-  const rev = fibre * 10000 + yarn * 20000 + denim * 30000;
+  const rev = fibre * (10000 / 12500) + yarn * (20000 / 12500) + denim * 30000 / 12500;
   document.getElementById('tx_out_res').innerHTML =
     '<strong>Regenerated fibre:</strong> ' + fibre.toLocaleString() + ' t/year<br>' +
     '<strong>Yarn:</strong> ' + yarn.toLocaleString() + ' t/year<br>' +
