@@ -239,7 +239,8 @@
   </div>
 
   <div class="bp-section">
-    <h2>17. GRP vs PE100 (PN10, 1000 m, 50 years)</h2>
+    <h2>17. GRP vs PE100 — Total Cost (pipe + installation + operation, 50 years)</h2>
+    <p>PE: pipe + 18% installation + $5K operation. GRP: pipe (EXW with VAT) + 15% installation + $10K operation.</p>
     <div class="calculator">
       <label>DN:</label>
       <select id="pe_dn">
@@ -255,7 +256,8 @@
   </div>
 
   <div class="bp-section">
-    <h2>18. GRP vs Steel (PN10, 1000 m, 50 years)</h2>
+    <h2>18. GRP vs Steel — Total Cost (pipe + installation + insulation + operation, 50 years)</h2>
+    <p>Steel: pipe + 30% installation + 12% insulation + $80K operation. GRP: pipe (EXW with VAT) + 15% installation + $10K operation.</p>
     <div class="calculator">
       <label>DN:</label>
       <select id="st_dn">
@@ -330,7 +332,7 @@ function calcPE() {
   const len = +document.getElementById('pe_len').value;
   const g = totalGRP(dn, len), p = totalPE(dn, len);
   const diff = g - p;
-  let msg = (diff > 0) ? 'Перерасход GRP vs PE: +$' + diff.toLocaleString() : 'Перерасхода нет: GRP дешевле на $' + Math.abs(diff).toLocaleString();
+  let msg = (diff > 0) ? 'Overcost GRP vs PE: +$' + diff.toLocaleString() : 'No overcost: GRP is cheaper by $' + Math.abs(diff).toLocaleString();
   document.getElementById('pe_res').innerHTML = '<strong>DN' + dn + ', ' + len + ' m</strong><br>GRP: $' + g.toLocaleString() + '<br>PE100: $' + p.toLocaleString() + '<br><strong>' + msg + '</strong>';
 }
 function calcST() {
@@ -338,7 +340,7 @@ function calcST() {
   const len = +document.getElementById('st_len').value;
   const g = totalGRP(dn, len), s = totalST(dn, len);
   const diff = g - s;
-  let msg = (diff > 0) ? 'Перерасход GRP vs steel: +$' + diff.toLocaleString() : 'Перерасхода нет: GRP дешевле на $' + Math.abs(diff).toLocaleString();
+  let msg = (diff > 0) ? 'Overcost GRP vs steel: +$' + diff.toLocaleString() : 'No overcost: GRP is cheaper by $' + Math.abs(diff).toLocaleString();
   document.getElementById('st_res').innerHTML = '<strong>DN' + dn + ', ' + len + ' m</strong><br>GRP: $' + g.toLocaleString() + '<br>Steel: $' + s.toLocaleString() + '<br><strong>' + msg + '</strong>';
 }
 </script>
