@@ -16,6 +16,10 @@
     .kpi strong { display:block; font-size:1.2rem; color:#0a3d62; }
     .back-btn { display:inline-block; background:#0a3d62; color:#fff; padding:10px 22px; border-radius:26px; text-decoration:none; font-weight:600; margin-bottom:20px; }
     .back-btn:hover { background:#1e6f9f; }
+    .calculator { background:#fff; border-radius:12px; padding:22px; box-shadow:0 4px 14px rgba(0,0,0,.08); margin:25px 0; }
+    .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
+    .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
+    .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -219,6 +223,46 @@
       <tr><td>Carbon bonus</td><td>$288K – $576K/year</td></tr>
     </table>
   </div>
+
+  <div class="bp-section">
+    <h2>17. Biogas Yield Calculator</h2>
+    <p>Select feedstock type and annual volume to estimate biogas, biomethane (Bio-CNG) and CO₂ output.</p>
+    <div class="calculator">
+      <label>Feedstock type:</label>
+      <select id="bg_feed">
+        <option value="20">Cattle manure — 20 m³/t</option>
+        <option value="25">Pig manure — 25 m³/t</option>
+        <option value="60">Poultry litter — 60 m³/t</option>
+        <option value="100">Silage — 100 m³/t</option>
+        <option value="120">Food waste — 120 m³/t</option>
+      </select>
+      <label>Annual volume, t:</label>
+      <input id="bg_vol" type="number" value="30000" min="1">
+      <button class="btn" onclick="calcYield()">Calculate</button>
+      <div class="calc-result" id="yield_res">Press Calculate.</div>
+    </div>
+  </div>
+
+  <div class="bp-section">
+    <h2>18. Payback Calculator (by feedstock volume)</h2>
+    <p>Estimates revenue, OPEX, net profit and payback for one complex ($1.125M CAPEX) or all 12 complexes.</p>
+    <div class="calculator">
+      <label>Feedstock type:</label>
+      <select id="pb_feed">
+        <option value="20">Cattle manure — 20 m³/t</option>
+        <option value="25">Pig manure — 25 m³/t</option>
+        <option value="60">Poultry litter — 60 m³/t</option>
+        <option value="100">Silage — 100 m³/t</option>
+        <option value="120">Food waste — 120 m³/t</option>
+      </select>
+      <label>Annual volume, t:</label>
+      <input id="pb_vol" type="number" value="30000" min="1">
+      <label>Number of complexes:</label>
+      <input id="pb_num" type="number" value="12" min="1">
+      <button class="btn" onclick="calcPayback()">Calculate</button>
+      <div class="calc-result" id="pb_res">Press Calculate.</div>
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
@@ -229,5 +273,40 @@
   <p><strong>CEBIL UAE</strong> — Green Infrastructure &amp; Islamic Finance</p>
   <p>© 2026 CEBIL UAE. Email: cebil.uae@gmail.com | cebil.dubai@gmail.com</p>
 </footer>
+
+<script>
+function calcYield() {
+  const y = +document.getElementById('bg_feed').value;
+  const v = +document.getElementById('bg_vol').value;
+  const biogas = y * v;
+  const methane = biogas * 0.60;
+  const bioCNG = methane * 0.72; // kg per m3 methane ~0.72
+  const co2 = biogas * 0.40 * 1.98 / 1000; // t CO2
+  document.getElementById('yield_res').innerHTML =
+    '<strong>Biogas:</strong> ' + biogas.toLocaleString() + ' m³/year<br>' +
+    '<strong>Methane:</strong> ' + methane.toLocaleString() + ' m³/year<br>' +
+    '<strong>Bio-CNG:</strong> ' + bioCNG.toLocaleString() + ' kg/year<br>' +
+    '<strong>CO₂:</strong> ' + co2.toFixed(0) + ' t/year';
+}
+function calcPayback() {
+  const y = +document.getElementById('pb_feed').value;
+  const v = +document.getElementById('pb_vol').value;
+  const n = +document.getElementById('pb_num').value;
+  const biogas = y * v;
+  const methane = biogas * 0.60;
+  const bioCNG = methane * 0.72;
+  const rev = bioCNG * 0.55; // $0.55/kg Bio-CNG
+  const opex = rev * 0.62;
+  const net = (rev - opex) * n;
+  const capex = 1125000 * n;
+  const payback = capex / net;
+  document.getElementById('pb_res').innerHTML =
+    '<strong>Bio-CNG per complex:</strong> ' + bioCNG.toLocaleString() + ' kg/year<br>' +
+    '<strong>Revenue (per complex):</strong> $' + rev.toLocaleString() + '<br>' +
+    '<strong>Net profit (all ' + n + '):</strong> $' + net.toLocaleString() + '/year<br>' +
+    '<strong>CAPEX:</strong> $' + capex.toLocaleString() + '<br>' +
+    '<strong>Payback:</strong> ' + payback.toFixed(1) + ' years';
+}
+</script>
 </body>
 </html>
