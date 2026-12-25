@@ -9,6 +9,60 @@
     .ticker { overflow:hidden; white-space:nowrap; background:#0a3d62; color:#f6b93b; padding:6px 0; font-size:.9rem; }
     .ticker span { display:inline-block; padding-left:100%; animation:ticker 35s linear infinite; }
     @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-100%);} }
+
+    /* === Bank logos marquee (light background with animated gold veins) === */
+    .bank-marquee {
+      position: relative;
+      overflow: hidden;
+      padding: 18px 0;
+      border-top: 2px solid #d4af37;
+      border-bottom: 2px solid #d4af37;
+      background:
+        linear-gradient(115deg, #fdfcf7 0%, #f7f1e3 25%, #fdfcf7 50%, #f3ead6 75%, #fdfcf7 100%);
+      background-size: 300% 100%;
+      animation: goldVeins 12s ease-in-out infinite;
+    }
+    @keyframes goldVeins {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .bank-marquee::before,
+    .bank-marquee::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #d4af37, #f6e27a, #d4af37, transparent);
+      background-size: 200% 100%;
+      animation: goldShimmer 6s linear infinite;
+    }
+    .bank-marquee::before { top: 0; }
+    .bank-marquee::after  { bottom: 0; }
+    @keyframes goldShimmer {
+      0%   { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .bank-track {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      animation: bankScroll 35s linear infinite;
+      will-change: transform;
+    }
+    .bank-track img {
+      height: 36px;
+      width: auto;
+      margin: 0 26px;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 1px rgba(0,0,0,.08));
+      vertical-align: middle;
+    }
+    @keyframes bankScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .bank-marquee:hover .bank-track { animation-play-state: paused; }
   </style>
 </head>
 <body>
@@ -129,6 +183,97 @@
     <input id="int_t" type="number" value="1000" min="1">
     <button class="btn" onclick="calcInt()">Calculate</button>
     <div class="calc-result" id="int_result">Press Calculate.</div>
+  </div>
+</div>
+
+<!-- === Bank logos marquee === -->
+<div class="bank-marquee">
+  <div class="bank-track">
+    <img src="logo/blackrock.png" alt="BlackRock">
+    <img src="logo/jpmorgan.png" alt="JPMorgan Chase">
+    <img src="logo/bankofamerica.png" alt="Bank of America">
+    <img src="logo/citigroup.png" alt="Citigroup">
+    <img src="logo/wellsfargo.png" alt="Wells Fargo">
+    <img src="logo/goldmansachs.png" alt="Goldman Sachs">
+    <img src="logo/morganstanley.png" alt="Morgan Stanley">
+    <img src="logo/usbank.png" alt="U.S. Bank">
+    <img src="logo/pnc.png" alt="PNC">
+    <img src="logo/capitalone.png" alt="Capital One">
+    <img src="logo/bnymellon.png" alt="BNY Mellon">
+    <img src="logo/statestreet.png" alt="State Street">
+    <img src="logo/truist.png" alt="Truist">
+    <img src="logo/schwab.png" alt="Charles Schwab">
+    <img src="logo/hsbc.png" alt="HSBC">
+    <img src="logo/bnpparibas.png" alt="BNP Paribas">
+    <img src="logo/creditagricole.png" alt="Crédit Agricole">
+    <img src="logo/santander.png" alt="Santander">
+    <img src="logo/barclays.png" alt="Barclays">
+    <img src="logo/bpce.png" alt="Groupe BPCE">
+    <img src="logo/societegenerale.png" alt="Société Générale">
+    <img src="logo/deutschebank.png" alt="Deutsche Bank">
+    <img src="logo/ubs.png" alt="UBS">
+    <img src="logo/ing.png" alt="ING">
+    <img src="logo/intesasanpaolo.png" alt="Intesa Sanpaolo">
+    <img src="logo/lloyds.png" alt="Lloyds">
+    <img src="logo/unicredit.png" alt="UniCredit">
+    <img src="logo/commerzbank.png" alt="Commerzbank">
+    <img src="logo/natwest.png" alt="NatWest">
+    <img src="logo/standardchartered.png" alt="Standard Chartered">
+    <img src="logo/nordea.png" alt="Nordea">
+    <img src="logo/danskebank.png" alt="Danske Bank">
+    <img src="logo/caixabank.png" alt="CaixaBank">
+    <img src="logo/bbva.png" alt="BBVA">
+    <img src="logo/rabobank.png" alt="Rabobank">
+    <img src="logo/abnamro.png" alt="ABN AMRO">
+    <img src="logo/swedbank.png" alt="Swedbank">
+    <img src="logo/seb.png" alt="SEB">
+    <img src="logo/dnb.png" alt="DNB">
+    <img src="logo/erstegroup.png" alt="Erste Group">
+    <img src="logo/belfius.png" alt="Belfius">
+    <img src="logo/bankofireland.png" alt="Bank of Ireland">
+    <!-- duplicate for seamless loop -->
+    <img src="logo/blackrock.png" alt="BlackRock">
+    <img src="logo/jpmorgan.png" alt="JPMorgan Chase">
+    <img src="logo/bankofamerica.png" alt="Bank of America">
+    <img src="logo/citigroup.png" alt="Citigroup">
+    <img src="logo/wellsfargo.png" alt="Wells Fargo">
+    <img src="logo/goldmansachs.png" alt="Goldman Sachs">
+    <img src="logo/morganstanley.png" alt="Morgan Stanley">
+    <img src="logo/usbank.png" alt="U.S. Bank">
+    <img src="logo/pnc.png" alt="PNC">
+    <img src="logo/capitalone.png" alt="Capital One">
+    <img src="logo/bnymellon.png" alt="BNY Mellon">
+    <img src="logo/statestreet.png" alt="State Street">
+    <img src="logo/truist.png" alt="Truist">
+    <img src="logo/schwab.png" alt="Charles Schwab">
+    <img src="logo/hsbc.png" alt="HSBC">
+    <img src="logo/bnpparibas.png" alt="BNP Paribas">
+    <img src="logo/creditagricole.png" alt="Crédit Agricole">
+    <img src="logo/santander.png" alt="Santander">
+    <img src="logo/barclays.png" alt="Barclays">
+    <img src="logo/bpce.png" alt="Groupe BPCE">
+    <img src="logo/societegenerale.png" alt="Société Générale">
+    <img src="logo/deutschebank.png" alt="Deutsche Bank">
+    <img src="logo/ubs.png" alt="UBS">
+    <img src="logo/ing.png" alt="ING">
+    <img src="logo/intesasanpaolo.png" alt="Intesa Sanpaolo">
+    <img src="logo/lloyds.png" alt="Lloyds">
+    <img src="logo/unicredit.png" alt="UniCredit">
+    <img src="logo/commerzbank.png" alt="Commerzbank">
+    <img src="logo/natwest.png" alt="NatWest">
+    <img src="logo/standardchartered.png" alt="Standard Chartered">
+    <img src="logo/nordea.png" alt="Nordea">
+    <img src="logo/danskebank.png" alt="Danske Bank">
+    <img src="logo/caixabank.png" alt="CaixaBank">
+    <img src="logo/bbva.png" alt="BBVA">
+    <img src="logo/rabobank.png" alt="Rabobank">
+    <img src="logo/abnamro.png" alt="ABN AMRO">
+    <img src="logo/swedbank.png" alt="Swedbank">
+    <img src="logo/seb.png" alt="SEB">
+    <img src="logo/dnb.png" alt="DNB">
+    <img src="logo/erstegroup.png" alt="Erste Group">
+    <img src="logo/belfius.png" alt="Belfius">
+    <img src="logo/bankofireland.png" alt="Bank of Ireland">
   </div>
 </div>
 
