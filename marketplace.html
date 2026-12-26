@@ -18,6 +18,75 @@
     .market-card ul { padding-left:18px; font-size:.9rem; }
     .market-card img { width:100%; height:170px; object-fit:cover; border-radius:8px; margin:10px 0; }
     .media-caption { font-size:.8rem; color:#8a99a8; margin-top:4px; }
+
+    /* === Manufacturer marquee (light background + animated gold veins) === */
+    .mfr-block {
+      position: relative;
+      overflow: hidden;
+      margin-top: 30px;
+      border-top: 2px solid #d4af37;
+      border-bottom: 2px solid #d4af37;
+      background:
+        linear-gradient(115deg, #fdfcf7 0%, #f7f1e3 25%, #fdfcf7 50%, #f3ead6 75%, #fdfcf7 100%);
+      background-size: 300% 100%;
+      animation: goldVeins 12s ease-in-out infinite;
+    }
+    @keyframes goldVeins {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .mfr-block::before,
+    .mfr-block::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #d4af37, #f6e27a, #d4af37, transparent);
+      background-size: 200% 100%;
+      animation: goldShimmer 6s linear infinite;
+      z-index: 2;
+    }
+    .mfr-block::before { top: 0; }
+    .mfr-block::after  { bottom: 0; }
+    @keyframes goldShimmer {
+      0%   { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .mfr-row {
+      padding: 12px 0;
+      border-bottom: 1px dashed rgba(212,175,55,.35);
+    }
+    .mfr-row:last-child { border-bottom: none; }
+    .mfr-label {
+      text-align: center;
+      font-size: .78rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #a9852f;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .mfr-track {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      animation: mfrScroll 45s linear infinite;
+      will-change: transform;
+    }
+    .mfr-track img {
+      height: 36px;
+      width: auto;
+      margin: 0 24px;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 1px rgba(0,0,0,.08));
+      vertical-align: middle;
+    }
+    @keyframes mfrScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .mfr-row:hover .mfr-track { animation-play-state: paused; }
   </style>
 </head>
 <body>
@@ -432,6 +501,128 @@
     </div>
   </div>
 
+</div>
+
+<!-- === Manufacturer marquee: USA / Europe / Asia === -->
+<div class="mfr-block">
+  <div class="mfr-row">
+    <div class="mfr-label">USA</div>
+    <div class="mfr-track">
+      <img src="logo/usa_anaergia.png" alt="Anaergia">
+      <img src="logo/usa_jmeagle.png" alt="JM Eagle">
+      <img src="logo/usa_hobas.png" alt="Hobas Pipe">
+      <img src="logo/usa_cimbria.png" alt="Cimbria">
+      <img src="logo/usa_satake.png" alt="Satake USA">
+      <img src="logo/usa_sims.png" alt="Sims Lifecycle Services">
+      <img src="logo/usa_firstsolar.png" alt="First Solar">
+      <img src="logo/usa_sunpower.png" alt="SunPower">
+      <img src="logo/usa_tesla.png" alt="Tesla Solar">
+      <img src="logo/usa_diamondfoundry.png" alt="Diamond Foundry">
+      <img src="logo/usa_telsmith.png" alt="Telsmith">
+      <img src="logo/usa_eaglecrusher.png" alt="Eagle Crusher">
+      <!-- duplicate for seamless loop -->
+      <img src="logo/usa_anaergia.png" alt="Anaergia">
+      <img src="logo/usa_jmeagle.png" alt="JM Eagle">
+      <img src="logo/usa_hobas.png" alt="Hobas Pipe">
+      <img src="logo/usa_cimbria.png" alt="Cimbria">
+      <img src="logo/usa_satake.png" alt="Satake USA">
+      <img src="logo/usa_sims.png" alt="Sims Lifecycle Services">
+      <img src="logo/usa_firstsolar.png" alt="First Solar">
+      <img src="logo/usa_sunpower.png" alt="SunPower">
+      <img src="logo/usa_tesla.png" alt="Tesla Solar">
+      <img src="logo/usa_diamondfoundry.png" alt="Diamond Foundry">
+      <img src="logo/usa_telsmith.png" alt="Telsmith">
+      <img src="logo/usa_eaglecrusher.png" alt="Eagle Crusher">
+    </div>
+  </div>
+  <div class="mfr-row">
+    <div class="mfr-label">Europe</div>
+    <div class="mfr-track">
+      <img src="logo/eu_bdi.png" alt="BDI-BioEnergy">
+      <img src="logo/eu_suez.png" alt="SUEZ">
+      <img src="logo/eu_biogasclean.png" alt="Biogasclean">
+      <img src="logo/eu_envitec.png" alt="EnviTec Biogas">
+      <img src="logo/eu_veolia.png" alt="Veolia">
+      <img src="logo/eu_amiblu.png" alt="Amiblu">
+      <img src="logo/eu_hobas.png" alt="Hobas">
+      <img src="logo/eu_buhlergroup.png" alt="Bühler">
+      <img src="logo/eu_ocrim.png" alt="Ocrim">
+      <img src="logo/eu_marzoli.png" alt="Marzoli">
+      <img src="logo/eu_trutzschler.png" alt="Trützschler">
+      <img src="logo/eu_aurubis.png" alt="Aurubis">
+      <img src="logo/eu_umicore.png" alt="Umicore">
+      <img src="logo/eu_starlinger.png" alt="Starlinger">
+      <img src="logo/eu_erema.png" alt="EREMA">
+      <img src="logo/eu_tomra.png" alt="TOMRA">
+      <img src="logo/eu_sma.png" alt="SMA Solar">
+      <img src="logo/eu_element6.png" alt="Element Six">
+      <img src="logo/eu_metso.png" alt="Metso">
+      <img src="logo/eu_sandvik.png" alt="Sandvik">
+      <img src="logo/eu_keestrack.png" alt="Keestrack">
+      <img src="logo/eu_mccloskey.png" alt="McCloskey International">
+      <!-- duplicate for seamless loop -->
+      <img src="logo/eu_bdi.png" alt="BDI-BioEnergy">
+      <img src="logo/eu_suez.png" alt="SUEZ">
+      <img src="logo/eu_biogasclean.png" alt="Biogasclean">
+      <img src="logo/eu_envitec.png" alt="EnviTec Biogas">
+      <img src="logo/eu_veolia.png" alt="Veolia">
+      <img src="logo/eu_amiblu.png" alt="Amiblu">
+      <img src="logo/eu_hobas.png" alt="Hobas">
+      <img src="logo/eu_buhlergroup.png" alt="Bühler">
+      <img src="logo/eu_ocrim.png" alt="Ocrim">
+      <img src="logo/eu_marzoli.png" alt="Marzoli">
+      <img src="logo/eu_trutzschler.png" alt="Trützschler">
+      <img src="logo/eu_aurubis.png" alt="Aurubis">
+      <img src="logo/eu_umicore.png" alt="Umicore">
+      <img src="logo/eu_starlinger.png" alt="Starlinger">
+      <img src="logo/eu_erema.png" alt="EREMA">
+      <img src="logo/eu_tomra.png" alt="TOMRA">
+      <img src="logo/eu_sma.png" alt="SMA Solar">
+      <img src="logo/eu_element6.png" alt="Element Six">
+      <img src="logo/eu_metso.png" alt="Metso">
+      <img src="logo/eu_sandvik.png" alt="Sandvik">
+      <img src="logo/eu_keestrack.png" alt="Keestrack">
+      <img src="logo/eu_mccloskey.png" alt="McCloskey International">
+    </div>
+  </div>
+  <div class="mfr-row">
+    <div class="mfr-label">Asia</div>
+    <div class="mfr-track">
+      <img src="logo/asia_shangqiu.png" alt="Shangqiu Sihai">
+      <img src="logo/asia_xinxiang.png" alt="Xinxiang Huayin">
+      <img src="logo/asia_anyang.png" alt="Anyang">
+      <img src="logo/asia_sakthiveera.png" alt="SAKTHI VEERA">
+      <img src="logo/asia_hengrun.png" alt="Hengrun">
+      <img src="logo/asia_superlight.png" alt="Superlight Boru">
+      <img src="logo/asia_satake.png" alt="Satake">
+      <img src="logo/asia_xingsai.png" alt="Shandong Xingsai">
+      <img src="logo/asia_liangpu.png" alt="Zhengzhou Liangpu">
+      <img src="logo/asia_kooen.png" alt="Kooen Machinery">
+      <img src="logo/asia_jinko.png" alt="JINKO Solar">
+      <img src="logo/asia_longi.png" alt="LONGi">
+      <img src="logo/asia_risen.png" alt="RISEN Energy">
+      <img src="logo/asia_solis.png" alt="SOLIS">
+      <img src="logo/asia_goodwe.png" alt="GOODWE">
+      <img src="logo/asia_liliang.png" alt="Liliang Diamond">
+      <!-- duplicate for seamless loop -->
+      <img src="logo/asia_shangqiu.png" alt="Shangqiu Sihai">
+      <img src="logo/asia_xinxiang.png" alt="Xinxiang Huayin">
+      <img src="logo/asia_anyang.png" alt="Anyang">
+      <img src="logo/asia_sakthiveera.png" alt="SAKTHI VEERA">
+      <img src="logo/asia_hengrun.png" alt="Hengrun">
+      <img src="logo/asia_superlight.png" alt="Superlight Boru">
+      <img src="logo/asia_satake.png" alt="Satake">
+      <img src="logo/asia_xingsai.png" alt="Shandong Xingsai">
+      <img src="logo/asia_liangpu.png" alt="Zhengzhou Liangpu">
+      <img src="logo/asia_kooen.png" alt="Kooen Machinery">
+      <img src="logo/asia_jinko.png" alt="JINKO Solar">
+      <img src="logo/asia_longi.png" alt="LONGi">
+      <img src="logo/asia_risen.png" alt="RISEN Energy">
+      <img src="logo/asia_solis.png" alt="SOLIS">
+      <img src="logo/asia_goodwe.png" alt="GOODWE">
+      <img src="logo/asia_liliang.png" alt="Liliang Diamond">
+    </div>
+  </div>
 </div>
 
 <div class="ticker">
