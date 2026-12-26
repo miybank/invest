@@ -20,10 +20,18 @@
     .calculator label { display:block; margin:10px 0 4px; font-weight:500; }
     .calculator input, .calculator select { width:100%; max-width:320px; padding:8px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; }
     .calc-result { margin-top:16px; background:#eaf4fb; border-left:4px solid #0a3d62; padding:14px; border-radius:6px; font-size:.95rem; }
-    .media-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:18px 0; }
-    .media-item { background:#f7fafd; border-radius:10px; padding:10px; text-align:center; }
-    .media-item img { width:100%; height:160px; object-fit:cover; border-radius:8px; }
-    .media-item .cap { font-size:.8rem; color:#52667a; margin-top:6px; }
+
+    /* Media grid: photo + technology description */
+    .media-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin:18px 0; }
+    .media-card { background:#f7fafd; border-radius:10px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,.06); }
+    .media-card img { width:100%; height:200px; object-fit:cover; display:block; }
+    .media-desc { padding:12px 14px; font-size:.88rem; color:#33475b; line-height:1.45; }
+    .media-desc strong { color:#0a3d62; display:block; margin-bottom:4px; }
+    .video-wrap { max-width:720px; margin:18px auto; border-radius:10px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,.08); }
+    .video-wrap video { width:100%; display:block; }
+    .video-desc { padding:12px 14px; font-size:.88rem; color:#33475b; line-height:1.45; background:#f7fafd; }
+    .video-desc strong { color:#0a3d62; }
+
     .warn-note { background:#fff8e6; border-left:4px solid #d4af37; padding:14px 18px; border-radius:8px; margin:15px 0; font-size:.95rem; }
   </style>
 </head>
@@ -155,18 +163,71 @@
   </div>
 
   <div class="bp-section">
-    <h2>9. Media (10 files)</h2>
+    <h2>9. Production Process — Media &amp; Technology</h2>
+    <p><strong>Production chain:</strong> raw material intake (carbon/glass fibre, epoxy/polyester resin) → fibre preparation (cutting, preforming) → layup / winding (prepreg layup, filament winding, TFP) → vacuum bagging → curing (autoclave or oven) → demoulding → CNC machining → quality control / NDT → assembly set → packing.</p>
+
+    <h3 style="color:#0a3d62;">9.1 Photo Gallery — Process Steps</h3>
     <div class="media-grid">
-      <div class="media-item"><img src="uav_1.png" alt="UAV 1"><div class="cap">uav_1.png — Light UAV frame</div></div>
-      <div class="media-item"><img src="uav_2.png" alt="UAV 2"><div class="cap">uav_2.png — Agricultural UAV boom</div></div>
-      <div class="media-item"><img src="uav_3.png" alt="UAV 3"><div class="cap">uav_3.png — CFRP structural frame</div></div>
-      <div class="media-item"><img src="uav_4.png" alt="UAV 4"><div class="cap">uav_4.png — Medium logistics UAV</div></div>
-      <div class="media-item"><img src="uav_5.png" alt="UAV 5"><div class="cap">uav_5.png — Heavy-lift UAV</div></div>
-      <div class="media-item"><img src="uav_6.png" alt="UAV 6"><div class="cap">uav_6.png — Defence-related UAV</div></div>
-      <div class="media-item"><img src="uav_7.png" alt="UAV 7"><div class="cap">uav_7.png — CFRP spar</div></div>
-      <div class="media-item"><img src="uav_8.png" alt="UAV 8"><div class="cap">uav_8.png — GFRP housing</div></div>
-      <div class="media-item"><img src="uav_9.png" alt="UAV 9"><div class="cap">uav_9.png — Prepreg layup</div></div>
-      <div class="media-item"><img src="uav_10.png" alt="UAV 10"><div class="cap">uav_10.png — Autoclave curing</div></div>
+
+      <div class="media-card">
+        <img src="uav_1.png" alt="UAV frame">
+        <div class="media-desc"><strong>UAV frame assembly</strong>Light composite frame for a small UAV. The frame is produced by filament winding and prepreg layup; carbon fibre roving is wound onto a mandrel, then cured and machined to final geometry.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_2.png" alt="Agricultural UAV boom">
+        <div class="media-desc"><strong>Agricultural UAV boom</strong>Composite boom and tank shell for a spraying drone. Manufactured by GFRP winding with polyester resin; the boom is a hollow composite tube with high impact resistance and low weight.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_3.png" alt="CFRP structural frame">
+        <div class="media-desc"><strong>CFRP structural frame</strong>Carbon fibre structural frame for a medium UAV. Produced by prepreg layup with epoxy resin, vacuum bagged and cured in an autoclave at controlled temperature and pressure to achieve full fibre consolidation.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_4.png" alt="Medium logistics UAV">
+        <div class="media-desc"><strong>Medium logistics UAV fuselage</strong>Composite fuselage and cargo pod for a logistics UAV. The fuselage shell is laid up from carbon fibre prepreg; the cargo pod is GFRP-wound for impact resistance and low cost.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_5.png" alt="Heavy-lift UAV">
+        <div class="media-desc"><strong>Heavy-lift multirotor frame</strong>Large composite frame for a heavy-lift UAV. Structural arms and centre plate are CFRP; the frame is designed for high payload and fatigue resistance, cured under pressure.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_6.png" alt="Industrial UAV airframe">
+        <div class="media-desc"><strong>Industrial UAV airframe</strong>Composite airframe for a dual-use UAV. The airframe combines CFRP structural members with GFRP fairings and housings; all parts are machined and inspected before assembly.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_7.png" alt="CFRP spar">
+        <div class="media-desc"><strong>CFRP wing spar</strong>Carbon fibre spar — the primary load-bearing element of a UAV wing. Produced by filament winding or prepreg layup; fibre orientation is aligned with the load path to maximise stiffness and strength.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_8.png" alt="GFRP housing">
+        <div class="media-desc"><strong>GFRP electronics housing</strong>Glass fibre housing for UAV electronics. Manufactured by GFRP layup with polyester resin; provides impact protection and electromagnetic transparency at low cost.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_9.png" alt="Prepreg layup">
+        <div class="media-desc"><strong>Prepreg layup</strong>Technician laying carbon fibre prepreg onto a mould. Prepreg (fibre pre-impregnated with epoxy resin) is cut to shape, placed in the mould, vacuum bagged and cured — this is the core process for CFRP structural parts.</div>
+      </div>
+
+      <div class="media-card">
+        <img src="uav_10.png" alt="Autoclave curing">
+        <div class="media-desc"><strong>Autoclave curing</strong>Composite parts curing in an industrial autoclave. Temperature and pressure cycles consolidate the laminate, remove voids and achieve the required mechanical properties for structural UAV components.</div>
+      </div>
+
+    </div>
+
+    <h3 style="color:#0a3d62;">9.2 Process Video</h3>
+    <div class="video-wrap">
+      <video controls preload="metadata">
+        <source src="uav_process.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="video-desc"><strong>Composite UAV part production — process overview.</strong> The video shows the full production chain: fibre preparation, prepreg layup / filament winding, vacuum bagging, autoclave curing, demoulding, CNC machining and quality control. This is the technology that will be deployed in Phase 2.</div>
     </div>
   </div>
 
